@@ -1,0 +1,418 @@
+
+✓ main Ручний запуск з параметрами · 49760643215
+Triggered via workflow_dispatch about 4 minutes ago
+
+JOBS
+✓ Прощання in 3s (ID 153294420518)
+✓ Привітання in 4s (ID 153294421169)
+✓ Перевірка: all (Python 3.14) in 14s (ID 153294508251)
+
+For more information about a job, try: gh run view --job=<job-id>
+View this run on GitHub: https://github.com/igor-neofita/testing_labs/actions/runs/49760643215
+Прощання	Set up job	﻿2026-12-16T09:09:17.0607413Z Current runner version: '2.338.2'
+Прощання	Set up job	2026-12-16T09:09:17.0633110Z ##[group]Runner Image Provisioner
+Прощання	Set up job	2026-12-16T09:09:17.0634094Z Hosted Compute Agent
+Прощання	Set up job	2026-12-16T09:09:17.0634739Z Version: 20261111.635
+Прощання	Set up job	2026-12-16T09:09:17.0635369Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Прощання	Set up job	2026-12-16T09:09:17.0636130Z Build Date: 2026-11-11T01:49:01Z
+Прощання	Set up job	2026-12-16T09:09:17.0636800Z Worker ID: {e16f4575-2dab-4b7b-8a37-42c3f27cc20c}
+Прощання	Set up job	2026-12-16T09:09:17.0637482Z Region: westus2
+Прощання	Set up job	2026-12-16T09:09:17.0638086Z Cloud: Azure
+Прощання	Set up job	2026-12-16T09:09:17.0638617Z ##[endgroup]
+Прощання	Set up job	2026-12-16T09:09:17.0640776Z ##[group]Operating System
+Прощання	Set up job	2026-12-16T09:09:17.0641420Z Ubuntu
+Прощання	Set up job	2026-12-16T09:09:17.0641922Z 26.04.1
+Прощання	Set up job	2026-12-16T09:09:17.0642504Z LTS
+Прощання	Set up job	2026-12-16T09:09:17.0643016Z ##[endgroup]
+Прощання	Set up job	2026-12-16T09:09:17.0643558Z ##[group]Runner Image
+Прощання	Set up job	2026-12-16T09:09:17.0644155Z Image: ubuntu-26.04
+Прощання	Set up job	2026-12-16T09:09:17.0644712Z Version: 20261129.15.1
+Прощання	Set up job	2026-12-16T09:09:17.0645890Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+Прощання	Set up job	2026-12-16T09:09:17.0647762Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+Прощання	Set up job	2026-12-16T09:09:17.0648704Z ##[endgroup]
+Прощання	Set up job	2026-12-16T09:09:17.0650249Z ##[group]GITHUB_TOKEN Permissions
+Прощання	Set up job	2026-12-16T09:09:17.0652719Z Contents: read
+Прощання	Set up job	2026-12-16T09:09:17.0653322Z Metadata: read
+Прощання	Set up job	2026-12-16T09:09:17.0653937Z ##[endgroup]
+Прощання	Set up job	2026-12-16T09:09:17.0656043Z Secret source: Actions
+Прощання	Set up job	2026-12-16T09:09:17.0656983Z Cache mode: write
+Прощання	Set up job	2026-12-16T09:09:17.0657988Z Prepare workflow directory
+Прощання	Set up job	2026-12-16T09:09:17.0973663Z Prepare all required actions
+Прощання	Set up job	2026-12-16T09:09:17.1091937Z Complete job name: Прощання
+Прощання	Say goodbye	﻿2026-12-16T09:09:17.2119535Z ##[group]Run echo "Goodbye, Executer"
+Прощання	Say goodbye	2026-12-16T09:09:17.2120912Z ^[[36;1mecho "Goodbye, Executer"^[[0m
+Прощання	Say goodbye	2026-12-16T09:09:17.2545401Z shell: /usr/bin/bash -e {0}
+Прощання	Say goodbye	2026-12-16T09:09:17.2546652Z ##[endgroup]
+Прощання	Say goodbye	2026-12-16T09:09:17.2736615Z Goodbye, Executer
+Прощання	Complete job	﻿2026-12-16T09:09:17.2908819Z Cleaning up orphan processes
+Привітання	Set up job	﻿2026-12-16T09:09:17.3136375Z Current runner version: '2.338.2'
+Привітання	Set up job	2026-12-16T09:09:17.3162226Z ##[group]Runner Image Provisioner
+Привітання	Set up job	2026-12-16T09:09:17.3163251Z Hosted Compute Agent
+Привітання	Set up job	2026-12-16T09:09:17.3163824Z Version: 20261111.635
+Привітання	Set up job	2026-12-16T09:09:17.3164531Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Привітання	Set up job	2026-12-16T09:09:17.3165253Z Build Date: 2026-11-11T01:49:01Z
+Привітання	Set up job	2026-12-16T09:09:17.3165954Z Worker ID: {d2243b78-510f-4435-8f81-510e037c83a8}
+Привітання	Set up job	2026-12-16T09:09:17.3166692Z Region: westus3
+Привітання	Set up job	2026-12-16T09:09:17.3167218Z Cloud: Azure
+Привітання	Set up job	2026-12-16T09:09:17.3167783Z ##[endgroup]
+Привітання	Set up job	2026-12-16T09:09:17.3169195Z ##[group]Operating System
+Привітання	Set up job	2026-12-16T09:09:17.3170186Z Ubuntu
+Привітання	Set up job	2026-12-16T09:09:17.3170787Z 26.04.1
+Привітання	Set up job	2026-12-16T09:09:17.3171287Z LTS
+Привітання	Set up job	2026-12-16T09:09:17.3171835Z ##[endgroup]
+Привітання	Set up job	2026-12-16T09:09:17.3172376Z ##[group]Runner Image
+Привітання	Set up job	2026-12-16T09:09:17.3172946Z Image: ubuntu-26.04
+Привітання	Set up job	2026-12-16T09:09:17.3173597Z Version: 20261129.15.1
+Привітання	Set up job	2026-12-16T09:09:17.3174641Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+Привітання	Set up job	2026-12-16T09:09:17.3176396Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+Привітання	Set up job	2026-12-16T09:09:17.3177338Z ##[endgroup]
+Привітання	Set up job	2026-12-16T09:09:17.3178531Z ##[group]GITHUB_TOKEN Permissions
+Привітання	Set up job	2026-12-16T09:09:17.3180554Z Contents: read
+Привітання	Set up job	2026-12-16T09:09:17.3181295Z Metadata: read
+Привітання	Set up job	2026-12-16T09:09:17.3181848Z ##[endgroup]
+Привітання	Set up job	2026-12-16T09:09:17.3183932Z Secret source: Actions
+Привітання	Set up job	2026-12-16T09:09:17.3184964Z Cache mode: write
+Привітання	Set up job	2026-12-16T09:09:17.3185678Z Prepare workflow directory
+Привітання	Set up job	2026-12-16T09:09:17.3583275Z Prepare all required actions
+Привітання	Set up job	2026-12-16T09:09:17.3702642Z Complete job name: Привітання
+Привітання	Default user	﻿2026-12-16T09:09:17.4925813Z ##[group]Run echo "Ім'я не передано (Executer) — привітання пропущено"
+Привітання	Default user	2026-12-16T09:09:17.4926969Z ^[[36;1mecho "Ім'я не передано (Executer) — привітання пропущено"^[[0m
+Привітання	Default user	2026-12-16T09:09:17.5293999Z shell: /usr/bin/bash -e {0}
+Привітання	Default user	2026-12-16T09:09:17.5295036Z ##[endgroup]
+Привітання	Default user	2026-12-16T09:09:17.5602041Z Ім'я не передано (Executer) — привітання пропущено
+Привітання	Complete job	﻿2026-12-16T09:09:17.5838944Z Cleaning up orphan processes
+Перевірка: all (Python 3.14)	Set up job	﻿2026-12-16T09:09:25.6406711Z Current runner version: '2.338.2'
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6432392Z ##[group]Runner Image Provisioner
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6433386Z Hosted Compute Agent
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6434014Z Version: 20261111.635
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6434651Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6435347Z Build Date: 2026-11-11T01:49:01Z
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6436054Z Worker ID: {1dbbf6d5-6a5c-4a89-b4f1-9581dd1c538e}
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6436739Z Region: westus3
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6437601Z Cloud: Azure
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6438176Z ##[endgroup]
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6439522Z ##[group]Operating System
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6440176Z Ubuntu
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6440675Z 26.04.1
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6441165Z LTS
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6441717Z ##[endgroup]
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6442242Z ##[group]Runner Image
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6442825Z Image: ubuntu-26.04
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6443436Z Version: 20261129.15.1
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6444443Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6446191Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6447405Z ##[endgroup]
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6448492Z ##[group]GITHUB_TOKEN Permissions
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6451172Z Contents: read
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6451745Z Metadata: read
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6452302Z ##[endgroup]
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6454291Z Secret source: Actions
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6455208Z Cache mode: write
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6455890Z Prepare workflow directory
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6779703Z Prepare all required actions
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:25.6849526Z Getting action download info
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:26.1282463Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:26.2034182Z Download action repository 'actions/setup-python@v7' (SHA:6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)
+Перевірка: all (Python 3.14)	Set up job	2026-12-16T09:09:26.4242581Z Complete job name: Перевірка: all (Python 3.14)
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	﻿2026-12-16T09:09:26.5074911Z ##[group]Run actions/checkout@v7
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.5075998Z with:
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.5076601Z   repository: igor-neofita/testing_labs
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.5081393Z   token: ***
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.5082004Z   ssh-strict: true
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.5082564Z   ssh-user: git
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.5083180Z   persist-credentials: true
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.5083802Z   clean: true
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.5084385Z   sparse-checkout-cone-mode: true
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.5085062Z   fetch-depth: 1
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.5085664Z   fetch-tags: false
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.5086263Z   show-progress: true
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.5087014Z   lfs: false
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.5087619Z   submodules: false
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.5088241Z   set-safe-directory: true
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.5088901Z   allow-unsafe-pr-checkout: false
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.5089792Z ##[endgroup]
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7699243Z Syncing repository: igor-neofita/testing_labs
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7702859Z ##[group]Getting Git version info
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7704266Z Working directory is '/home/runner/work/testing_labs/testing_labs'
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7706535Z [command]/usr/bin/git version
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7718637Z git version 2.56.1
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7736193Z ##[endgroup]
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7744706Z Temporarily overriding HOME='/home/runner/work/_temp/f9327141-05b9-470c-aa43-9d13aab3d57e' before making global git config changes
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7747203Z Adding repository directory to the temporary git global config as a safe directory
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7749311Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/testing_labs/testing_labs
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7815071Z Deleting the contents of '/home/runner/work/testing_labs/testing_labs'
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7816617Z ##[group]Determining repository object format
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7818448Z ##[endgroup]
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7819814Z ##[group]Initializing the repository
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7821022Z [command]/usr/bin/git init /home/runner/work/testing_labs/testing_labs
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7911432Z hint: Using 'master' as the name for the initial branch. This default branch name
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7913277Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7914692Z hint: to use in all of your new repositories, which will suppress this warning,
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7915675Z hint: call:
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7916227Z hint:
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7917440Z hint: 	git config --global init.defaultBranch <name>
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7918286Z hint:
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7919369Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7920972Z hint: 'development'. The just-created branch can be renamed via this command:
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7922328Z hint:
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7923008Z hint: 	git branch -m <name>
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7923651Z hint:
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7924424Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7925665Z Initialized empty Git repository in /home/runner/work/testing_labs/testing_labs/.git/
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7937687Z [command]/usr/bin/git remote add origin https://github.com/igor-neofita/testing_labs
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7983801Z ##[endgroup]
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7984838Z ##[group]Disabling automatic garbage collection
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.7988168Z [command]/usr/bin/git config --local gc.auto 0
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.8019254Z ##[endgroup]
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.8020470Z ##[group]Setting up auth
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.8021182Z Removing SSH command configuration
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.8025260Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.8068468Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.8548912Z Removing HTTP extra header
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.8563701Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.8567929Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.8797693Z Removing includeIf entries pointing to credentials config files
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.8803504Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.8832169Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.9070995Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-fcf0c77c-720b-48a9-8b22-8a03f3892e10.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.9103082Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/testing_labs/testing_labs/.git.path /home/runner/work/_temp/git-credentials-fcf0c77c-720b-48a9-8b22-8a03f3892e10.config
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.9175581Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/testing_labs/testing_labs/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-fcf0c77c-720b-48a9-8b22-8a03f3892e10.config
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.9205783Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-fcf0c77c-720b-48a9-8b22-8a03f3892e10.config
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.9234046Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-fcf0c77c-720b-48a9-8b22-8a03f3892e10.config
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.9258669Z ##[endgroup]
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.9259831Z ##[group]Fetching the repository
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:26.9264521Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +a13066d212643977932ee161bbf61d2b28a0b812:refs/remotes/origin/main
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:27.6652671Z From https://github.com/igor-neofita/testing_labs
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:27.6655555Z  * [new ref]         a13066d212643977932ee161bbf61d2b28a0b812 -> origin/main
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:27.6661273Z [command]/usr/bin/git branch --list --remote origin/main
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:27.6685201Z   origin/main
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:27.6693417Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:27.6715741Z a13066d212643977932ee161bbf61d2b28a0b812
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:27.6720901Z ##[endgroup]
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:27.6723203Z ##[group]Determining the checkout info
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:27.6725919Z ##[endgroup]
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:27.6728033Z [command]/usr/bin/git sparse-checkout disable
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:27.6773539Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:27.6802753Z ##[group]Checking out the ref
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:27.6805639Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:27.7081474Z Switched to a new branch 'main'
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:27.7086070Z branch 'main' set up to track 'origin/main'.
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:27.7095731Z ##[endgroup]
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:27.7141148Z [command]/usr/bin/git log -1 --format=%H
+Перевірка: all (Python 3.14)	Run actions/checkout@v7	2026-12-16T09:09:27.7164123Z a13066d212643977932ee161bbf61d2b28a0b812
+Перевірка: all (Python 3.14)	Run actions/setup-python@v7	﻿2026-12-16T09:09:27.7574356Z ##[group]Run actions/setup-python@v7
+Перевірка: all (Python 3.14)	Run actions/setup-python@v7	2026-12-16T09:09:27.7575704Z with:
+Перевірка: all (Python 3.14)	Run actions/setup-python@v7	2026-12-16T09:09:27.7576627Z   python-version: 3.14
+Перевірка: all (Python 3.14)	Run actions/setup-python@v7	2026-12-16T09:09:27.7577855Z   check-latest: false
+Перевірка: all (Python 3.14)	Run actions/setup-python@v7	2026-12-16T09:09:27.7587421Z   token: ***
+Перевірка: all (Python 3.14)	Run actions/setup-python@v7	2026-12-16T09:09:27.7588889Z   mirror: https://raw.githubusercontent.com/actions/python-versions/main
+Перевірка: all (Python 3.14)	Run actions/setup-python@v7	2026-12-16T09:09:27.7590653Z   update-environment: true
+Перевірка: all (Python 3.14)	Run actions/setup-python@v7	2026-12-16T09:09:27.7591849Z   allow-prereleases: false
+Перевірка: all (Python 3.14)	Run actions/setup-python@v7	2026-12-16T09:09:27.7592994Z   freethreaded: false
+Перевірка: all (Python 3.14)	Run actions/setup-python@v7	2026-12-16T09:09:27.7594027Z ##[endgroup]
+Перевірка: all (Python 3.14)	Run actions/setup-python@v7	2026-12-16T09:09:27.8747569Z ##[group]Installed versions
+Перевірка: all (Python 3.14)	Run actions/setup-python@v7	2026-12-16T09:09:27.8838854Z Successfully set up CPython (3.14.10)
+Перевірка: all (Python 3.14)	Run actions/setup-python@v7	2026-12-16T09:09:27.8841065Z ##[endgroup]
+Перевірка: all (Python 3.14)	Версія Python і час запуску	﻿2026-12-16T09:09:27.9019439Z ##[group]Run python --version
+Перевірка: all (Python 3.14)	Версія Python і час запуску	2026-12-16T09:09:27.9020965Z ^[[36;1mpython --version^[[0m
+Перевірка: all (Python 3.14)	Версія Python і час запуску	2026-12-16T09:09:27.9022884Z ^[[36;1mpython -c 'import datetime; print(f"Workflow стартував: {datetime.datetime.now()}")'^[[0m
+Перевірка: all (Python 3.14)	Версія Python і час запуску	2026-12-16T09:09:27.9070221Z shell: /usr/bin/bash -e {0}
+Перевірка: all (Python 3.14)	Версія Python і час запуску	2026-12-16T09:09:27.9071430Z env:
+Перевірка: all (Python 3.14)	Версія Python і час запуску	2026-12-16T09:09:27.9072675Z   pythonLocation: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка: all (Python 3.14)	Версія Python і час запуску	2026-12-16T09:09:27.9074589Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.14.10/x64/lib/pkgconfig
+Перевірка: all (Python 3.14)	Версія Python і час запуску	2026-12-16T09:09:27.9076579Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка: all (Python 3.14)	Версія Python і час запуску	2026-12-16T09:09:27.9078586Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка: all (Python 3.14)	Версія Python і час запуску	2026-12-16T09:09:27.9080332Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка: all (Python 3.14)	Версія Python і час запуску	2026-12-16T09:09:27.9082101Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.14.10/x64/lib
+Перевірка: all (Python 3.14)	Версія Python і час запуску	2026-12-16T09:09:27.9083641Z ##[endgroup]
+Перевірка: all (Python 3.14)	Версія Python і час запуску	2026-12-16T09:09:27.9322193Z Python 3.14.10
+Перевірка: all (Python 3.14)	Версія Python і час запуску	2026-12-16T09:09:27.9544767Z Workflow стартував: 2026-12-16 09:09:27.954222
+Перевірка: all (Python 3.14)	01 unittest	﻿2026-12-16T09:09:27.9659623Z ##[group]Run python -m unittest discover -v
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:27.9661119Z ^[[36;1mpython -m unittest discover -v^[[0m
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:27.9689801Z shell: /usr/bin/bash -e {0}
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:27.9690910Z env:
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:27.9692053Z   pythonLocation: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:27.9693910Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.14.10/x64/lib/pkgconfig
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:27.9695743Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:27.9697551Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:27.9699266Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:27.9701013Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.14.10/x64/lib
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:27.9702502Z ##[endgroup]
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3233534Z test_all_figure_types_subtest (tests.test_figure.TestFigure.test_all_figure_types_subtest) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3236219Z test_figure_length (tests.test_figure.TestFigure.test_figure_length) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3239608Z test_figure_lengths_subtest (tests.test_figure.TestFigure.test_figure_lengths_subtest) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3242842Z test_figure_type (tests.test_figure.TestFigure.test_figure_type) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3244894Z test_get_angles (tests.test_figure.TestFigure.test_get_angles) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3248090Z test_known_types_match_angles_table (tests.test_figure.TestFigure.test_known_types_match_angles_table) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3251612Z test_length_wrong_type (tests.test_figure.TestFigure.test_length_wrong_type) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3255091Z test_minimal_positive_length (tests.test_figure.TestFigure.test_minimal_positive_length) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3258597Z test_negative_length (tests.test_figure.TestFigure.test_negative_length) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3261360Z test_unknown_figure_type (tests.test_figure.TestFigure.test_unknown_figure_type) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3263601Z test_zero_length (tests.test_figure.TestFigure.test_zero_length) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3266411Z test_absolute_zero_boundary (tests.test_temperature.TestCelsiusToFahrenheit.test_absolute_zero_boundary) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3269771Z test_subtests (tests.test_temperature.TestCelsiusToFahrenheit.test_subtests) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3272711Z test_with_plain_assert (tests.test_temperature.TestCelsiusToFahrenheit.test_with_plain_assert) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3276608Z test_with_unittest_asserts (tests.test_temperature.TestCelsiusToFahrenheit.test_with_unittest_asserts) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3279785Z test_wrong_type (tests.test_temperature.TestCelsiusToFahrenheit.test_wrong_type) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3282111Z test_count_symbols (tests.test_text_utils.TestCountSymbols.test_count_symbols) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3284894Z test_count_symbols_spaces_and_unicode (tests.test_text_utils.TestCountSymbols.test_count_symbols_spaces_and_unicode) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3287860Z test_digits_and_letters (tests.test_text_utils.TestCountVowels.test_digits_and_letters) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3290179Z test_digits_only (tests.test_text_utils.TestCountVowels.test_digits_only) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3292400Z test_empty_string (tests.test_text_utils.TestCountVowels.test_empty_string) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3294515Z test_latin_word (tests.test_text_utils.TestCountVowels.test_latin_word) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3296735Z test_mixed_languages (tests.test_text_utils.TestCountVowels.test_mixed_languages) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3299046Z test_no_vowels (tests.test_text_utils.TestCountVowels.test_no_vowels) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3301159Z test_not_a_string (tests.test_text_utils.TestCountVowels.test_not_a_string) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3303475Z test_ukrainian_letters (tests.test_text_utils.TestCountVowels.test_ukrainian_letters) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3305743Z test_upper_case (tests.test_text_utils.TestCountVowels.test_upper_case) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3308575Z test_assert_fails_for_negative (tests.test_validators.TestAssertAndValueError.test_assert_fails_for_negative) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3311620Z test_assert_positive (tests.test_validators.TestAssertAndValueError.test_assert_positive) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3314354Z test_create_empty_name (tests.test_validators.TestAssertAndValueError.test_create_empty_name) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3317489Z test_create_name (tests.test_validators.TestAssertAndValueError.test_create_name) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3319605Z test_divide (tests.test_validators.TestDivide.test_divide) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3321636Z test_divide_by_zero (tests.test_validators.TestDivide.test_divide_by_zero) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3324080Z test_ask_until_valid_gives_up (tests.test_validators.TestInputWithMock.test_ask_until_valid_gives_up) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3327139Z test_ask_until_valid_retries (tests.test_validators.TestInputWithMock.test_ask_until_valid_retries) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3329980Z test_read_negative_number (tests.test_validators.TestInputWithMock.test_read_negative_number) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3332612Z test_read_positive_number (tests.test_validators.TestInputWithMock.test_read_positive_number) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3335848Z test_read_positive_number_default_prompt (tests.test_validators.TestInputWithMock.test_read_positive_number_default_prompt) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3338955Z test_boundary_values (tests.test_validators.TestParsePositiveNumber.test_boundary_values) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3341507Z test_invalid_input (tests.test_validators.TestParsePositiveNumber.test_invalid_input) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3344026Z test_not_a_string (tests.test_validators.TestParsePositiveNumber.test_not_a_string) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3346411Z test_valid_input (tests.test_validators.TestParsePositiveNumber.test_valid_input) ... ok
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3347850Z 
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3348567Z ----------------------------------------------------------------------
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3349991Z Ran 42 tests in 0.005s
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3350631Z 
+Перевірка: all (Python 3.14)	01 unittest	2026-12-16T09:09:28.3350989Z OK
+Перевірка: all (Python 3.14)	02 pytest	﻿2026-12-16T09:09:28.3525853Z ##[group]Run pip install -r requirements.txt
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:28.3527503Z ^[[36;1mpip install -r requirements.txt^[[0m
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:28.3528760Z ^[[36;1mpytest -q^[[0m
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:28.3556281Z shell: /usr/bin/bash -e {0}
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:28.3557514Z env:
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:28.3558644Z   pythonLocation: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:28.3560404Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.14.10/x64/lib/pkgconfig
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:28.3562107Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:28.3563683Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:28.3565289Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:28.3567136Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.14.10/x64/lib
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:28.3568544Z ##[endgroup]
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:29.4460399Z Collecting pytest==9.2.0 (from -r requirements.txt (line 1))
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:29.5062935Z   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:29.5210028Z Collecting iniconfig>=2 (from pytest==9.2.0->-r requirements.txt (line 1))
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:29.5312825Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:29.5452722Z Collecting packaging>=24 (from pytest==9.2.0->-r requirements.txt (line 1))
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:29.5559935Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:29.5703731Z Collecting pluggy<2,>=1.6 (from pytest==9.2.0->-r requirements.txt (line 1))
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:29.5806569Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:29.5960535Z Collecting pygments>=2.15 (from pytest==9.2.0->-r requirements.txt (line 1))
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:29.6060157Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:29.6204716Z Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:29.6606212Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:29.6727248Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:29.6847097Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:29.7294483Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:29.7507008Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 63.8 MB/s  0:00:00
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:29.8100137Z Installing collected packages: pygments, pluggy, packaging, iniconfig, pytest
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:31.0437515Z 
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:31.0449242Z Successfully installed iniconfig-2.3.1 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:31.0456189Z 
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:31.0457192Z [notice] A new release of pip is available: 26.3 -> 26.3.1
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:31.0457974Z [notice] To update, run: pip install --upgrade pip
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:31.6045623Z ........................................................................ [ 93%]
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:31.6259751Z .....                                                                    [100%]
+Перевірка: all (Python 3.14)	02 pytest	2026-12-16T09:09:31.6260764Z 77 passed in 0.23s
+Перевірка: all (Python 3.14)	04 integration	﻿2026-12-16T09:09:31.6667446Z ##[group]Run pip install -r requirements.txt
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:31.6668115Z ^[[36;1mpip install -r requirements.txt^[[0m
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:31.6668573Z ^[[36;1mpytest -m integration -q^[[0m
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:31.6691076Z shell: /usr/bin/bash -e {0}
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:31.6691549Z env:
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:31.6691958Z   pythonLocation: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:31.6692560Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.14.10/x64/lib/pkgconfig
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:31.6693106Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:31.6693598Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:31.6694068Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:31.6694559Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.14.10/x64/lib
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:31.6695006Z ##[endgroup]
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.4919620Z Collecting flask==3.1.3 (from -r requirements.txt (line 1))
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.5435933Z   Downloading flask-3.1.3-py3-none-any.whl.metadata (3.2 kB)
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.5483987Z Requirement already satisfied: pytest==9.2.0 in /opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages (from -r requirements.txt (line 2)) (9.2.0)
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.5562548Z Collecting blinker>=1.9.0 (from flask==3.1.3->-r requirements.txt (line 1))
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.5661099Z   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.5799940Z Collecting click>=8.1.3 (from flask==3.1.3->-r requirements.txt (line 1))
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.5896521Z   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.6013404Z Collecting itsdangerous>=2.2.0 (from flask==3.1.3->-r requirements.txt (line 1))
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.6110426Z   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.6235661Z Collecting jinja2>=3.1.2 (from flask==3.1.3->-r requirements.txt (line 1))
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.6333175Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.6806457Z Collecting markupsafe>=2.1.1 (from flask==3.1.3->-r requirements.txt (line 1))
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.6908911Z   Downloading markupsafe-3.0.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.7062240Z Collecting werkzeug>=3.1.0 (from flask==3.1.3->-r requirements.txt (line 1))
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.7162975Z   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.7211500Z Requirement already satisfied: iniconfig>=2 in /opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages (from pytest==9.2.0->-r requirements.txt (line 2)) (2.3.1)
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.7219172Z Requirement already satisfied: packaging>=24 in /opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages (from pytest==9.2.0->-r requirements.txt (line 2)) (26.4)
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.7223933Z Requirement already satisfied: pluggy<2,>=1.6 in /opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages (from pytest==9.2.0->-r requirements.txt (line 2)) (1.7.0)
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.7228634Z Requirement already satisfied: pygments>=2.15 in /opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/site-packages (from pytest==9.2.0->-r requirements.txt (line 2)) (2.21.0)
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.7376313Z Downloading flask-3.1.3-py3-none-any.whl (103 kB)
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.7626068Z Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.7746314Z Downloading click-8.5.1-py3-none-any.whl (126 kB)
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.7891655Z Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.8011539Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.8146410Z Downloading markupsafe-3.0.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (23 kB)
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.8263071Z Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:32.8691720Z Installing collected packages: markupsafe, itsdangerous, click, blinker, werkzeug, jinja2, flask
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:33.3139253Z 
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:33.3156409Z Successfully installed blinker-1.9.0 click-8.5.1 flask-3.1.3 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.4 werkzeug-3.1.9
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:33.3164835Z 
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:33.3165637Z [notice] A new release of pip is available: 26.3 -> 26.3.1
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:33.3166175Z [notice] To update, run: pip install --upgrade pip
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:35.1607752Z ................................xxxx..............                       [100%]
+Перевірка: all (Python 3.14)	04 integration	2026-12-16T09:09:35.1608987Z 46 passed, 11 deselected, 4 xfailed in 1.41s
+Перевірка: all (Python 3.14)	cli.py з роботи №3	﻿2026-12-16T09:09:35.2188813Z ##[group]Run python 03_coverage/cli.py 03_coverage/sample_figures.txt
+Перевірка: all (Python 3.14)	cli.py з роботи №3	2026-12-16T09:09:35.2189412Z ^[[36;1mpython 03_coverage/cli.py 03_coverage/sample_figures.txt^[[0m
+Перевірка: all (Python 3.14)	cli.py з роботи №3	2026-12-16T09:09:35.2211453Z shell: /usr/bin/bash -e {0}
+Перевірка: all (Python 3.14)	cli.py з роботи №3	2026-12-16T09:09:35.2211824Z env:
+Перевірка: all (Python 3.14)	cli.py з роботи №3	2026-12-16T09:09:35.2212182Z   pythonLocation: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка: all (Python 3.14)	cli.py з роботи №3	2026-12-16T09:09:35.2212769Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.14.10/x64/lib/pkgconfig
+Перевірка: all (Python 3.14)	cli.py з роботи №3	2026-12-16T09:09:35.2213255Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка: all (Python 3.14)	cli.py з роботи №3	2026-12-16T09:09:35.2213747Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка: all (Python 3.14)	cli.py з роботи №3	2026-12-16T09:09:35.2214203Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка: all (Python 3.14)	cli.py з роботи №3	2026-12-16T09:09:35.2214636Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.14.10/x64/lib
+Перевірка: all (Python 3.14)	cli.py з роботи №3	2026-12-16T09:09:35.2215049Z ##[endgroup]
+Перевірка: all (Python 3.14)	cli.py з роботи №3	2026-12-16T09:09:35.2494621Z квадрат: сторона 5.0 см, кутів 4
+Перевірка: all (Python 3.14)	cli.py з роботи №3	2026-12-16T09:09:35.2495322Z трикутник: сторона 2.5 см, кутів 3
+Перевірка: all (Python 3.14)	cli.py з роботи №3	2026-12-16T09:09:35.2495717Z прямокутник: сторона 1.0 см, кутів 4
+Перевірка: all (Python 3.14)	Post Run actions/setup-python@v7	﻿2026-12-16T09:09:35.2655785Z Post job cleanup.
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	﻿2026-12-16T09:09:35.3999267Z Post job cleanup.
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.4921772Z [command]/usr/bin/git version
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.4965677Z git version 2.56.1
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.4998775Z Temporarily overriding HOME='/home/runner/work/_temp/4472aa70-8a92-462d-8fd5-01a8ea953c3c' before making global git config changes
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5000546Z Adding repository directory to the temporary git global config as a safe directory
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5004152Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/testing_labs/testing_labs
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5037765Z Removing SSH command configuration
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5044144Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5079593Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5337603Z Removing HTTP extra header
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5343617Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5374906Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5623762Z Removing includeIf entries pointing to credentials config files
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5631555Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5653497Z includeif.gitdir:/home/runner/work/testing_labs/testing_labs/.git.path
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5655094Z includeif.gitdir:/home/runner/work/testing_labs/testing_labs/.git/worktrees/*.path
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5655958Z includeif.gitdir:/github/workspace/.git.path
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5656996Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5662497Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/testing_labs/testing_labs/.git.path
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5696005Z /home/runner/work/_temp/git-credentials-fcf0c77c-720b-48a9-8b22-8a03f3892e10.config
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5713412Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/testing_labs/testing_labs/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-fcf0c77c\-720b\-48a9\-8b22\-8a03f3892e10\.config
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5746356Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/testing_labs/testing_labs/.git/worktrees/*.path
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5781502Z /home/runner/work/_temp/git-credentials-fcf0c77c-720b-48a9-8b22-8a03f3892e10.config
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5792065Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/testing_labs/testing_labs/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-fcf0c77c\-720b\-48a9\-8b22\-8a03f3892e10\.config
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5818646Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5839426Z /github/runner_temp/git-credentials-fcf0c77c-720b-48a9-8b22-8a03f3892e10.config
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5846450Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-fcf0c77c\-720b\-48a9\-8b22\-8a03f3892e10\.config
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5875128Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5895889Z /github/runner_temp/git-credentials-fcf0c77c-720b-48a9-8b22-8a03f3892e10.config
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5900954Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-fcf0c77c\-720b\-48a9\-8b22\-8a03f3892e10\.config
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.5932871Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Перевірка: all (Python 3.14)	Post Run actions/checkout@v7	2026-12-16T09:09:35.6154617Z Removing credentials config '/home/runner/work/_temp/git-credentials-fcf0c77c-720b-48a9-8b22-8a03f3892e10.config'
+Перевірка: all (Python 3.14)	Complete job	﻿2026-12-16T09:09:35.6290913Z Cleaning up orphan processes

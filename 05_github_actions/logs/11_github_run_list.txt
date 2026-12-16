@@ -1,0 +1,9 @@
+completed	success	Ручний запуск з параметрами	Ручний запуск з параметрами	main	workflow_dispatch	49760667595	21s	2026-12-16T09:09:19Z
+completed	success	Ручний запуск з параметрами	Ручний запуск з параметрами	main	workflow_dispatch	49760643215	28s	2026-12-16T09:09:11Z
+completed	success	ЛР5: баджі для igor-neofita/testing_labs	Тести лабораторних 01–04	main	push	49760435612	49s	2026-12-16T09:08:03Z
+completed	success	ЛР5: баджі для igor-neofita/testing_labs	Python application (Неофіт Ігор)	main	push	49760435045	20s	2026-12-16T09:08:02Z
+completed	cancelled	ЛР5: cron на 09:30 UTC (середа)	Тести лабораторних 01–04	main	push	49760429326	3s	2026-12-16T09:08:01Z
+completed	success	ЛР5: cron на 09:30 UTC (середа)	Python application (Неофіт Ігор)	main	push	49760429203	27s	2026-12-16T09:08:01Z
+completed	cancelled	ЛР5: GitHub Actions	Тести лабораторних 01–04	main	push	49760413985	17s	2026-12-16T09:07:56Z
+completed	success	ЛР5: GitHub Actions	coverage-03	main	push	49760413814	25s	2026-12-16T09:07:56Z
+completed	success	ЛР5: GitHub Actions	Python application (Неофіт Ігор)	main	push	49760413725	15s	2026-12-16T09:07:56Z

@@ -1,0 +1,286 @@
+
+✓ main Ручний запуск з параметрами · 49760667595
+Triggered via workflow_dispatch about 4 minutes ago
+
+JOBS
+✓ Привітання in 3s (ID 153294503444)
+- Прощання in 0s (ID 153294506597)
+✓ Перевірка: 04_integration_testing (Python 3.12) in 10s (ID 153294565772)
+
+For more information about a job, try: gh run view --job=<job-id>
+View this run on GitHub: https://github.com/igor-neofita/testing_labs/actions/runs/49760667595
+Привітання	Set up job	﻿2026-12-16T09:09:24.8351828Z Current runner version: '2.338.2'
+Привітання	Set up job	2026-12-16T09:09:24.8389253Z ##[group]Runner Image Provisioner
+Привітання	Set up job	2026-12-16T09:09:24.8392161Z Hosted Compute Agent
+Привітання	Set up job	2026-12-16T09:09:24.8392834Z Version: 20261111.635
+Привітання	Set up job	2026-12-16T09:09:24.8393461Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Привітання	Set up job	2026-12-16T09:09:24.8394073Z Build Date: 2026-11-11T01:49:01Z
+Привітання	Set up job	2026-12-16T09:09:24.8394751Z Worker ID: {92747960-9e33-44f7-88ae-975b9c762474}
+Привітання	Set up job	2026-12-16T09:09:24.8395334Z Region: westus3
+Привітання	Set up job	2026-12-16T09:09:24.8395778Z Cloud: Azure
+Привітання	Set up job	2026-12-16T09:09:24.8396282Z ##[endgroup]
+Привітання	Set up job	2026-12-16T09:09:24.8397426Z ##[group]Operating System
+Привітання	Set up job	2026-12-16T09:09:24.8398017Z Ubuntu
+Привітання	Set up job	2026-12-16T09:09:24.8398466Z 26.04.1
+Привітання	Set up job	2026-12-16T09:09:24.8398893Z LTS
+Привітання	Set up job	2026-12-16T09:09:24.8399355Z ##[endgroup]
+Привітання	Set up job	2026-12-16T09:09:24.8399814Z ##[group]Runner Image
+Привітання	Set up job	2026-12-16T09:09:24.8400535Z Image: ubuntu-26.04
+Привітання	Set up job	2026-12-16T09:09:24.8401036Z Version: 20261129.15.1
+Привітання	Set up job	2026-12-16T09:09:24.8401904Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+Привітання	Set up job	2026-12-16T09:09:24.8403366Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+Привітання	Set up job	2026-12-16T09:09:24.8404181Z ##[endgroup]
+Привітання	Set up job	2026-12-16T09:09:24.8405100Z ##[group]GITHUB_TOKEN Permissions
+Привітання	Set up job	2026-12-16T09:09:24.8408874Z Contents: read
+Привітання	Set up job	2026-12-16T09:09:24.8409555Z Metadata: read
+Привітання	Set up job	2026-12-16T09:09:24.8410123Z ##[endgroup]
+Привітання	Set up job	2026-12-16T09:09:24.8414216Z Secret source: Actions
+Привітання	Set up job	2026-12-16T09:09:24.8415533Z Cache mode: write
+Привітання	Set up job	2026-12-16T09:09:24.8416286Z Prepare workflow directory
+Привітання	Set up job	2026-12-16T09:09:24.8706945Z Prepare all required actions
+Привітання	Set up job	2026-12-16T09:09:24.8802071Z Complete job name: Привітання
+Привітання	Send greeting	﻿2026-12-16T09:09:25.0044723Z ##[group]Run echo "Hello, $NAME! Обрано lab=04_integration_testing, Python 3.12"
+Привітання	Send greeting	2026-12-16T09:09:25.0046345Z ^[[36;1mecho "Hello, $NAME! Обрано lab=04_integration_testing, Python 3.12"^[[0m
+Привітання	Send greeting	2026-12-16T09:09:25.0453660Z shell: /usr/bin/bash -e {0}
+Привітання	Send greeting	2026-12-16T09:09:25.0454781Z env:
+Привітання	Send greeting	2026-12-16T09:09:25.0455290Z   NAME: Ігор
+Привітання	Send greeting	2026-12-16T09:09:25.0455866Z ##[endgroup]
+Привітання	Send greeting	2026-12-16T09:09:25.0708252Z Hello, Ігор! Обрано lab=04_integration_testing, Python 3.12
+Привітання	Complete job	﻿2026-12-16T09:09:25.0975575Z Cleaning up orphan processes
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	﻿2026-12-16T09:09:30.8830417Z Current runner version: '2.338.2'
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8856377Z ##[group]Runner Image Provisioner
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8857288Z Hosted Compute Agent
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8857875Z Version: 20261111.635
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8858585Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8859315Z Build Date: 2026-11-11T01:49:01Z
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8860230Z Worker ID: {97527b6c-f15e-4673-9f1f-f83262b4e7c7}
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8861041Z Region: northcentralus
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8861884Z Cloud: Azure
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8862537Z ##[endgroup]
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8864077Z ##[group]Operating System
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8864758Z Ubuntu
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8865378Z 26.04.1
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8865891Z LTS
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8866431Z ##[endgroup]
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8866989Z ##[group]Runner Image
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8867632Z Image: ubuntu-26.04
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8868242Z Version: 20261129.15.1
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8869307Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8871079Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8872446Z ##[endgroup]
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8873613Z ##[group]GITHUB_TOKEN Permissions
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8876238Z Contents: read
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8876913Z Metadata: read
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8877661Z ##[endgroup]
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8879809Z Secret source: Actions
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8880808Z Cache mode: write
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.8882139Z Prepare workflow directory
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.9230649Z Prepare all required actions
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:30.9299949Z Getting action download info
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:31.2404746Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:31.3377045Z Download action repository 'actions/setup-python@v7' (SHA:6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)
+Перевірка: 04_integration_testing (Python 3.12)	Set up job	2026-12-16T09:09:31.5118846Z Complete job name: Перевірка: 04_integration_testing (Python 3.12)
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	﻿2026-12-16T09:09:31.6046568Z ##[group]Run actions/checkout@v7
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.6047732Z with:
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.6048216Z   repository: igor-neofita/testing_labs
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.6052148Z   token: ***
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.6052611Z   ssh-strict: true
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.6053066Z   ssh-user: git
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.6053529Z   persist-credentials: true
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.6054050Z   clean: true
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.6054492Z   sparse-checkout-cone-mode: true
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.6055016Z   fetch-depth: 1
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.6055445Z   fetch-tags: false
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.6055892Z   show-progress: true
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.6056346Z   lfs: false
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.6056756Z   submodules: false
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.6057211Z   set-safe-directory: true
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.6057729Z   allow-unsafe-pr-checkout: false
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.6058510Z ##[endgroup]
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9459775Z Syncing repository: igor-neofita/testing_labs
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9463367Z ##[group]Getting Git version info
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9465075Z Working directory is '/home/runner/work/testing_labs/testing_labs'
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9467685Z [command]/usr/bin/git version
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9485203Z git version 2.56.1
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9508322Z ##[endgroup]
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9522054Z Temporarily overriding HOME='/home/runner/work/_temp/9eb6530f-c68c-4fbc-917a-7c9e57457c8a' before making global git config changes
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9525506Z Adding repository directory to the temporary git global config as a safe directory
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9528861Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/testing_labs/testing_labs
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9613202Z Deleting the contents of '/home/runner/work/testing_labs/testing_labs'
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9619027Z ##[group]Determining repository object format
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9621128Z ##[endgroup]
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9623174Z ##[group]Initializing the repository
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9628103Z [command]/usr/bin/git init /home/runner/work/testing_labs/testing_labs
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9782507Z hint: Using 'master' as the name for the initial branch. This default branch name
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9786577Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9788765Z hint: to use in all of your new repositories, which will suppress this warning,
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9790376Z hint: call:
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9791587Z hint:
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9792657Z hint: 	git config --global init.defaultBranch <name>
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9794012Z hint:
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9795277Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9797215Z hint: 'development'. The just-created branch can be renamed via this command:
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9798640Z hint:
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9799399Z hint: 	git branch -m <name>
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9800263Z hint:
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9801605Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9803624Z Initialized empty Git repository in /home/runner/work/testing_labs/testing_labs/.git/
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9811051Z [command]/usr/bin/git remote add origin https://github.com/igor-neofita/testing_labs
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9881667Z ##[endgroup]
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9883495Z ##[group]Disabling automatic garbage collection
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9884911Z [command]/usr/bin/git config --local gc.auto 0
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9935964Z ##[endgroup]
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9937933Z ##[group]Setting up auth
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9944116Z Removing SSH command configuration
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9945733Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:31.9996996Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.0544809Z Removing HTTP extra header
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.0553452Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.0596195Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.0893218Z Removing includeIf entries pointing to credentials config files
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.0898490Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.0952749Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.1253487Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-6a1616e9-1c5a-4a16-84bf-49428db61342.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.1294158Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/testing_labs/testing_labs/.git.path /home/runner/work/_temp/git-credentials-6a1616e9-1c5a-4a16-84bf-49428db61342.config
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.1329150Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/testing_labs/testing_labs/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-6a1616e9-1c5a-4a16-84bf-49428db61342.config
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.1370525Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-6a1616e9-1c5a-4a16-84bf-49428db61342.config
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.1407884Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-6a1616e9-1c5a-4a16-84bf-49428db61342.config
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.1443332Z ##[endgroup]
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.1444998Z ##[group]Fetching the repository
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.1453042Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +a13066d212643977932ee161bbf61d2b28a0b812:refs/remotes/origin/main
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.5328511Z From https://github.com/igor-neofita/testing_labs
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.5331934Z  * [new ref]         a13066d212643977932ee161bbf61d2b28a0b812 -> origin/main
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.5345453Z [command]/usr/bin/git branch --list --remote origin/main
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.5377667Z   origin/main
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.5387697Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.5415374Z a13066d212643977932ee161bbf61d2b28a0b812
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.5420186Z ##[endgroup]
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.5422028Z ##[group]Determining the checkout info
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.5424143Z ##[endgroup]
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.5427279Z [command]/usr/bin/git sparse-checkout disable
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.5494440Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.5533835Z ##[group]Checking out the ref
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.5538507Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.5818721Z Switched to a new branch 'main'
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.5823741Z branch 'main' set up to track 'origin/main'.
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.5833572Z ##[endgroup]
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.5886561Z [command]/usr/bin/git log -1 --format=%H
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/checkout@v7	2026-12-16T09:09:32.5917748Z a13066d212643977932ee161bbf61d2b28a0b812
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/setup-python@v7	﻿2026-12-16T09:09:32.6350686Z ##[group]Run actions/setup-python@v7
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/setup-python@v7	2026-12-16T09:09:32.6352165Z with:
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/setup-python@v7	2026-12-16T09:09:32.6353035Z   python-version: 3.12
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/setup-python@v7	2026-12-16T09:09:32.6354052Z   check-latest: false
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/setup-python@v7	2026-12-16T09:09:32.6363871Z   token: ***
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/setup-python@v7	2026-12-16T09:09:32.6365282Z   mirror: https://raw.githubusercontent.com/actions/python-versions/main
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/setup-python@v7	2026-12-16T09:09:32.6367047Z   update-environment: true
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/setup-python@v7	2026-12-16T09:09:32.6368145Z   allow-prereleases: false
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/setup-python@v7	2026-12-16T09:09:32.6369212Z   freethreaded: false
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/setup-python@v7	2026-12-16T09:09:32.6370177Z ##[endgroup]
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/setup-python@v7	2026-12-16T09:09:32.7629517Z ##[group]Installed versions
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/setup-python@v7	2026-12-16T09:09:32.7747401Z Successfully set up CPython (3.12.16)
+Перевірка: 04_integration_testing (Python 3.12)	Run actions/setup-python@v7	2026-12-16T09:09:32.7750495Z ##[endgroup]
+Перевірка: 04_integration_testing (Python 3.12)	Версія Python і час запуску	﻿2026-12-16T09:09:32.8119409Z ##[group]Run python --version
+Перевірка: 04_integration_testing (Python 3.12)	Версія Python і час запуску	2026-12-16T09:09:32.8120747Z ^[[36;1mpython --version^[[0m
+Перевірка: 04_integration_testing (Python 3.12)	Версія Python і час запуску	2026-12-16T09:09:32.8122900Z ^[[36;1mpython -c 'import datetime; print(f"Workflow стартував: {datetime.datetime.now()}")'^[[0m
+Перевірка: 04_integration_testing (Python 3.12)	Версія Python і час запуску	2026-12-16T09:09:32.8197898Z shell: /usr/bin/bash -e {0}
+Перевірка: 04_integration_testing (Python 3.12)	Версія Python і час запуску	2026-12-16T09:09:32.8199585Z env:
+Перевірка: 04_integration_testing (Python 3.12)	Версія Python і час запуску	2026-12-16T09:09:32.8201217Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Перевірка: 04_integration_testing (Python 3.12)	Версія Python і час запуску	2026-12-16T09:09:32.8203427Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Перевірка: 04_integration_testing (Python 3.12)	Версія Python і час запуску	2026-12-16T09:09:32.8205323Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Перевірка: 04_integration_testing (Python 3.12)	Версія Python і час запуску	2026-12-16T09:09:32.8207028Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Перевірка: 04_integration_testing (Python 3.12)	Версія Python і час запуску	2026-12-16T09:09:32.8208736Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Перевірка: 04_integration_testing (Python 3.12)	Версія Python і час запуску	2026-12-16T09:09:32.8210803Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Перевірка: 04_integration_testing (Python 3.12)	Версія Python і час запуску	2026-12-16T09:09:32.8213376Z ##[endgroup]
+Перевірка: 04_integration_testing (Python 3.12)	Версія Python і час запуску	2026-12-16T09:09:32.8503542Z Python 3.12.16
+Перевірка: 04_integration_testing (Python 3.12)	Версія Python і час запуску	2026-12-16T09:09:32.8803966Z Workflow стартував: 2026-12-16 09:09:32.880029
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	﻿2026-12-16T09:09:32.8982064Z ##[group]Run pip install -r requirements.txt
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:32.8983545Z ^[[36;1mpip install -r requirements.txt^[[0m
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:32.8984859Z ^[[36;1mpytest -m integration -q^[[0m
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:32.9021744Z shell: /usr/bin/bash -e {0}
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:32.9022824Z env:
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:32.9023911Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:32.9025734Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:32.9027611Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:32.9029266Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:32.9030904Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:32.9032692Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:32.9034104Z ##[endgroup]
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:33.7116126Z Collecting flask==3.1.3 (from -r requirements.txt (line 1))
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:33.7346535Z   Downloading flask-3.1.3-py3-none-any.whl.metadata (3.2 kB)
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:33.7641873Z Collecting pytest==9.2.0 (from -r requirements.txt (line 2))
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:33.7677610Z   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:33.7816501Z Collecting blinker>=1.9.0 (from flask==3.1.3->-r requirements.txt (line 1))
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:33.7849726Z   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:33.8029956Z Collecting click>=8.1.3 (from flask==3.1.3->-r requirements.txt (line 1))
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:33.8063357Z   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:33.8190122Z Collecting itsdangerous>=2.2.0 (from flask==3.1.3->-r requirements.txt (line 1))
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:33.8222770Z   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:33.8380395Z Collecting jinja2>=3.1.2 (from flask==3.1.3->-r requirements.txt (line 1))
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:33.8414150Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:33.8985189Z Collecting markupsafe>=2.1.1 (from flask==3.1.3->-r requirements.txt (line 1))
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:33.9020317Z   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:33.9353302Z Collecting werkzeug>=3.1.0 (from flask==3.1.3->-r requirements.txt (line 1))
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:33.9388350Z   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:33.9521791Z Collecting iniconfig>=2 (from pytest==9.2.0->-r requirements.txt (line 2))
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:33.9553908Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:33.9709216Z Collecting packaging>=24 (from pytest==9.2.0->-r requirements.txt (line 2))
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:33.9742535Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:33.9870351Z Collecting pluggy<2,>=1.6 (from pytest==9.2.0->-r requirements.txt (line 2))
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:33.9903036Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:34.0085468Z Collecting pygments>=2.15 (from pytest==9.2.0->-r requirements.txt (line 2))
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:34.0122672Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:34.0233696Z Downloading flask-3.1.3-py3-none-any.whl (103 kB)
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:34.0315405Z Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:34.0409967Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:34.0467580Z Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:34.0525074Z Downloading click-8.5.1-py3-none-any.whl (126 kB)
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:34.0585676Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:34.0660517Z Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:34.0718140Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:34.0778275Z Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:34.0832193Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:34.0895588Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:34.1019270Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 147.2 MB/s  0:00:00
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:34.1052361Z Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:34.2083324Z Installing collected packages: pygments, pluggy, packaging, markupsafe, itsdangerous, iniconfig, click, blinker, werkzeug, pytest, jinja2, flask
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:35.8078760Z 
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:35.8097491Z Successfully installed blinker-1.9.0 click-8.5.1 flask-3.1.3 iniconfig-2.3.1 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.4 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 werkzeug-3.1.9
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:35.8106638Z 
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:35.8106967Z [notice] A new release of pip is available: 26.3 -> 26.3.1
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:35.8107459Z [notice] To update, run: pip install --upgrade pip
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:37.3491990Z ................................xxsxs.............                       [100%]
+Перевірка: 04_integration_testing (Python 3.12)	04 integration	2026-12-16T09:09:37.3492812Z 45 passed, 2 skipped, 11 deselected, 3 xfailed in 0.96s
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/setup-python@v7	﻿2026-12-16T09:09:37.4018790Z Post job cleanup.
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	﻿2026-12-16T09:09:37.5395373Z Post job cleanup.
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.6374911Z [command]/usr/bin/git version
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.6424976Z git version 2.56.1
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.6466774Z Temporarily overriding HOME='/home/runner/work/_temp/6f95c624-bbb2-4b19-a942-99604e79f07d' before making global git config changes
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.6474778Z Adding repository directory to the temporary git global config as a safe directory
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.6475997Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/testing_labs/testing_labs
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.6519719Z Removing SSH command configuration
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.6530094Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.6574981Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.6922969Z Removing HTTP extra header
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.6929662Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.6972975Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.7326976Z Removing includeIf entries pointing to credentials config files
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.7333827Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.7364405Z includeif.gitdir:/home/runner/work/testing_labs/testing_labs/.git.path
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.7365412Z includeif.gitdir:/home/runner/work/testing_labs/testing_labs/.git/worktrees/*.path
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.7366374Z includeif.gitdir:/github/workspace/.git.path
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.7367106Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.7382509Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/testing_labs/testing_labs/.git.path
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.7399498Z /home/runner/work/_temp/git-credentials-6a1616e9-1c5a-4a16-84bf-49428db61342.config
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.7411080Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/testing_labs/testing_labs/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-6a1616e9\-1c5a\-4a16\-84bf\-49428db61342\.config
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.7450913Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/testing_labs/testing_labs/.git/worktrees/*.path
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.7479053Z /home/runner/work/_temp/git-credentials-6a1616e9-1c5a-4a16-84bf-49428db61342.config
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.7490385Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/testing_labs/testing_labs/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-6a1616e9\-1c5a\-4a16\-84bf\-49428db61342\.config
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.7525160Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.7551248Z /github/runner_temp/git-credentials-6a1616e9-1c5a-4a16-84bf-49428db61342.config
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.7558382Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-6a1616e9\-1c5a\-4a16\-84bf\-49428db61342\.config
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.7593164Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.7617869Z /github/runner_temp/git-credentials-6a1616e9-1c5a-4a16-84bf-49428db61342.config
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.7627484Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-6a1616e9\-1c5a\-4a16\-84bf\-49428db61342\.config
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.7663986Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Перевірка: 04_integration_testing (Python 3.12)	Post Run actions/checkout@v7	2026-12-16T09:09:37.7946158Z Removing credentials config '/home/runner/work/_temp/git-credentials-6a1616e9-1c5a-4a16-84bf-49428db61342.config'
+Перевірка: 04_integration_testing (Python 3.12)	Complete job	﻿2026-12-16T09:09:37.8099221Z Cleaning up orphan processes

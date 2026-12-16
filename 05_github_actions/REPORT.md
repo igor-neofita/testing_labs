@@ -8,7 +8,7 @@
 
 Завдання: [it_college/notes/08_github_actions](https://github.com/BobasB/it_college/tree/main/notes/08_github_actions), матеріали групи [2025_kn31_oop/.github/workflows](https://github.com/BobasB/2025_kn31_oop/tree/main/.github/workflows).
 
-Репозиторій ще не відправлено на GitHub, тому workflow виконано локально тими самими командами, а місця для скриншотів з GitHub залишено в кінці.
+Репозиторій: https://github.com/igor-neofita/testing_labs. Спершу workflow перевірив локально тими самими командами, потім виконав на GitHub; результати з GitHub наведено в розділі «Запуски на GitHub».
 
 ---
 ### Виконання роботи
@@ -50,16 +50,16 @@ on:
       python:  {type: choice,  default: "3.14", options: ["3.12", "3.13", "3.14"]}
       run_cli: {type: boolean, default: true}
 ```
-`cron.yml` запускається щосереди о 07:30 UTC (09:30 за Києвом):
+`cron.yml` запускається щосереди о 09:30 UTC (11:30 за Києвом):
 ```yaml
 on:
   schedule:
     # хвилина година день-місяця місяць день-тижня (час UTC)
-    # 07:30 UTC щосереди = 09:30 за Києвом узимку (UTC+2), 10:30 влітку (UTC+3)
-    - cron: '30 7 * * 3'
+    # 09:30 UTC щосереди = 11:30 за Києвом узимку (UTC+2), 12:30 влітку (UTC+3)
+    - cron: '30 9 * * 3'
   workflow_dispatch:     # щоб перевірити вручну, не чекаючи середи
 ```
-Найближчий запуск (`logs/03_check_workflows.txt`): `2026-12-16 Wed 07:30 UTC = 09:30 за Києвом`. Після першого запуску workflow треба вимкнути, щоб не витрачати хвилини.
+Спочатку був `'30 7 * * 3'` (07:30 UTC). Push відбувся в середу 2026-12-16 о 09:07 UTC, тому годину перенесено на 09:30 UTC того ж дня (окремий коміт `ЛР5: cron на 09:30 UTC (середа)`). Після першого запуску workflow треба вимкнути, щоб не витрачати хвилини.
 
 #### 4. Кілька workflow і завдань (⭐ різні `name`, ⭐ власні jobs)
 5 workflow мають різні імена. `labs-ci.yml` має 5 jobs: тести робіт 01, 02, 04 на Python 3.12 / 3.13 / 3.14 (матриця, `fail-fast: false`), робота 03 після 02 (`needs`) і підсумок:
@@ -112,7 +112,8 @@ Hello, Ігор! Обрано lab=04_integration_testing, Python 3.12
 ![Ручний запуск: inputs та if](./screenshots/03_manual_inputs_if.png "manual.yml: за замовчуванням і з параметрами")
 
 #### 6. Баджі
-Перший рядок `README.md` у корені містить 4 баджі `https://github.com/OWNER/REPO/actions/workflows/<файл>.yml/badge.svg`. `OWNER/REPO` заміню після push.
+Перший рядок `README.md` у корені містить 4 баджі `https://github.com/igor-neofita/testing_labs/actions/workflows/<файл>.yml/badge.svg` (`labs-ci`, `python-app`, `manual`, `coverage`). Після push усі 4 показують `passing`:
+![Баджі в README](./screenshots/15_github_badges.png "Баджі на головній сторінці репозиторію")
 
 #### 7. Coverage (додатково)
 У `labs-ci.yml` робота №3 перевіряє поріг 90% і пише таблицю покриття в `GITHUB_STEP_SUMMARY`. Крок `codecov/codecov-action@v7` виконується, лише якщо задано секрет `CODECOV_TOKEN`.
@@ -128,28 +129,38 @@ Workflow: 5, унікальних імен: 5, проблем: 0
 На копії з 8 навмисними помилками перевірки знайшли всі 8 (`logs/04_negative_check.txt`).
 
 ---
-### Скриншоти з GitHub
-1. Вкладка `Actions`, список workflow: `screenshots/05_github_actions_tab.png`
-2. Шаблон `Python application`: `screenshots/06_github_template.png`
-3. `labs-ci`, граф jobs: `screenshots/07_github_labs_ci_graph.png`
-4. `labs-ci`, Summary: `screenshots/08_github_labs_ci_summary.png`
-5. `python-app`, крок `Run Python`: `screenshots/09_github_python_app.png`
-6. Форма `Run workflow`: `screenshots/10_github_manual_form.png`
-7. Ручний запуск за замовчуванням: `screenshots/11_github_manual_default.png`
-8. Ручний запуск з параметрами: `screenshots/12_github_manual_custom.png`
-9. Запуск за розкладом: `screenshots/13_github_cron_run.png`
-10. Workflow вимкнено: `screenshots/14_github_cron_disabled.png`
-11. Баджі: `screenshots/15_github_badges.png`
+### Запуски на GitHub
+Push у `main` 2026-12-16 о 09:07 UTC, 7 комітів (по одному на роботи 1–4, ЛР5, перенесення cron, баджі). Список запусків: `logs/11_github_run_list.txt`, повні логи: `logs/12`–`15_github_*.txt` (`gh run view --log`).
 
-Посилання на роботу: 
+| Workflow | Подія | Результат | Що показав |
+|---|---|---|---|
+| `Тести лабораторних 01–04` #3 | push | success, 49 s | 11 jobs: 01 `Ran 42 tests OK` ×3; 02 `77 passed` ×3; 03 `102 passed`, покриття 100.00% (поріг 90%); 04 `46 passed, 11 deselected, 4 xfailed` на 3.13/3.14 і `45 passed, 2 skipped, 11 deselected, 3 xfailed` на 3.12 |
+| `Тести лабораторних 01–04` #1, #2 | push | cancelled | скасовані `concurrency: cancel-in-progress`, бо наступний push прийшов за кілька секунд |
+| `Python application (Неофіт Ігор)` #1–#3 | push | success | крок `Run Python` виконав `manual_check.py` і `cli.py`, тести роботи №1 `Ran 42 tests OK` |
+| `coverage-03` #1 | push | success | запустився лише раз, бо наступні коміти не змінювали `03_coverage/` (фільтр `paths`) |
+| `Ручний запуск з параметрами` #1 | workflow_dispatch, параметри за замовчуванням | success | `Send greeting` пропущено, `Ім'я не передано (Executer)`; job `Прощання` виконано (`Goodbye, Executer`); Python 3.14.10: 42 / 77 / 46 тестів пройдено |
+| `Ручний запуск з параметрами` #2 | `name=Ігор, lab=04_integration_testing, python=3.12, run_cli=false` | success | `Hello, Ігор! Обрано lab=04_integration_testing, Python 3.12`; кроки 01, 02 і `cli.py` пропущено; job `Прощання` skipped; Python 3.12.16: `45 passed, 2 skipped, 11 deselected, 3 xfailed` |
+| `Запуск за розкладом` | schedule | очікується | — |
+
+Результати на GitHub збіглися з локальними (розділи 2, 4, 5).
+
+![Вкладка Actions](./screenshots/05_github_actions_tab.png "Вкладка Actions: 5 workflow і 9 запусків")
+
+![labs-ci: граф jobs](./screenshots/07_github_labs_ci_graph.png "labs-ci.yml: матриці 01, 02, 04, needs 03 -> Підсумок")
+
+![Ручний запуск за замовчуванням](./screenshots/11_github_manual_default.png "manual.yml #1: Executer, виконано Прощання")
+
+![Ручний запуск з параметрами](./screenshots/12_github_manual_custom.png "manual.yml #2: Ігор, 04_integration_testing, Python 3.12; Прощання skipped")
+
+Посилання на роботу: https://github.com/igor-neofita/testing_labs/tree/main/05_github_actions
 
 ---
 ### Висновок
 - **Що зроблено:** створив 4 workflow (шаблон з кроком `Run Python`, тести робіт 01–04 з матрицею і `needs`, ручний запуск з параметрами і `if:`, запуск за розкладом), додав баджі, перевірив workflow лінтерами і виконав їх кроки локально.
-- **Чи досягнуто мети:** локально так, усі jobs `success`; запуск на GitHub буде після push.
+- **Чи досягнуто мети:** так: на GitHub усі workflow, запущені за push і вручну, завершились `success`, результати збіглися з локальними.
 - **Нові знання:** workflow видно, лише якщо вони лежать у `.github/workflows/` кореня; cron працює в UTC; `fail-fast`, `needs` і `always()` визначають, що станеться після падіння однієї job; дані користувача краще передавати в shell через `env`.
 - **Чи вдалось відповісти на всі питання:** так.
-- **Чи вдалося виконати всі завдання:** усі, крім тих, що потребують GitHub: скриншоти вкладки `Actions`, запуск за розкладом і посилання для Google Classroom.
-- **Складності:** немає доступу до GitHub, тому написав утиліту, яка виконує кроки workflow локально; матриця показала, що на Python 3.12 тест роботи №4 поводиться інакше.
+- **Чи вдалося виконати всі завдання:** так, запуск за розкладом очікується.
+- **Складності:** до push workflow не можна було запустити на GitHub, тому написав утиліту, яка виконує їхні кроки локально; матриця показала, що на Python 3.12 тест роботи №4 поводиться інакше; перші два запуски `labs-ci` скасувала `concurrency`, бо push-і йшли один за одним.
 - **Feedback:** корисна робота: тести тепер запускаються автоматично.
 - **Suggestions:** у README оновити версії actions у прикладах до `@v7`.
