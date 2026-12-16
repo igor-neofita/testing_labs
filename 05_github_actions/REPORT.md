@@ -42,6 +42,9 @@
 ```
 Локально (`logs/05_local_python-app.txt`) крок `Run Python` виконався, тести роботи №1 дали `Ran 42 tests` `OK`.
 
+На GitHub крок `Run Python` виконався так само (повний лог: `logs/13_github_python_app.txt`):
+![Крок Run Python на GitHub](./screenshots/09_github_python_app.png "Python application -> build -> Run Python")
+
 #### 3. Запуск вручну та за розкладом (⭐ параметр, ⭐ день тижня і година)
 `manual.yml` має 4 вхідні параметри:
 ```yaml
@@ -53,6 +56,9 @@ on:
       python:  {type: choice,  default: "3.14", options: ["3.12", "3.13", "3.14"]}
       run_cli: {type: boolean, default: true}
 ```
+Форма `Run workflow` на GitHub з усіма 4 параметрами:
+![Форма Run workflow](./screenshots/10_github_manual_form.png "Ручний запуск з параметрами -> Run workflow")
+
 `cron.yml` запускається щосереди о 09:30 UTC (11:30 за Києвом):
 ```yaml
 on:
