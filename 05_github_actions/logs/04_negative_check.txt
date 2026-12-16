@@ -1,0 +1,94 @@
+# Негативна перевірка: тимчасова копія репозиторію з навмисними помилками (справжні файли не змінювались)
+# Внесені помилки:
+#  1) labs-ci.yml: working-directory 01_unittest -> 01_unitest (одруківка)
+#  2) labs-ci.yml: ${{ matrix.python }} -> ${{ matrix.pyton }} (неіснуючий ключ матриці)
+#  3) manual.yml: inputs.lab -> inputs.labb (неоголошений input)
+#  4) cron.yml: '30 7 * * 3' -> '30 7 * * *' (без дня тижня, а README ⭐ вимагає обраний день)
+#  5) python-app.yml: actions/checkout@v7 -> @v4 (застаріла версія)
+#  6) python-app.yml: cd $GITHUB_WORKSPACE/... без лапок (shellcheck SC2086)
+#  7) workflow у 05_github_actions/.github/workflows/ (не в корені — GitHub не побачить)
+#  8) .github/workflows/new-not-added.yml не доданий у git
+$ git diff --stat
+
+$ PATH=/home/ilchik/Лаби/Тестування/testing_labs/05_github_actions/.venv/bin:$PATH actionlint -color=false .github/workflows/*.yml
+.github/workflows/labs-ci.yml:38:31: property "pyton" is not defined in object type {python: number} [expression]
+   |
+38 |           python-version: ${{ matrix.pyton }}
+   |                               ^~~~~~~~~~~~
+.github/workflows/manual.yml:71:13: property "labb" is not defined in object type {lab: string; name: string; python: string; run_cli: bool} [expression]
+   |
+71 |         if: inputs.labb == '01_unittest'
+   |             ^~~~~~~~~~~
+.github/workflows/python-app.yml:59:9: shellcheck reported issue in this script: SC2086:info:1:4: Double quote to prevent globbing and word splitting [shellcheck]
+   |
+59 |         run: cd $GITHUB_WORKSPACE/01_unittest && python -m unittest discover -v
+   |         ^~~~
+exit code: 1
+
+$ python 05_github_actions/tools/check_workflows.py   # повний вивід, код виходу самої перевірки
+== Розташування
+  ПОМИЛКА  workflow не в корені репозиторію — GitHub його не побачить
+
+== .github/workflows/coverage.yml
+  OK       файл відстежується git
+  OK       name: 'coverage-03', тригери: push, pull_request
+  OK       coverage: defaults.run.working-directory '03_coverage' є в git
+  OK       coverage: pip -r requirements.txt (з 03_coverage) є в git
+  OK       coverage: артефакт 03_coverage/coverage.xml, папка 03_coverage є в git
+
+== .github/workflows/cron.yml
+  OK       файл відстежується git
+  OK       name: 'Запуск за розкладом', тригери: schedule, workflow_dispatch
+  ПОМИЛКА  cron '30 7 * * *': день тижня не задано (README ⭐ вимагає обраний день)
+  OK       scheduled: крок 'Тести роботи №1' working-directory '01_unittest' є в git
+
+== .github/workflows/labs-ci.yml
+  OK       файл відстежується git
+  OK       name: 'Тести лабораторних 01–04', тригери: push, pull_request, workflow_dispatch
+  ПОМИЛКА  lab1-unittest: defaults.run.working-directory '01_unitest' НЕМАЄ в git
+  ПОМИЛКА  lab1-unittest: крок 'Тести unittest' working-directory '01_unitest' НЕМАЄ в git
+  OK       lab2-pytest: defaults.run.working-directory '02_pytest' є в git
+  OK       lab2-pytest: cache-dependency-path=02_pytest/requirements.txt є в git
+  OK       lab2-pytest: pip -r requirements.txt (з 02_pytest) є в git
+  OK       lab3-coverage: defaults.run.working-directory '03_coverage' є в git
+  OK       lab3-coverage: cache-dependency-path=03_coverage/requirements.txt є в git
+  OK       lab3-coverage: pip -r requirements.txt (з 03_coverage) є в git
+  OK       lab3-coverage: артефакт 03_coverage/htmlcov/, папка 03_coverage є в git
+  OK       lab3-coverage: files=03_coverage/coverage.xml, папка 03_coverage є в git
+  OK       lab3-coverage: coverage.xml створюється кроком цієї job
+  OK       lab4-integration: defaults.run.working-directory '04_integration_testing' є в git
+  OK       lab4-integration: cache-dependency-path=04_integration_testing/requirements.txt є в git
+  OK       lab4-integration: pip -r requirements.txt (з 04_integration_testing) є в git
+  OK       lab4-integration: артефакт 04_integration_testing/junit-integration.xml, папка 04_integration_testing є в git
+
+== .github/workflows/manual.yml
+  OK       файл відстежується git
+  OK       name: 'Ручний запуск з параметрами', тригери: workflow_dispatch
+  OK       inputs.lab оголошено
+  ПОМИЛКА  inputs.labb НЕ оголошено
+  OK       inputs.name оголошено
+  OK       inputs.python оголошено
+  OK       inputs.run_cli оголошено
+  OK       run-lab: крок '01 unittest' working-directory '01_unittest' є в git
+  OK       run-lab: крок '02 pytest' working-directory '02_pytest' є в git
+  OK       run-lab: pip -r requirements.txt (з 02_pytest) є в git
+  OK       run-lab: крок '04 integration' working-directory '04_integration_testing' є в git
+  OK       run-lab: pip -r requirements.txt (з 04_integration_testing) є в git
+  OK       run-lab: python 03_coverage/cli.py (з .) є в git
+
+== .github/workflows/new-not-added.yml
+  ПОМИЛКА  файл не доданий у git (git add), GitHub його не побачить
+  OK       name: 'Новий без git add', тригери: schedule, workflow_dispatch
+  ПОМИЛКА  cron '30 7 * * *': день тижня не задано (README ⭐ вимагає обраний день)
+  OK       scheduled: крок 'Тести роботи №1' working-directory '01_unittest' є в git
+
+== .github/workflows/python-app.yml
+  OK       файл відстежується git
+  OK       name: 'Python application (Неофіт Ігор)', тригери: push, pull_request
+  ПОМИЛКА  build: actions/checkout@v4, очікувалось @v7
+  OK       build: python 01_unittest/manual_check.py (з .) є в git
+  OK       build: python 03_coverage/cli.py (з .) є в git
+  OK       build: крок 'Test lab 01 with unittest' working-directory '01_unittest' є в git
+
+Workflow: 6, унікальних імен: 6, проблем: 8
+exit code: 1

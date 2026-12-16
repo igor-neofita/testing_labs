@@ -1,0 +1,41 @@
+# Лабораторна №3 (Неофіт Ігор, КН-310): перевірка покриття в CI.
+# Крок з pytest завершиться з помилкою (червоний статус), якщо покриття < 90%.
+name: coverage-03
+
+# Запуск лише при змінах роботи №3 або самого workflow
+# (загальний CI усіх робіт, включно з №3, — у labs-ci.yml)
+on:
+  push:
+    paths:
+      - '03_coverage/**'
+      - '.github/workflows/coverage.yml'
+  pull_request:
+    paths:
+      - '03_coverage/**'
+      - '.github/workflows/coverage.yml'
+
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: 03_coverage
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+
+      - name: Встановлення залежностей
+        run: pip install -r requirements.txt
+
+      - name: Тести з покриттям і порогом 90%
+        run: pytest --cov --cov-branch --cov-report=term-missing --cov-report=xml --cov-fail-under=90
+
+      - name: Завантаження coverage.xml як артефакту
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: coverage-xml
+          path: 03_coverage/coverage.xml

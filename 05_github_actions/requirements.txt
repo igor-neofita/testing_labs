@@ -1,0 +1,7 @@
+# Інструменти локальної перевірки workflow (робота №5)
+PyYAML==6.0.4
+actionlint-py==1.7.12.25
+shellcheck-py==0.11.0.1
+yamllint==1.38.0
+flake8==7.5.0
+uv==0.13.15

@@ -1,0 +1,59 @@
+# Лабораторна №5 (Неофіт Ігор, КН-310).
+# Основа: шаблон GitHub «Python application» (actions/starter-workflows, ci/python-app.yml).
+# Зміни відносно шаблону:
+#   - $default-branch -> main (у шаблоні це заглушка, яку GitHub підставляє лише через UI);
+#   - версії actions оновлено до актуальних (checkout@v7, setup-python@v7), Python 3.10 -> 3.14;
+#   - flake8 перевіряє лише код лабораторних, а не віртуальні середовища;
+#   - замість одного `pytest` у корені (зібрав би тести всіх робіт разом) —
+#     крок «Run Python», який запускає код з попередніх робіт (README, ⭐), і тести роботи №1.
+
+name: Python application (Неофіт Ігор)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+# Мінімальні права токена: workflow лише читає код
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      # 1. Завантажуємо код репозиторію на віртуальну машину
+      - uses: actions/checkout@v7
+
+      # 2. Встановлюємо Python потрібної версії
+      - name: Set up Python 3.14
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+
+      # 3. Встановлюємо інструменти перевірки
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install flake8
+
+      # 4. Лінтер: синтаксичні помилки й невизначені імена зупиняють збірку,
+      #    решта зауважень — лише попередження (--exit-zero)
+      - name: Lint with flake8
+        run: |
+          flake8 . --count --select=E9,F63,F7,F82 --show-source --statistics --extend-exclude=.venv
+          flake8 . --count --exit-zero --max-complexity=10 --max-line-length=127 --statistics --extend-exclude=.venv
+
+      # 5. ⭐ Запуск коду з попередніх занять
+      - name: Run Python
+        run: |
+          python 01_unittest/manual_check.py
+          python 03_coverage/cli.py 03_coverage/sample_figures.txt
+
+      # 6. Тести роботи №1 (unittest зі стандартної бібліотеки, залежності не потрібні)
+      - name: Test lab 01 with unittest
+        working-directory: 01_unittest
+        run: python -m unittest discover -v

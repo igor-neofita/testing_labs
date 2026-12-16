@@ -1,0 +1,39 @@
+# Синтаксис і семантика workflow: actionlint (з shellcheck і pyflakes для run:-скриптів) і yamllint
+# УВАГА: з відносним шляхом у PATH actionlint вимикає shellcheck («resolves to executable in current directory»),
+# тому PATH задано абсолютним шляхом, і в -verbose видно, що правила shellcheck/pyflakes увімкнені.
+$ PATH=/home/ilchik/Лаби/Тестування/testing_labs/05_github_actions/.venv/bin:$PATH actionlint -verbose -color=false .github/workflows/*.yml 2>&1 | grep -E 'shellcheck|pyflakes|Found|Linting [0-9]'
+verbose: Linting 5 files
+verbose: Found 0 parse errors in 0 ms for .github/workflows/python-app.yml
+verbose: Found 0 parse errors in 0 ms for .github/workflows/cron.yml
+verbose: Found 0 parse errors in 0 ms for .github/workflows/manual.yml
+verbose: Found 0 parse errors in 0 ms for .github/workflows/coverage.yml
+verbose: Found 0 parse errors in 12 ms for .github/workflows/labs-ci.yml
+verbose: Found total 0 errors in 19 ms for .github/workflows/coverage.yml
+verbose: Found total 0 errors in 19 ms for .github/workflows/manual.yml
+verbose: Found total 0 errors in 20 ms for .github/workflows/cron.yml
+verbose: Found total 0 errors in 20 ms for .github/workflows/python-app.yml
+verbose: Found total 0 errors in 29 ms for .github/workflows/labs-ci.yml
+verbose: Found 0 errors in 5 files
+exit code: 0
+
+$ PATH=/home/ilchik/Лаби/Тестування/testing_labs/05_github_actions/.venv/bin:$PATH actionlint -color=false .github/workflows/*.yml
+exit code: 0
+
+$ /home/ilchik/Лаби/Тестування/testing_labs/05_github_actions/.venv/bin/yamllint -d '{extends: default, rules: {line-length: {max: 160}, truthy: {check-keys: false}, document-start: disable}}' .github/workflows/
+exit code: 0
+
+# Для порівняння: той самий actionlint з ВІДНОСНИМ шляхом у PATH: shellcheck і pyflakes вимикаються
+$ PATH=05_github_actions/.venv/bin:$PATH actionlint -verbose -color=false .github/workflows/*.yml 2>&1 | grep -E 'was disabled|Found 0 errors in'
+verbose: Rule "shellcheck" was disabled: shellcheck resolves to executable in current directory (./05_github_actions/.venv/bin/shellcheck)
+verbose: Rule "pyflakes" was disabled: pyflakes resolves to executable in current directory (./05_github_actions/.venv/bin/pyflakes)
+verbose: Rule "shellcheck" was disabled: shellcheck resolves to executable in current directory (./05_github_actions/.venv/bin/shellcheck)
+verbose: Rule "pyflakes" was disabled: pyflakes resolves to executable in current directory (./05_github_actions/.venv/bin/pyflakes)
+verbose: Rule "shellcheck" was disabled: shellcheck resolves to executable in current directory (./05_github_actions/.venv/bin/shellcheck)
+verbose: Rule "pyflakes" was disabled: pyflakes resolves to executable in current directory (./05_github_actions/.venv/bin/pyflakes)
+verbose: Rule "shellcheck" was disabled: shellcheck resolves to executable in current directory (./05_github_actions/.venv/bin/shellcheck)
+verbose: Rule "pyflakes" was disabled: pyflakes resolves to executable in current directory (./05_github_actions/.venv/bin/pyflakes)
+verbose: Rule "shellcheck" was disabled: shellcheck resolves to executable in current directory (./05_github_actions/.venv/bin/shellcheck)
+verbose: Rule "pyflakes" was disabled: pyflakes resolves to executable in current directory (./05_github_actions/.venv/bin/pyflakes)
+verbose: Found 0 errors in 5 files
+exit code: 0
+

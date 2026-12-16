@@ -1,0 +1,140 @@
+# Локальне виконання workflow тими самими командами (05_github_actions/tools/local_ci.py), 2026-12-15 00:40 EET
+# Python: 3.12 -> Python 3.12.16, 3.13 -> Python 3.13.18, 3.14 -> Python 3.14.10 (на раннері: 3.12.16 / 3.13.18 / 3.14.11)
+$ python 05_github_actions/tools/local_ci.py .github/workflows/python-app.yml
+
+#### WORKFLOW Python application (Неофіт Ігор) (.github/workflows/python-app.yml), подія: push ####
+
+==== JOB build: build ============================================================
+
+--- крок 1: actions/checkout@v7
+[checkout] 154 файлів з індексу git -> ws-build-single/
+
+--- крок 2: Set up Python 3.14
+[setup-python] python-version: 3.14 -> Python 3.14.10
+
+--- крок 3: Install dependencies
+  $ python -m pip install --upgrade pip
+  $ pip install flake8
+Requirement already satisfied: pip in /tmp/claude-1000/s/135391936008/scratchpad/lci/tmpm6_l_vpa/venv-ws-build-single/lib/python3.14/site-packages (26.2.2)
+Collecting pip
+  Downloading pip-26.3.1-py3-none-any.whl.metadata (4.6 kB)
+Downloading pip-26.3.1-py3-none-any.whl (2.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 2.3 MB/s  0:00:00
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 26.2.2
+    Uninstalling pip-26.2.2:
+      Successfully uninstalled pip-26.2.2
+Successfully installed pip-26.3.1
+Collecting flake8
+  Downloading flake8-7.5.0-py2.py3-none-any.whl.metadata (3.8 kB)
+Collecting mccabe<0.8.0,>=0.7.0 (from flake8)
+  Downloading mccabe-0.7.0-py2.py3-none-any.whl.metadata (5.0 kB)
+Collecting pycodestyle<2.16.0,>=2.15.0 (from flake8)
+  Downloading pycodestyle-2.15.0-py2.py3-none-any.whl.metadata (4.5 kB)
+Collecting pyflakes<4.2.0,>=4.1.0 (from flake8)
+  Downloading pyflakes-4.1.0-py2.py3-none-any.whl.metadata (3.7 kB)
+Downloading flake8-7.5.0-py2.py3-none-any.whl (57 kB)
+Downloading mccabe-0.7.0-py2.py3-none-any.whl (7.3 kB)
+Downloading pycodestyle-2.15.0-py2.py3-none-any.whl (31 kB)
+Downloading pyflakes-4.1.0-py2.py3-none-any.whl (66 kB)
+Installing collected packages: pyflakes, pycodestyle, mccabe, flake8
+
+Successfully installed flake8-7.5.0 mccabe-0.7.0 pycodestyle-2.15.0 pyflakes-4.1.0
+[exit code 0, 4.0 с]
+
+--- крок 4: Lint with flake8
+  $ flake8 . --count --select=E9,F63,F7,F82 --show-source --statistics --extend-exclude=.venv
+  $ flake8 . --count --exit-zero --max-complexity=10 --max-line-length=127 --statistics --extend-exclude=.venv
+0
+0
+[exit code 0, 0.5 с]
+
+--- крок 5: Run Python
+  $ python 01_unittest/manual_check.py
+  $ python 03_coverage/cli.py 03_coverage/sample_figures.txt
+=== Figure: ручна перевірка властивостей ===
+квадрат      довжина=5    кутів=4
+прямокутник  довжина=2.5  кутів=4
+трикутник    довжина=7    кутів=3
+Figure('коло', 1): ValueError: Невідомий тип фігури: 'коло'
+Figure('квадрат', 0): ValueError: Довжина має бути більшою за 0!
+Figure('квадрат', -3): ValueError: Довжина має бути більшою за 0!
+
+=== assert та raise ValueError ===
+check_positive_with_assert(10): 10
+check_positive_with_assert(-1): AssertionError: Число має бути більшим за нуль!
+create_name('Ігор'): 'Ігор'
+create_name(''): ValueError: Ім'я не може бути порожнім
+
+=== Власна перевірка введеного числа ===
+parse_positive_number('42'): 42.0
+parse_positive_number('3,14'): 3.14
+parse_positive_number(' 0.5 '): 0.5
+parse_positive_number('0'): ValueError: Число має бути більшим за нуль
+parse_positive_number('-7'): ValueError: Число має бути більшим за нуль
+parse_positive_number('abc'): ValueError: 'abc' не є числом
+parse_positive_number(''): ValueError: Порожнє введення
+parse_positive_number('inf'): ValueError: Число має бути скінченним
+квадрат: сторона 5.0 см, кутів 4
+трикутник: сторона 2.5 см, кутів 3
+прямокутник: сторона 1.0 см, кутів 4
+[exit code 0, 0.0 с]
+
+--- крок 6: Test lab 01 with unittest
+  $ python -m unittest discover -v
+test_all_figure_types_subtest (tests.test_figure.TestFigure.test_all_figure_types_subtest) ... ok
+test_figure_length (tests.test_figure.TestFigure.test_figure_length) ... ok
+test_figure_lengths_subtest (tests.test_figure.TestFigure.test_figure_lengths_subtest) ... ok
+test_figure_type (tests.test_figure.TestFigure.test_figure_type) ... ok
+test_get_angles (tests.test_figure.TestFigure.test_get_angles) ... ok
+test_known_types_match_angles_table (tests.test_figure.TestFigure.test_known_types_match_angles_table) ... ok
+test_length_wrong_type (tests.test_figure.TestFigure.test_length_wrong_type) ... ok
+test_minimal_positive_length (tests.test_figure.TestFigure.test_minimal_positive_length) ... ok
+test_negative_length (tests.test_figure.TestFigure.test_negative_length) ... ok
+test_unknown_figure_type (tests.test_figure.TestFigure.test_unknown_figure_type) ... ok
+test_zero_length (tests.test_figure.TestFigure.test_zero_length) ... ok
+test_absolute_zero_boundary (tests.test_temperature.TestCelsiusToFahrenheit.test_absolute_zero_boundary) ... ok
+test_subtests (tests.test_temperature.TestCelsiusToFahrenheit.test_subtests) ... ok
+test_with_plain_assert (tests.test_temperature.TestCelsiusToFahrenheit.test_with_plain_assert) ... ok
+test_with_unittest_asserts (tests.test_temperature.TestCelsiusToFahrenheit.test_with_unittest_asserts) ... ok
+test_wrong_type (tests.test_temperature.TestCelsiusToFahrenheit.test_wrong_type) ... ok
+test_count_symbols (tests.test_text_utils.TestCountSymbols.test_count_symbols) ... ok
+test_count_symbols_spaces_and_unicode (tests.test_text_utils.TestCountSymbols.test_count_symbols_spaces_and_unicode) ... ok
+test_digits_and_letters (tests.test_text_utils.TestCountVowels.test_digits_and_letters) ... ok
+test_digits_only (tests.test_text_utils.TestCountVowels.test_digits_only) ... ok
+test_empty_string (tests.test_text_utils.TestCountVowels.test_empty_string) ... ok
+test_latin_word (tests.test_text_utils.TestCountVowels.test_latin_word) ... ok
+test_mixed_languages (tests.test_text_utils.TestCountVowels.test_mixed_languages) ... ok
+test_no_vowels (tests.test_text_utils.TestCountVowels.test_no_vowels) ... ok
+test_not_a_string (tests.test_text_utils.TestCountVowels.test_not_a_string) ... ok
+test_ukrainian_letters (tests.test_text_utils.TestCountVowels.test_ukrainian_letters) ... ok
+test_upper_case (tests.test_text_utils.TestCountVowels.test_upper_case) ... ok
+test_assert_fails_for_negative (tests.test_validators.TestAssertAndValueError.test_assert_fails_for_negative) ... ok
+test_assert_positive (tests.test_validators.TestAssertAndValueError.test_assert_positive) ... ok
+test_create_empty_name (tests.test_validators.TestAssertAndValueError.test_create_empty_name) ... ok
+test_create_name (tests.test_validators.TestAssertAndValueError.test_create_name) ... ok
+test_divide (tests.test_validators.TestDivide.test_divide) ... ok
+test_divide_by_zero (tests.test_validators.TestDivide.test_divide_by_zero) ... ok
+test_ask_until_valid_gives_up (tests.test_validators.TestInputWithMock.test_ask_until_valid_gives_up) ... ok
+test_ask_until_valid_retries (tests.test_validators.TestInputWithMock.test_ask_until_valid_retries) ... ok
+test_read_negative_number (tests.test_validators.TestInputWithMock.test_read_negative_number) ... ok
+test_read_positive_number (tests.test_validators.TestInputWithMock.test_read_positive_number) ... ok
+test_read_positive_number_default_prompt (tests.test_validators.TestInputWithMock.test_read_positive_number_default_prompt) ... ok
+test_boundary_values (tests.test_validators.TestParsePositiveNumber.test_boundary_values) ... ok
+test_invalid_input (tests.test_validators.TestParsePositiveNumber.test_invalid_input) ... ok
+test_not_a_string (tests.test_validators.TestParsePositiveNumber.test_not_a_string) ... ok
+test_valid_input (tests.test_validators.TestParsePositiveNumber.test_valid_input) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.002s
+
+OK
+[exit code 0, 0.1 с]
+
+==> job build : success
+
+#### ПІДСУМОК ####################################################################
+build                запусків: 1  success                    -> success
+workflow: success; тимчасову папку видалено: True
+exit code: 0

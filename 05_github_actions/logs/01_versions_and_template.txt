@@ -1,0 +1,67 @@
+# Актуальні версії actions (публічний GitHub REST API без авторизації), 2026-12-14 21:20 UTC
+$ curl -s https://api.github.com/repos/actions/checkout/releases/latest | python3 -c 'import json,sys; d=json.load(sys.stdin); print(d["tag_name"], d["published_at"])'
+v7.0.1 2026-07-20T15:10:05Z
+exit code: 0
+
+$ curl -s https://api.github.com/repos/actions/setup-python/releases/latest | python3 -c 'import json,sys; d=json.load(sys.stdin); print(d["tag_name"], d["published_at"])'
+v7.1.0 2026-10-22T02:56:04Z
+exit code: 0
+
+$ curl -s https://api.github.com/repos/actions/upload-artifact/releases/latest | python3 -c 'import json,sys; d=json.load(sys.stdin); print(d["tag_name"], d["published_at"])'
+v7.0.2 2026-10-07T10:08:14Z
+exit code: 0
+
+$ curl -s https://api.github.com/repos/codecov/codecov-action/releases/latest | python3 -c 'import json,sys; d=json.load(sys.stdin); print(d["tag_name"], d["published_at"])'
+v7.1.1 2026-09-17T00:48:02Z
+exit code: 0
+
+# Версії Python, доступні на раннерах (actions/python-versions), останні патчі гілок 3.12–3.14
+$ curl -s 'https://api.github.com/repos/actions/python-versions/releases?per_page=100' | python3 -c 'import json,sys,re; tags=[r["tag_name"] for r in json.load(sys.stdin)]; [print(max((t for t in tags if t.startswith(v+".")), key=lambda t: [int(x) for x in re.findall(r"\d+", t.split("-")[0])])) for v in ("3.12","3.13","3.14")]'
+3.12.16-40260402378
+3.13.18-40336726450
+3.14.11-48195171397
+exit code: 0
+
+# Шаблон «Python application», з якого починається python-app.yml
+$ curl -s https://raw.githubusercontent.com/actions/starter-workflows/main/ci/python-app.yml
+# This workflow will install Python dependencies, run tests and lint with a single version of Python
+# For more information see: https://docs.github.com/en/actions/automating-builds-and-tests/building-and-testing-python
+
+name: Python application
+
+on:
+  push:
+    branches: [ $default-branch ]
+  pull_request:
+    branches: [ $default-branch ]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v4
+    - name: Set up Python 3.10
+      uses: actions/setup-python@v3
+      with:
+        python-version: "3.10"
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install flake8 pytest
+        if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+    - name: Lint with flake8
+      run: |
+        # stop the build if there are Python syntax errors or undefined names
+        flake8 . --count --select=E9,F63,F7,F82 --show-source --statistics
+        # exit-zero treats all errors as warnings. The GitHub editor is 127 chars wide
+        flake8 . --count --exit-zero --max-complexity=10 --max-line-length=127 --statistics
+    - name: Test with pytest
+      run: |
+        pytest
+exit code: 0
+

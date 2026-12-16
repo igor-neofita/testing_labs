@@ -1,0 +1,35 @@
+# Лабораторна №5 (Неофіт Ігор, КН-310): запуск за розкладом.
+# README (⭐): обраний день тижня та інша година; виконати лише ОДИН раз,
+# щоб не витрачати хвилини. Після першого запуску за розкладом вимкніть workflow:
+# Actions -> «Запуск за розкладом» -> «...» -> Disable workflow.
+
+name: Запуск за розкладом
+
+on:
+  schedule:
+    # хвилина година день-місяця місяць день-тижня (час UTC)
+    # 07:30 UTC щосереди = 09:30 за Києвом узимку (UTC+2), 10:30 влітку (UTC+3)
+    - cron: '30 7 * * 3'
+  workflow_dispatch:     # щоб перевірити вручну, не чекаючи середи
+
+permissions:
+  contents: read
+
+jobs:
+  scheduled:
+    name: Перевірка за розкладом
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      - name: Чим запущено
+        run: |
+          echo "Подія: ${{ github.event_name }}"
+          echo "Розклад: ${{ github.event.schedule }}"
+          python -c 'import datetime; print(f"Старт (UTC): {datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M}")'
+      - name: Тести роботи №1
+        working-directory: 01_unittest
+        run: python -m unittest discover

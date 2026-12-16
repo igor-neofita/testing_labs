@@ -1,0 +1,98 @@
+# Лабораторна №5 (Неофіт Ігор, КН-310): ручний запуск з параметрами та умови if:.
+# Запуск: вкладка Actions -> «Ручний запуск з параметрами» -> Run workflow.
+
+name: Ручний запуск з параметрами
+
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: "Хто запускає (Executer = привітання пропускається)"
+        required: true
+        default: Executer
+        type: string
+      lab:
+        description: "Яку лабораторну перевірити"
+        required: true
+        default: all
+        type: choice
+        options:
+          - all
+          - 01_unittest
+          - 02_pytest
+          - 04_integration_testing
+      python:
+        description: "Версія Python"
+        required: true
+        default: "3.14"
+        type: choice
+        options: ["3.12", "3.13", "3.14"]
+      run_cli:
+        description: "Запустити cli.py з роботи №3"
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  greet:
+    name: Привітання
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # ⭐ умова на рівні кроку: при значенні за замовчуванням крок пропускається (skipped)
+      - name: Send greeting
+        if: inputs.name != 'Executer'
+        env:
+          NAME: ${{ inputs.name }}   # через env, а не прямо в скрипт: захист від ін'єкції в shell
+        run: echo "Hello, $NAME! Обрано lab=${{ inputs.lab }}, Python ${{ inputs.python }}"
+      - name: Default user
+        if: inputs.name == 'Executer'
+        run: echo "Ім'я не передано (Executer) — привітання пропущено"
+
+  run-lab:
+    name: "Перевірка: ${{ inputs.lab }} (Python ${{ inputs.python }})"
+    needs: greet
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ inputs.python }}
+      - name: Версія Python і час запуску
+        run: |
+          python --version
+          python -c 'import datetime; print(f"Workflow стартував: {datetime.datetime.now()}")'
+      # ⭐ умови: кожен крок виконується лише для обраної роботи або для all
+      - name: 01 unittest
+        if: inputs.lab == 'all' || inputs.lab == '01_unittest'
+        working-directory: 01_unittest
+        run: python -m unittest discover -v
+      - name: 02 pytest
+        if: inputs.lab == 'all' || inputs.lab == '02_pytest'
+        working-directory: 02_pytest
+        run: |
+          pip install -r requirements.txt
+          pytest -q
+      - name: 04 integration
+        if: inputs.lab == 'all' || inputs.lab == '04_integration_testing'
+        working-directory: 04_integration_testing
+        run: |
+          pip install -r requirements.txt
+          pytest -m integration -q
+      - name: cli.py з роботи №3
+        if: inputs.run_cli
+        run: python 03_coverage/cli.py 03_coverage/sample_figures.txt
+
+  # ⭐ умова на рівні job: виконується лише якщо ім'я не передано
+  goodbye:
+    name: Прощання
+    if: inputs.name == 'Executer'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Say goodbye
+        run: echo "Goodbye, Executer"

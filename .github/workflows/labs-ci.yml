@@ -1,0 +1,172 @@
+# Лабораторна №5 (Неофіт Ігор, КН-310): тести всіх лабораторних робіт 01–04.
+# Показує: кілька jobs, залежності між ними (needs), матрицю версій Python,
+# кеш pip, підсумок у GITHUB_STEP_SUMMARY, артефакти та умови if:.
+
+name: Тести лабораторних 01–04
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Новий push у ту саму гілку скасовує попередній незавершений запуск
+concurrency:
+  group: labs-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lab1-unittest:
+    name: "01 unittest (Python ${{ matrix.python }})"
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.12", "3.13", "3.14"]
+    defaults:
+      run:
+        working-directory: 01_unittest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Тести unittest
+        run: python -m unittest discover -v
+
+  lab2-pytest:
+    name: "02 pytest (Python ${{ matrix.python }})"
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.12", "3.13", "3.14"]
+    defaults:
+      run:
+        working-directory: 02_pytest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: 02_pytest/requirements.txt
+      - name: Встановлення залежностей
+        run: pip install -r requirements.txt
+      - name: Тести pytest
+        run: pytest -v
+      - name: Лише тести з маркером unit
+        run: pytest -m unit -v
+
+  lab3-coverage:
+    name: "03 coverage (поріг 90%)"
+    needs: lab2-pytest          # робота №3 побудована на коді роботи №2
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: 03_coverage
+    env:
+      CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: 03_coverage/requirements.txt
+      - name: Встановлення залежностей
+        run: pip install -r requirements.txt
+      - name: Тести з покриттям і порогом 90%
+        run: pytest --cov --cov-branch --cov-report=term-missing --cov-report=xml --cov-report=html --cov-fail-under=90
+      - name: Таблиця покриття у підсумок запуску
+        if: always()
+        run: |
+          {
+            echo "### Покриття 03_coverage"
+            coverage report --format=markdown || true
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: HTML-звіт покриття як артефакт
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: htmlcov-03
+          path: 03_coverage/htmlcov/
+          if-no-files-found: warn
+          retention-days: 7
+      # Додатково (README): відправка в Codecov лише якщо додано секрет CODECOV_TOKEN
+      - name: Відправка покриття в Codecov
+        if: env.CODECOV_TOKEN != ''
+        uses: codecov/codecov-action@v7
+        with:
+          token: ${{ env.CODECOV_TOKEN }}
+          files: 03_coverage/coverage.xml
+          fail_ci_if_error: false
+
+  lab4-integration:
+    name: "04 integration (Python ${{ matrix.python }})"
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.12", "3.13", "3.14"]
+    defaults:
+      run:
+        working-directory: 04_integration_testing
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: 04_integration_testing/requirements.txt
+      - name: Встановлення залежностей
+        run: pip install -r requirements.txt
+      - name: Юніт-тести (маркер unit)
+        run: pytest -m unit -v
+      - name: Інтеграційні тести (маркер integration) + JUnit XML
+        run: pytest -m integration -v --junitxml=junit-integration.xml
+      - name: JUnit-звіт як артефакт
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: junit-04-py${{ matrix.python }}
+          path: 04_integration_testing/junit-integration.xml
+          if-no-files-found: warn
+          retention-days: 7
+
+  summary:
+    name: Підсумок
+    needs: [lab1-unittest, lab2-pytest, lab3-coverage, lab4-integration]
+    if: always()               # виконується навіть якщо якась робота впала
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Таблиця результатів
+        env:
+          R1: ${{ needs.lab1-unittest.result }}
+          R2: ${{ needs.lab2-pytest.result }}
+          R3: ${{ needs.lab3-coverage.result }}
+          R4: ${{ needs.lab4-integration.result }}
+        run: |
+          {
+            echo "### Результати лабораторних (Неофіт Ігор, КН-310)"
+            echo "| Робота | Результат |"
+            echo "|---|---|"
+            echo "| 01 unittest | $R1 |"
+            echo "| 02 pytest | $R2 |"
+            echo "| 03 coverage | $R3 |"
+            echo "| 04 integration | $R4 |"
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Червоний статус, якщо хоч одна робота не пройшла
+        if: contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled')
+        run: |
+          echo "Є роботи з результатом failure/cancelled"
+          exit 1

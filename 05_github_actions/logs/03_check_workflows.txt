@@ -1,0 +1,73 @@
+# Перевірка шляхів, working-directory, inputs, cron і версій actions відносно файлів у git (05_github_actions/tools/check_workflows.py)
+$ /home/ilchik/Лаби/Тестування/testing_labs/05_github_actions/.venv/bin/python 05_github_actions/tools/check_workflows.py
+== Розташування
+  OK       workflow-файли лише в .github/workflows/ кореня репозиторію
+
+== .github/workflows/coverage.yml
+  OK       файл відстежується git
+  OK       name: 'coverage-03', тригери: push, pull_request
+  OK       coverage: defaults.run.working-directory '03_coverage' є в git
+  OK       coverage: pip -r requirements.txt (з 03_coverage) є в git
+  OK       coverage: артефакт 03_coverage/coverage.xml, папка 03_coverage є в git
+
+== .github/workflows/cron.yml
+  OK       файл відстежується git
+  OK       name: 'Запуск за розкладом', тригери: schedule, workflow_dispatch
+  OK       cron '30 7 * * 3' = 07:30 UTC, день тижня 3
+  OK       scheduled: крок 'Тести роботи №1' working-directory '01_unittest' є в git
+
+== .github/workflows/labs-ci.yml
+  OK       файл відстежується git
+  OK       name: 'Тести лабораторних 01–04', тригери: push, pull_request, workflow_dispatch
+  OK       lab1-unittest: defaults.run.working-directory '01_unittest' є в git
+  OK       lab2-pytest: defaults.run.working-directory '02_pytest' є в git
+  OK       lab2-pytest: cache-dependency-path=02_pytest/requirements.txt є в git
+  OK       lab2-pytest: pip -r requirements.txt (з 02_pytest) є в git
+  OK       lab3-coverage: defaults.run.working-directory '03_coverage' є в git
+  OK       lab3-coverage: cache-dependency-path=03_coverage/requirements.txt є в git
+  OK       lab3-coverage: pip -r requirements.txt (з 03_coverage) є в git
+  OK       lab3-coverage: артефакт 03_coverage/htmlcov/, папка 03_coverage є в git
+  OK       lab3-coverage: files=03_coverage/coverage.xml, папка 03_coverage є в git
+  OK       lab3-coverage: coverage.xml створюється кроком цієї job
+  OK       lab4-integration: defaults.run.working-directory '04_integration_testing' є в git
+  OK       lab4-integration: cache-dependency-path=04_integration_testing/requirements.txt є в git
+  OK       lab4-integration: pip -r requirements.txt (з 04_integration_testing) є в git
+  OK       lab4-integration: артефакт 04_integration_testing/junit-integration.xml, папка 04_integration_testing є в git
+
+== .github/workflows/manual.yml
+  OK       файл відстежується git
+  OK       name: 'Ручний запуск з параметрами', тригери: workflow_dispatch
+  OK       inputs.lab оголошено
+  OK       inputs.name оголошено
+  OK       inputs.python оголошено
+  OK       inputs.run_cli оголошено
+  OK       run-lab: крок '01 unittest' working-directory '01_unittest' є в git
+  OK       run-lab: крок '02 pytest' working-directory '02_pytest' є в git
+  OK       run-lab: pip -r requirements.txt (з 02_pytest) є в git
+  OK       run-lab: крок '04 integration' working-directory '04_integration_testing' є в git
+  OK       run-lab: pip -r requirements.txt (з 04_integration_testing) є в git
+  OK       run-lab: python 03_coverage/cli.py (з .) є в git
+
+== .github/workflows/python-app.yml
+  OK       файл відстежується git
+  OK       name: 'Python application (Неофіт Ігор)', тригери: push, pull_request
+  OK       build: python 01_unittest/manual_check.py (з .) є в git
+  OK       build: python 03_coverage/cli.py (з .) є в git
+  OK       build: крок 'Test lab 01 with unittest' working-directory '01_unittest' є в git
+
+Workflow: 5, унікальних імен: 5, проблем: 0
+exit code: 0
+
+# Тригери coverage.yml: фільтр paths (запуск лише при змінах роботи №3)
+$ /home/ilchik/Лаби/Тестування/testing_labs/05_github_actions/.venv/bin/python -c 'import yaml; d=yaml.safe_load(open(".github/workflows/coverage.yml")); [print(e, d[True][e]) for e in d[True]]'
+push {'paths': ['03_coverage/**', '.github/workflows/coverage.yml']}
+pull_request {'paths': ['03_coverage/**', '.github/workflows/coverage.yml']}
+exit code: 0
+
+# Найближчі 3 запуски cron '30 7 * * 3' (середа, 07:30 UTC), обчислено від поточного часу
+$ python3 -c 'import datetime as d; from zoneinfo import ZoneInfo as Z; now=d.datetime.now(d.timezone.utc); t=now.replace(hour=7,minute=30,second=0,microsecond=0); t+=d.timedelta(days=(2-t.weekday())%7); t+=d.timedelta(days=7) if t<=now else d.timedelta(0); [print((t+d.timedelta(weeks=i)).strftime("%Y-%m-%d %a %H:%M UTC"), "=", (t+d.timedelta(weeks=i)).astimezone(Z("Europe/Kyiv")).strftime("%H:%M за Києвом")) for i in range(3)]'
+2026-12-16 Wed 07:30 UTC = 09:30 за Києвом
+2026-12-23 Wed 07:30 UTC = 09:30 за Києвом
+2026-12-30 Wed 07:30 UTC = 09:30 за Києвом
+exit code: 0
+

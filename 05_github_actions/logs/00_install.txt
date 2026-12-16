@@ -1,0 +1,59 @@
+# Встановлення інструментів локальної перевірки (05_github_actions/.venv) і додаткових версій Python для матриці
+# venv уже створено командою: python -m venv 05_github_actions/.venv
+$ 05_github_actions/.venv/bin/pip install -r 05_github_actions/requirements.txt
+Requirement already satisfied: PyYAML==6.0.4 in ./05_github_actions/.venv/lib/python3.14/site-packages (from -r 05_github_actions/requirements.txt (line 2)) (6.0.4)
+Requirement already satisfied: actionlint-py==1.7.12.25 in ./05_github_actions/.venv/lib/python3.14/site-packages (from -r 05_github_actions/requirements.txt (line 3)) (1.7.12.25)
+Requirement already satisfied: shellcheck-py==0.11.0.1 in ./05_github_actions/.venv/lib/python3.14/site-packages (from -r 05_github_actions/requirements.txt (line 4)) (0.11.0.1)
+Requirement already satisfied: yamllint==1.38.0 in ./05_github_actions/.venv/lib/python3.14/site-packages (from -r 05_github_actions/requirements.txt (line 5)) (1.38.0)
+Requirement already satisfied: flake8==7.5.0 in ./05_github_actions/.venv/lib/python3.14/site-packages (from -r 05_github_actions/requirements.txt (line 6)) (7.5.0)
+Requirement already satisfied: uv==0.13.15 in ./05_github_actions/.venv/lib/python3.14/site-packages (from -r 05_github_actions/requirements.txt (line 7)) (0.13.15)
+Requirement already satisfied: pathspec>=1.0.0 in ./05_github_actions/.venv/lib/python3.14/site-packages (from yamllint==1.38.0->-r 05_github_actions/requirements.txt (line 5)) (1.1.1)
+Requirement already satisfied: mccabe<0.8.0,>=0.7.0 in ./05_github_actions/.venv/lib/python3.14/site-packages (from flake8==7.5.0->-r 05_github_actions/requirements.txt (line 6)) (0.7.0)
+Requirement already satisfied: pycodestyle<2.16.0,>=2.15.0 in ./05_github_actions/.venv/lib/python3.14/site-packages (from flake8==7.5.0->-r 05_github_actions/requirements.txt (line 6)) (2.15.0)
+Requirement already satisfied: pyflakes<4.2.0,>=4.1.0 in ./05_github_actions/.venv/lib/python3.14/site-packages (from flake8==7.5.0->-r 05_github_actions/requirements.txt (line 6)) (4.1.0)
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /home/ilchik/Лаби/Тестування/testing_labs/05_github_actions/.venv/bin/python3.14 -m pip install --upgrade pip
+exit code: 0
+
+$ 05_github_actions/.venv/bin/pip freeze
+actionlint_py==1.7.12.25
+flake8==7.5.0
+mccabe==0.7.0
+pathspec==1.1.1
+pycodestyle==2.15.0
+pyflakes==4.1.0
+PyYAML==6.0.4
+shellcheck_py==0.11.0.1
+uv==0.13.15
+yamllint==1.38.0
+exit code: 0
+
+$ 05_github_actions/.venv/bin/actionlint -version
+1.7.12
+installed by downloading from release page
+built with go1.26.1 compiler for linux/amd64
+exit code: 0
+
+$ 05_github_actions/.venv/bin/shellcheck --version
+ShellCheck - shell script analysis tool
+version: 0.11.0
+license: GNU General Public License, version 3
+website: https://www.shellcheck.net
+exit code: 0
+
+$ 05_github_actions/.venv/bin/yamllint --version
+yamllint 1.38.0
+exit code: 0
+
+# Python 3.12 і 3.13 для локальної матриці (на раннері їх ставить actions/setup-python); --no-bin: не чіпати ~/.local/bin
+$ UV_PYTHON_INSTALL_DIR=/tmp/claude-1000/s/135391936008/scratchpad/tools/pythons 05_github_actions/.venv/bin/uv python install --no-bin 3.12 3.13
+All requested versions already installed
+exit code: 0
+
+$ /tmp/claude-1000/s/135391936008/scratchpad/tools/pythons/cpython-3.12-linux-x86_64-gnu/bin/python3.12 --version; /tmp/claude-1000/s/135391936008/scratchpad/tools/pythons/cpython-3.13-linux-x86_64-gnu/bin/python3.13 --version; /usr/bin/python3.14 --version
+Python 3.12.16
+Python 3.13.18
+Python 3.14.10
+exit code: 0
+

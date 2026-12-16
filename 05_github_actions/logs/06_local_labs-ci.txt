@@ -1,0 +1,1176 @@
+# Локальне виконання workflow тими самими командами (05_github_actions/tools/local_ci.py), 2026-12-15 00:40 EET
+# Python: 3.12 -> Python 3.12.16, 3.13 -> Python 3.13.18, 3.14 -> Python 3.14.10 (на раннері: 3.12.16 / 3.13.18 / 3.14.11)
+$ python 05_github_actions/tools/local_ci.py .github/workflows/labs-ci.yml
+
+#### WORKFLOW Тести лабораторних 01–04 (.github/workflows/labs-ci.yml), подія: push ####
+
+==== JOB lab1-unittest: 01 unittest (Python 3.12) ================================
+
+--- крок 1: actions/checkout@v7
+[checkout] 154 файлів з індексу git -> ws-lab1-unittest-3.12/
+
+--- крок 2: actions/setup-python@v7
+[setup-python] python-version: 3.12 -> Python 3.12.16
+
+--- крок 3: Тести unittest
+  $ python -m unittest discover -v
+test_all_figure_types_subtest (tests.test_figure.TestFigure.test_all_figure_types_subtest) ... ok
+test_figure_length (tests.test_figure.TestFigure.test_figure_length) ... ok
+test_figure_lengths_subtest (tests.test_figure.TestFigure.test_figure_lengths_subtest) ... ok
+test_figure_type (tests.test_figure.TestFigure.test_figure_type) ... ok
+test_get_angles (tests.test_figure.TestFigure.test_get_angles) ... ok
+test_known_types_match_angles_table (tests.test_figure.TestFigure.test_known_types_match_angles_table) ... ok
+test_length_wrong_type (tests.test_figure.TestFigure.test_length_wrong_type) ... ok
+test_minimal_positive_length (tests.test_figure.TestFigure.test_minimal_positive_length) ... ok
+test_negative_length (tests.test_figure.TestFigure.test_negative_length) ... ok
+test_unknown_figure_type (tests.test_figure.TestFigure.test_unknown_figure_type) ... ok
+test_zero_length (tests.test_figure.TestFigure.test_zero_length) ... ok
+test_absolute_zero_boundary (tests.test_temperature.TestCelsiusToFahrenheit.test_absolute_zero_boundary) ... ok
+test_subtests (tests.test_temperature.TestCelsiusToFahrenheit.test_subtests) ... ok
+test_with_plain_assert (tests.test_temperature.TestCelsiusToFahrenheit.test_with_plain_assert) ... ok
+test_with_unittest_asserts (tests.test_temperature.TestCelsiusToFahrenheit.test_with_unittest_asserts) ... ok
+test_wrong_type (tests.test_temperature.TestCelsiusToFahrenheit.test_wrong_type) ... ok
+test_count_symbols (tests.test_text_utils.TestCountSymbols.test_count_symbols) ... ok
+test_count_symbols_spaces_and_unicode (tests.test_text_utils.TestCountSymbols.test_count_symbols_spaces_and_unicode) ... ok
+test_digits_and_letters (tests.test_text_utils.TestCountVowels.test_digits_and_letters) ... ok
+test_digits_only (tests.test_text_utils.TestCountVowels.test_digits_only) ... ok
+test_empty_string (tests.test_text_utils.TestCountVowels.test_empty_string) ... ok
+test_latin_word (tests.test_text_utils.TestCountVowels.test_latin_word) ... ok
+test_mixed_languages (tests.test_text_utils.TestCountVowels.test_mixed_languages) ... ok
+test_no_vowels (tests.test_text_utils.TestCountVowels.test_no_vowels) ... ok
+test_not_a_string (tests.test_text_utils.TestCountVowels.test_not_a_string) ... ok
+test_ukrainian_letters (tests.test_text_utils.TestCountVowels.test_ukrainian_letters) ... ok
+test_upper_case (tests.test_text_utils.TestCountVowels.test_upper_case) ... ok
+test_assert_fails_for_negative (tests.test_validators.TestAssertAndValueError.test_assert_fails_for_negative) ... ok
+test_assert_positive (tests.test_validators.TestAssertAndValueError.test_assert_positive) ... ok
+test_create_empty_name (tests.test_validators.TestAssertAndValueError.test_create_empty_name) ... ok
+test_create_name (tests.test_validators.TestAssertAndValueError.test_create_name) ... ok
+test_divide (tests.test_validators.TestDivide.test_divide) ... ok
+test_divide_by_zero (tests.test_validators.TestDivide.test_divide_by_zero) ... ok
+test_ask_until_valid_gives_up (tests.test_validators.TestInputWithMock.test_ask_until_valid_gives_up) ... ok
+test_ask_until_valid_retries (tests.test_validators.TestInputWithMock.test_ask_until_valid_retries) ... ok
+test_read_negative_number (tests.test_validators.TestInputWithMock.test_read_negative_number) ... ok
+test_read_positive_number (tests.test_validators.TestInputWithMock.test_read_positive_number) ... ok
+test_read_positive_number_default_prompt (tests.test_validators.TestInputWithMock.test_read_positive_number_default_prompt) ... ok
+test_boundary_values (tests.test_validators.TestParsePositiveNumber.test_boundary_values) ... ok
+test_invalid_input (tests.test_validators.TestParsePositiveNumber.test_invalid_input) ... ok
+test_not_a_string (tests.test_validators.TestParsePositiveNumber.test_not_a_string) ... ok
+test_valid_input (tests.test_validators.TestParsePositiveNumber.test_valid_input) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.002s
+
+OK
+[exit code 0, 0.1 с]
+
+==> job lab1-unittest 3.12: success
+
+==== JOB lab1-unittest: 01 unittest (Python 3.13) ================================
+
+--- крок 1: actions/checkout@v7
+[checkout] 154 файлів з індексу git -> ws-lab1-unittest-3.13/
+
+--- крок 2: actions/setup-python@v7
+[setup-python] python-version: 3.13 -> Python 3.13.18
+
+--- крок 3: Тести unittest
+  $ python -m unittest discover -v
+test_all_figure_types_subtest (tests.test_figure.TestFigure.test_all_figure_types_subtest) ... ok
+test_figure_length (tests.test_figure.TestFigure.test_figure_length) ... ok
+test_figure_lengths_subtest (tests.test_figure.TestFigure.test_figure_lengths_subtest) ... ok
+test_figure_type (tests.test_figure.TestFigure.test_figure_type) ... ok
+test_get_angles (tests.test_figure.TestFigure.test_get_angles) ... ok
+test_known_types_match_angles_table (tests.test_figure.TestFigure.test_known_types_match_angles_table) ... ok
+test_length_wrong_type (tests.test_figure.TestFigure.test_length_wrong_type) ... ok
+test_minimal_positive_length (tests.test_figure.TestFigure.test_minimal_positive_length) ... ok
+test_negative_length (tests.test_figure.TestFigure.test_negative_length) ... ok
+test_unknown_figure_type (tests.test_figure.TestFigure.test_unknown_figure_type) ... ok
+test_zero_length (tests.test_figure.TestFigure.test_zero_length) ... ok
+test_absolute_zero_boundary (tests.test_temperature.TestCelsiusToFahrenheit.test_absolute_zero_boundary) ... ok
+test_subtests (tests.test_temperature.TestCelsiusToFahrenheit.test_subtests) ... ok
+test_with_plain_assert (tests.test_temperature.TestCelsiusToFahrenheit.test_with_plain_assert) ... ok
+test_with_unittest_asserts (tests.test_temperature.TestCelsiusToFahrenheit.test_with_unittest_asserts) ... ok
+test_wrong_type (tests.test_temperature.TestCelsiusToFahrenheit.test_wrong_type) ... ok
+test_count_symbols (tests.test_text_utils.TestCountSymbols.test_count_symbols) ... ok
+test_count_symbols_spaces_and_unicode (tests.test_text_utils.TestCountSymbols.test_count_symbols_spaces_and_unicode) ... ok
+test_digits_and_letters (tests.test_text_utils.TestCountVowels.test_digits_and_letters) ... ok
+test_digits_only (tests.test_text_utils.TestCountVowels.test_digits_only) ... ok
+test_empty_string (tests.test_text_utils.TestCountVowels.test_empty_string) ... ok
+test_latin_word (tests.test_text_utils.TestCountVowels.test_latin_word) ... ok
+test_mixed_languages (tests.test_text_utils.TestCountVowels.test_mixed_languages) ... ok
+test_no_vowels (tests.test_text_utils.TestCountVowels.test_no_vowels) ... ok
+test_not_a_string (tests.test_text_utils.TestCountVowels.test_not_a_string) ... ok
+test_ukrainian_letters (tests.test_text_utils.TestCountVowels.test_ukrainian_letters) ... ok
+test_upper_case (tests.test_text_utils.TestCountVowels.test_upper_case) ... ok
+test_assert_fails_for_negative (tests.test_validators.TestAssertAndValueError.test_assert_fails_for_negative) ... ok
+test_assert_positive (tests.test_validators.TestAssertAndValueError.test_assert_positive) ... ok
+test_create_empty_name (tests.test_validators.TestAssertAndValueError.test_create_empty_name) ... ok
+test_create_name (tests.test_validators.TestAssertAndValueError.test_create_name) ... ok
+test_divide (tests.test_validators.TestDivide.test_divide) ... ok
+test_divide_by_zero (tests.test_validators.TestDivide.test_divide_by_zero) ... ok
+test_ask_until_valid_gives_up (tests.test_validators.TestInputWithMock.test_ask_until_valid_gives_up) ... ok
+test_ask_until_valid_retries (tests.test_validators.TestInputWithMock.test_ask_until_valid_retries) ... ok
+test_read_negative_number (tests.test_validators.TestInputWithMock.test_read_negative_number) ... ok
+test_read_positive_number (tests.test_validators.TestInputWithMock.test_read_positive_number) ... ok
+test_read_positive_number_default_prompt (tests.test_validators.TestInputWithMock.test_read_positive_number_default_prompt) ... ok
+test_boundary_values (tests.test_validators.TestParsePositiveNumber.test_boundary_values) ... ok
+test_invalid_input (tests.test_validators.TestParsePositiveNumber.test_invalid_input) ... ok
+test_not_a_string (tests.test_validators.TestParsePositiveNumber.test_not_a_string) ... ok
+test_valid_input (tests.test_validators.TestParsePositiveNumber.test_valid_input) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.002s
+
+OK
+[exit code 0, 0.1 с]
+
+==> job lab1-unittest 3.13: success
+
+==== JOB lab1-unittest: 01 unittest (Python 3.14) ================================
+
+--- крок 1: actions/checkout@v7
+[checkout] 154 файлів з індексу git -> ws-lab1-unittest-3.14/
+
+--- крок 2: actions/setup-python@v7
+[setup-python] python-version: 3.14 -> Python 3.14.10
+
+--- крок 3: Тести unittest
+  $ python -m unittest discover -v
+test_all_figure_types_subtest (tests.test_figure.TestFigure.test_all_figure_types_subtest) ... ok
+test_figure_length (tests.test_figure.TestFigure.test_figure_length) ... ok
+test_figure_lengths_subtest (tests.test_figure.TestFigure.test_figure_lengths_subtest) ... ok
+test_figure_type (tests.test_figure.TestFigure.test_figure_type) ... ok
+test_get_angles (tests.test_figure.TestFigure.test_get_angles) ... ok
+test_known_types_match_angles_table (tests.test_figure.TestFigure.test_known_types_match_angles_table) ... ok
+test_length_wrong_type (tests.test_figure.TestFigure.test_length_wrong_type) ... ok
+test_minimal_positive_length (tests.test_figure.TestFigure.test_minimal_positive_length) ... ok
+test_negative_length (tests.test_figure.TestFigure.test_negative_length) ... ok
+test_unknown_figure_type (tests.test_figure.TestFigure.test_unknown_figure_type) ... ok
+test_zero_length (tests.test_figure.TestFigure.test_zero_length) ... ok
+test_absolute_zero_boundary (tests.test_temperature.TestCelsiusToFahrenheit.test_absolute_zero_boundary) ... ok
+test_subtests (tests.test_temperature.TestCelsiusToFahrenheit.test_subtests) ... ok
+test_with_plain_assert (tests.test_temperature.TestCelsiusToFahrenheit.test_with_plain_assert) ... ok
+test_with_unittest_asserts (tests.test_temperature.TestCelsiusToFahrenheit.test_with_unittest_asserts) ... ok
+test_wrong_type (tests.test_temperature.TestCelsiusToFahrenheit.test_wrong_type) ... ok
+test_count_symbols (tests.test_text_utils.TestCountSymbols.test_count_symbols) ... ok
+test_count_symbols_spaces_and_unicode (tests.test_text_utils.TestCountSymbols.test_count_symbols_spaces_and_unicode) ... ok
+test_digits_and_letters (tests.test_text_utils.TestCountVowels.test_digits_and_letters) ... ok
+test_digits_only (tests.test_text_utils.TestCountVowels.test_digits_only) ... ok
+test_empty_string (tests.test_text_utils.TestCountVowels.test_empty_string) ... ok
+test_latin_word (tests.test_text_utils.TestCountVowels.test_latin_word) ... ok
+test_mixed_languages (tests.test_text_utils.TestCountVowels.test_mixed_languages) ... ok
+test_no_vowels (tests.test_text_utils.TestCountVowels.test_no_vowels) ... ok
+test_not_a_string (tests.test_text_utils.TestCountVowels.test_not_a_string) ... ok
+test_ukrainian_letters (tests.test_text_utils.TestCountVowels.test_ukrainian_letters) ... ok
+test_upper_case (tests.test_text_utils.TestCountVowels.test_upper_case) ... ok
+test_assert_fails_for_negative (tests.test_validators.TestAssertAndValueError.test_assert_fails_for_negative) ... ok
+test_assert_positive (tests.test_validators.TestAssertAndValueError.test_assert_positive) ... ok
+test_create_empty_name (tests.test_validators.TestAssertAndValueError.test_create_empty_name) ... ok
+test_create_name (tests.test_validators.TestAssertAndValueError.test_create_name) ... ok
+test_divide (tests.test_validators.TestDivide.test_divide) ... ok
+test_divide_by_zero (tests.test_validators.TestDivide.test_divide_by_zero) ... ok
+test_ask_until_valid_gives_up (tests.test_validators.TestInputWithMock.test_ask_until_valid_gives_up) ... ok
+test_ask_until_valid_retries (tests.test_validators.TestInputWithMock.test_ask_until_valid_retries) ... ok
+test_read_negative_number (tests.test_validators.TestInputWithMock.test_read_negative_number) ... ok
+test_read_positive_number (tests.test_validators.TestInputWithMock.test_read_positive_number) ... ok
+test_read_positive_number_default_prompt (tests.test_validators.TestInputWithMock.test_read_positive_number_default_prompt) ... ok
+test_boundary_values (tests.test_validators.TestParsePositiveNumber.test_boundary_values) ... ok
+test_invalid_input (tests.test_validators.TestParsePositiveNumber.test_invalid_input) ... ok
+test_not_a_string (tests.test_validators.TestParsePositiveNumber.test_not_a_string) ... ok
+test_valid_input (tests.test_validators.TestParsePositiveNumber.test_valid_input) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.002s
+
+OK
+[exit code 0, 0.1 с]
+
+==> job lab1-unittest 3.14: success
+
+==== JOB lab2-pytest: 02 pytest (Python 3.12) ====================================
+
+--- крок 1: actions/checkout@v7
+[checkout] 154 файлів з індексу git -> ws-lab2-pytest-3.12/
+
+--- крок 2: actions/setup-python@v7
+[setup-python] python-version: 3.12 -> Python 3.12.16; cache: pip (02_pytest/requirements.txt), локально не кешується
+
+--- крок 3: Встановлення залежностей
+  $ pip install -r requirements.txt
+Collecting pytest==9.2.0 (from -r requirements.txt (line 1))
+  Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting iniconfig>=2 (from pytest==9.2.0->-r requirements.txt (line 1))
+  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=24 (from pytest==9.2.0->-r requirements.txt (line 1))
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.6 (from pytest==9.2.0->-r requirements.txt (line 1))
+  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest==9.2.0->-r requirements.txt (line 1))
+  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 2.7 MB/s  0:00:00
+Installing collected packages: pygments, pluggy, packaging, iniconfig, pytest
+
+Successfully installed iniconfig-2.3.1 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0
+[exit code 0, 2.8 с]
+
+--- крок 4: Тести pytest
+  $ pytest -v
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/venv-ws-lab2-pytest-3.12/bin/python3.12
+cachedir: .pytest_cache
+rootdir: /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/ws-lab2-pytest-3.12/02_pytest
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 77 items
+
+tests/test_approx.py::test_float_error_is_real PASSED                    [  1%]
+tests/test_approx.py::test_divide_approx[1/3] PASSED                     [  2%]
+tests/test_approx.py::test_divide_approx[2/3] PASSED                     [  3%]
+tests/test_approx.py::test_divide_approx[exact] PASSED                   [  5%]
+tests/test_approx.py::test_divide_approx[negative] PASSED                [  6%]
+tests/test_approx.py::test_divide_approx[0.1+0.2] PASSED                 [  7%]
+tests/test_approx.py::test_divide_approx[tiny] PASSED                    [  9%]
+tests/test_approx.py::test_approx_tolerance_matters PASSED               [ 10%]
+tests/test_approx.py::test_approx_for_list_and_figure_length PASSED      [ 11%]
+tests/test_approx.py::test_divide_by_zero_is_not_approximated PASSED     [ 12%]
+tests/test_basics.py::test_triangle_type PASSED                          [ 14%]
+tests/test_basics.py::test_square_angles PASSED                          [ 15%]
+tests/test_basics.py::test_figure_length_property PASSED                 [ 16%]
+tests/test_basics.py::test_describe PASSED                               [ 18%]
+tests/test_basics.py::test_invalid_length_raises PASSED                  [ 19%]
+tests/test_basics.py::test_invalid_figure_message PASSED                 [ 20%]
+tests/test_basics.py::test_exception_info PASSED                         [ 22%]
+tests/test_figure_params.py::test_allowed_figure['квадрат'] PASSED       [ 23%]
+tests/test_figure_params.py::test_allowed_figure['прямокутник'] PASSED   [ 24%]
+tests/test_figure_params.py::test_allowed_figure['трикутник'] PASSED     [ 25%]
+tests/test_figure_params.py::test_angles['квадрат'-4] PASSED             [ 27%]
+tests/test_figure_params.py::test_angles['прямокутник'-4] PASSED         [ 28%]
+tests/test_figure_params.py::test_angles['трикутник'-3] PASSED           [ 29%]
+tests/test_figure_params.py::test_invalid_figure_type['коло'] PASSED     [ 31%]
+tests/test_figure_params.py::test_invalid_figure_type[''] PASSED         [ 32%]
+tests/test_figure_params.py::test_invalid_figure_type['Квадрат'] PASSED  [ 33%]
+tests/test_figure_params.py::test_invalid_figure_type['square'] PASSED   [ 35%]
+tests/test_figure_params.py::test_invalid_figure_type[' квадрат'] PASSED [ 36%]
+tests/test_figure_params.py::test_invalid_figure_type['ромб'] PASSED     [ 37%]
+tests/test_figure_params.py::test_invalid_length_value[0] PASSED         [ 38%]
+tests/test_figure_params.py::test_invalid_length_value[0.0] PASSED       [ 40%]
+tests/test_figure_params.py::test_invalid_length_value[-0.001] PASSED    [ 41%]
+tests/test_figure_params.py::test_invalid_length_value[-1] PASSED        [ 42%]
+tests/test_figure_params.py::test_invalid_length_value[-100] PASSED      [ 44%]
+tests/test_figure_params.py::test_invalid_length_type[str] PASSED        [ 45%]
+tests/test_figure_params.py::test_invalid_length_type[None] PASSED       [ 46%]
+tests/test_figure_params.py::test_invalid_length_type[True] PASSED       [ 48%]
+tests/test_figure_params.py::test_invalid_length_type[False] PASSED      [ 49%]
+tests/test_figure_params.py::test_invalid_length_type[list] PASSED       [ 50%]
+tests/test_figure_params.py::test_boundary_valid_length[0.001] PASSED    [ 51%]
+tests/test_figure_params.py::test_boundary_valid_length[1] PASSED        [ 53%]
+tests/test_figure_params.py::test_boundary_valid_length[10] PASSED       [ 54%]
+tests/test_figure_params.py::test_boundary_valid_length[1000000000.0] PASSED [ 55%]
+tests/test_figure_params.py::test_all_combinations[1-'квадрат'] PASSED   [ 57%]
+tests/test_figure_params.py::test_all_combinations[1-'прямокутник'] PASSED [ 58%]
+tests/test_figure_params.py::test_all_combinations[1-'трикутник'] PASSED [ 59%]
+tests/test_figure_params.py::test_all_combinations[7.5-'квадрат'] PASSED [ 61%]
+tests/test_figure_params.py::test_all_combinations[7.5-'прямокутник'] PASSED [ 62%]
+tests/test_figure_params.py::test_all_combinations[7.5-'трикутник'] PASSED [ 63%]
+tests/test_figure_params.py::test_random_lengths_with_seed PASSED        [ 64%]
+tests/test_figure_params.py::test_many_figures PASSED                    [ 66%]
+tests/test_fixtures.py::test_square_fixture_type PASSED                  [ 67%]
+tests/test_fixtures.py::test_square_fixture_length PASSED                [ 68%]
+tests/test_fixtures.py::test_square_fixture_angles PASSED                [ 70%]
+tests/test_fixtures.py::test_fixture_reused_within_one_test PASSED       [ 71%]
+tests/test_fixtures.py::test_function_scope_gives_new_object PASSED      [ 72%]
+tests/test_fixtures.py::test_function_scope_not_affected PASSED          [ 74%]
+tests/test_fixtures.py::test_override_length_via_parametrize[3] PASSED   [ 75%]
+tests/test_fixtures.py::test_module_fixture_first PASSED                 [ 76%]
+tests/test_fixtures.py::test_module_fixture_second PASSED                [ 77%]
+tests/test_fixtures.py::test_text_file PASSED                            [ 79%]
+tests/test_fixtures.py::test_text_file_is_separate_per_test PASSED       [ 80%]
+tests/test_fixtures.py::test_autouse_sets_units PASSED                   [ 81%]
+tests/test_io.py::test_save_and_load PASSED                              [ 83%]
+tests/test_io.py::test_save_empty_list PASSED                            [ 84%]
+tests/test_io.py::test_load_skips_blank_lines PASSED                     [ 85%]
+tests/test_io.py::test_load_invalid_file[no-separator] PASSED            [ 87%]
+tests/test_io.py::test_load_invalid_file[length-not-number] PASSED       [ 88%]
+tests/test_io.py::test_load_invalid_file[unknown-type] PASSED            [ 89%]
+tests/test_io.py::test_load_invalid_file[negative-length] PASSED         [ 90%]
+tests/test_io.py::test_load_missing_file PASSED                          [ 92%]
+tests/test_io.py::test_print_figures PASSED                              [ 93%]
+tests/test_io.py::test_units_from_environment PASSED                     [ 94%]
+tests/test_io.py::test_default_units_when_variable_missing PASSED        [ 96%]
+tests/test_io.py::test_input_with_monkeypatch PASSED                     [ 97%]
+tests/test_io.py::test_ask_until_valid_with_monkeypatch PASSED           [ 98%]
+tests/test_io.py::test_monkeypatch_setattr_function PASSED               [100%]
+
+============================== 77 passed in 0.16s ==============================
+[exit code 0, 0.3 с]
+
+--- крок 5: Лише тести з маркером unit
+  $ pytest -m unit -v
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/venv-ws-lab2-pytest-3.12/bin/python3.12
+cachedir: .pytest_cache
+rootdir: /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/ws-lab2-pytest-3.12/02_pytest
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 77 items / 75 deselected / 2 selected
+
+tests/test_basics.py::test_triangle_type PASSED                          [ 50%]
+tests/test_basics.py::test_square_angles PASSED                          [100%]
+
+======================= 2 passed, 75 deselected in 0.03s =======================
+[exit code 0, 0.2 с]
+
+==> job lab2-pytest 3.12: success
+
+==== JOB lab2-pytest: 02 pytest (Python 3.13) ====================================
+
+--- крок 1: actions/checkout@v7
+[checkout] 154 файлів з індексу git -> ws-lab2-pytest-3.13/
+
+--- крок 2: actions/setup-python@v7
+[setup-python] python-version: 3.13 -> Python 3.13.18; cache: pip (02_pytest/requirements.txt), локально не кешується
+
+--- крок 3: Встановлення залежностей
+  $ pip install -r requirements.txt
+Collecting pytest==9.2.0 (from -r requirements.txt (line 1))
+  Using cached pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting iniconfig>=2 (from pytest==9.2.0->-r requirements.txt (line 1))
+  Using cached iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=24 (from pytest==9.2.0->-r requirements.txt (line 1))
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.6 (from pytest==9.2.0->-r requirements.txt (line 1))
+  Using cached pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest==9.2.0->-r requirements.txt (line 1))
+  Using cached pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Using cached pytest-9.2.0-py3-none-any.whl (411 kB)
+Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+Using cached iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Installing collected packages: pygments, pluggy, packaging, iniconfig, pytest
+
+Successfully installed iniconfig-2.3.1 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0
+[exit code 0, 0.9 с]
+
+--- крок 4: Тести pytest
+  $ pytest -v
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/venv-ws-lab2-pytest-3.13/bin/python3.13
+cachedir: .pytest_cache
+rootdir: /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/ws-lab2-pytest-3.13/02_pytest
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 77 items
+
+tests/test_approx.py::test_float_error_is_real PASSED                    [  1%]
+tests/test_approx.py::test_divide_approx[1/3] PASSED                     [  2%]
+tests/test_approx.py::test_divide_approx[2/3] PASSED                     [  3%]
+tests/test_approx.py::test_divide_approx[exact] PASSED                   [  5%]
+tests/test_approx.py::test_divide_approx[negative] PASSED                [  6%]
+tests/test_approx.py::test_divide_approx[0.1+0.2] PASSED                 [  7%]
+tests/test_approx.py::test_divide_approx[tiny] PASSED                    [  9%]
+tests/test_approx.py::test_approx_tolerance_matters PASSED               [ 10%]
+tests/test_approx.py::test_approx_for_list_and_figure_length PASSED      [ 11%]
+tests/test_approx.py::test_divide_by_zero_is_not_approximated PASSED     [ 12%]
+tests/test_basics.py::test_triangle_type PASSED                          [ 14%]
+tests/test_basics.py::test_square_angles PASSED                          [ 15%]
+tests/test_basics.py::test_figure_length_property PASSED                 [ 16%]
+tests/test_basics.py::test_describe PASSED                               [ 18%]
+tests/test_basics.py::test_invalid_length_raises PASSED                  [ 19%]
+tests/test_basics.py::test_invalid_figure_message PASSED                 [ 20%]
+tests/test_basics.py::test_exception_info PASSED                         [ 22%]
+tests/test_figure_params.py::test_allowed_figure['квадрат'] PASSED       [ 23%]
+tests/test_figure_params.py::test_allowed_figure['прямокутник'] PASSED   [ 24%]
+tests/test_figure_params.py::test_allowed_figure['трикутник'] PASSED     [ 25%]
+tests/test_figure_params.py::test_angles['квадрат'-4] PASSED             [ 27%]
+tests/test_figure_params.py::test_angles['прямокутник'-4] PASSED         [ 28%]
+tests/test_figure_params.py::test_angles['трикутник'-3] PASSED           [ 29%]
+tests/test_figure_params.py::test_invalid_figure_type['коло'] PASSED     [ 31%]
+tests/test_figure_params.py::test_invalid_figure_type[''] PASSED         [ 32%]
+tests/test_figure_params.py::test_invalid_figure_type['Квадрат'] PASSED  [ 33%]
+tests/test_figure_params.py::test_invalid_figure_type['square'] PASSED   [ 35%]
+tests/test_figure_params.py::test_invalid_figure_type[' квадрат'] PASSED [ 36%]
+tests/test_figure_params.py::test_invalid_figure_type['ромб'] PASSED     [ 37%]
+tests/test_figure_params.py::test_invalid_length_value[0] PASSED         [ 38%]
+tests/test_figure_params.py::test_invalid_length_value[0.0] PASSED       [ 40%]
+tests/test_figure_params.py::test_invalid_length_value[-0.001] PASSED    [ 41%]
+tests/test_figure_params.py::test_invalid_length_value[-1] PASSED        [ 42%]
+tests/test_figure_params.py::test_invalid_length_value[-100] PASSED      [ 44%]
+tests/test_figure_params.py::test_invalid_length_type[str] PASSED        [ 45%]
+tests/test_figure_params.py::test_invalid_length_type[None] PASSED       [ 46%]
+tests/test_figure_params.py::test_invalid_length_type[True] PASSED       [ 48%]
+tests/test_figure_params.py::test_invalid_length_type[False] PASSED      [ 49%]
+tests/test_figure_params.py::test_invalid_length_type[list] PASSED       [ 50%]
+tests/test_figure_params.py::test_boundary_valid_length[0.001] PASSED    [ 51%]
+tests/test_figure_params.py::test_boundary_valid_length[1] PASSED        [ 53%]
+tests/test_figure_params.py::test_boundary_valid_length[10] PASSED       [ 54%]
+tests/test_figure_params.py::test_boundary_valid_length[1000000000.0] PASSED [ 55%]
+tests/test_figure_params.py::test_all_combinations[1-'квадрат'] PASSED   [ 57%]
+tests/test_figure_params.py::test_all_combinations[1-'прямокутник'] PASSED [ 58%]
+tests/test_figure_params.py::test_all_combinations[1-'трикутник'] PASSED [ 59%]
+tests/test_figure_params.py::test_all_combinations[7.5-'квадрат'] PASSED [ 61%]
+tests/test_figure_params.py::test_all_combinations[7.5-'прямокутник'] PASSED [ 62%]
+tests/test_figure_params.py::test_all_combinations[7.5-'трикутник'] PASSED [ 63%]
+tests/test_figure_params.py::test_random_lengths_with_seed PASSED        [ 64%]
+tests/test_figure_params.py::test_many_figures PASSED                    [ 66%]
+tests/test_fixtures.py::test_square_fixture_type PASSED                  [ 67%]
+tests/test_fixtures.py::test_square_fixture_length PASSED                [ 68%]
+tests/test_fixtures.py::test_square_fixture_angles PASSED                [ 70%]
+tests/test_fixtures.py::test_fixture_reused_within_one_test PASSED       [ 71%]
+tests/test_fixtures.py::test_function_scope_gives_new_object PASSED      [ 72%]
+tests/test_fixtures.py::test_function_scope_not_affected PASSED          [ 74%]
+tests/test_fixtures.py::test_override_length_via_parametrize[3] PASSED   [ 75%]
+tests/test_fixtures.py::test_module_fixture_first PASSED                 [ 76%]
+tests/test_fixtures.py::test_module_fixture_second PASSED                [ 77%]
+tests/test_fixtures.py::test_text_file PASSED                            [ 79%]
+tests/test_fixtures.py::test_text_file_is_separate_per_test PASSED       [ 80%]
+tests/test_fixtures.py::test_autouse_sets_units PASSED                   [ 81%]
+tests/test_io.py::test_save_and_load PASSED                              [ 83%]
+tests/test_io.py::test_save_empty_list PASSED                            [ 84%]
+tests/test_io.py::test_load_skips_blank_lines PASSED                     [ 85%]
+tests/test_io.py::test_load_invalid_file[no-separator] PASSED            [ 87%]
+tests/test_io.py::test_load_invalid_file[length-not-number] PASSED       [ 88%]
+tests/test_io.py::test_load_invalid_file[unknown-type] PASSED            [ 89%]
+tests/test_io.py::test_load_invalid_file[negative-length] PASSED         [ 90%]
+tests/test_io.py::test_load_missing_file PASSED                          [ 92%]
+tests/test_io.py::test_print_figures PASSED                              [ 93%]
+tests/test_io.py::test_units_from_environment PASSED                     [ 94%]
+tests/test_io.py::test_default_units_when_variable_missing PASSED        [ 96%]
+tests/test_io.py::test_input_with_monkeypatch PASSED                     [ 97%]
+tests/test_io.py::test_ask_until_valid_with_monkeypatch PASSED           [ 98%]
+tests/test_io.py::test_monkeypatch_setattr_function PASSED               [100%]
+
+============================== 77 passed in 0.17s ==============================
+[exit code 0, 0.3 с]
+
+--- крок 5: Лише тести з маркером unit
+  $ pytest -m unit -v
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/venv-ws-lab2-pytest-3.13/bin/python3.13
+cachedir: .pytest_cache
+rootdir: /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/ws-lab2-pytest-3.13/02_pytest
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 77 items / 75 deselected / 2 selected
+
+tests/test_basics.py::test_triangle_type PASSED                          [ 50%]
+tests/test_basics.py::test_square_angles PASSED                          [100%]
+
+======================= 2 passed, 75 deselected in 0.04s =======================
+[exit code 0, 0.2 с]
+
+==> job lab2-pytest 3.13: success
+
+==== JOB lab2-pytest: 02 pytest (Python 3.14) ====================================
+
+--- крок 1: actions/checkout@v7
+[checkout] 154 файлів з індексу git -> ws-lab2-pytest-3.14/
+
+--- крок 2: actions/setup-python@v7
+[setup-python] python-version: 3.14 -> Python 3.14.10; cache: pip (02_pytest/requirements.txt), локально не кешується
+
+--- крок 3: Встановлення залежностей
+  $ pip install -r requirements.txt
+Collecting pytest==9.2.0 (from -r requirements.txt (line 1))
+  Using cached pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting iniconfig>=2 (from pytest==9.2.0->-r requirements.txt (line 1))
+  Using cached iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=24 (from pytest==9.2.0->-r requirements.txt (line 1))
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.6 (from pytest==9.2.0->-r requirements.txt (line 1))
+  Using cached pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest==9.2.0->-r requirements.txt (line 1))
+  Using cached pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Using cached pytest-9.2.0-py3-none-any.whl (411 kB)
+Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+Using cached iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Installing collected packages: pygments, pluggy, packaging, iniconfig, pytest
+
+Successfully installed iniconfig-2.3.1 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0
+[exit code 0, 1.0 с]
+
+--- крок 4: Тести pytest
+  $ pytest -v
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/venv-ws-lab2-pytest-3.14/bin/python3.14
+cachedir: .pytest_cache
+rootdir: /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/ws-lab2-pytest-3.14/02_pytest
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 77 items
+
+tests/test_approx.py::test_float_error_is_real PASSED                    [  1%]
+tests/test_approx.py::test_divide_approx[1/3] PASSED                     [  2%]
+tests/test_approx.py::test_divide_approx[2/3] PASSED                     [  3%]
+tests/test_approx.py::test_divide_approx[exact] PASSED                   [  5%]
+tests/test_approx.py::test_divide_approx[negative] PASSED                [  6%]
+tests/test_approx.py::test_divide_approx[0.1+0.2] PASSED                 [  7%]
+tests/test_approx.py::test_divide_approx[tiny] PASSED                    [  9%]
+tests/test_approx.py::test_approx_tolerance_matters PASSED               [ 10%]
+tests/test_approx.py::test_approx_for_list_and_figure_length PASSED      [ 11%]
+tests/test_approx.py::test_divide_by_zero_is_not_approximated PASSED     [ 12%]
+tests/test_basics.py::test_triangle_type PASSED                          [ 14%]
+tests/test_basics.py::test_square_angles PASSED                          [ 15%]
+tests/test_basics.py::test_figure_length_property PASSED                 [ 16%]
+tests/test_basics.py::test_describe PASSED                               [ 18%]
+tests/test_basics.py::test_invalid_length_raises PASSED                  [ 19%]
+tests/test_basics.py::test_invalid_figure_message PASSED                 [ 20%]
+tests/test_basics.py::test_exception_info PASSED                         [ 22%]
+tests/test_figure_params.py::test_allowed_figure['квадрат'] PASSED       [ 23%]
+tests/test_figure_params.py::test_allowed_figure['прямокутник'] PASSED   [ 24%]
+tests/test_figure_params.py::test_allowed_figure['трикутник'] PASSED     [ 25%]
+tests/test_figure_params.py::test_angles['квадрат'-4] PASSED             [ 27%]
+tests/test_figure_params.py::test_angles['прямокутник'-4] PASSED         [ 28%]
+tests/test_figure_params.py::test_angles['трикутник'-3] PASSED           [ 29%]
+tests/test_figure_params.py::test_invalid_figure_type['коло'] PASSED     [ 31%]
+tests/test_figure_params.py::test_invalid_figure_type[''] PASSED         [ 32%]
+tests/test_figure_params.py::test_invalid_figure_type['Квадрат'] PASSED  [ 33%]
+tests/test_figure_params.py::test_invalid_figure_type['square'] PASSED   [ 35%]
+tests/test_figure_params.py::test_invalid_figure_type[' квадрат'] PASSED [ 36%]
+tests/test_figure_params.py::test_invalid_figure_type['ромб'] PASSED     [ 37%]
+tests/test_figure_params.py::test_invalid_length_value[0] PASSED         [ 38%]
+tests/test_figure_params.py::test_invalid_length_value[0.0] PASSED       [ 40%]
+tests/test_figure_params.py::test_invalid_length_value[-0.001] PASSED    [ 41%]
+tests/test_figure_params.py::test_invalid_length_value[-1] PASSED        [ 42%]
+tests/test_figure_params.py::test_invalid_length_value[-100] PASSED      [ 44%]
+tests/test_figure_params.py::test_invalid_length_type[str] PASSED        [ 45%]
+tests/test_figure_params.py::test_invalid_length_type[None] PASSED       [ 46%]
+tests/test_figure_params.py::test_invalid_length_type[True] PASSED       [ 48%]
+tests/test_figure_params.py::test_invalid_length_type[False] PASSED      [ 49%]
+tests/test_figure_params.py::test_invalid_length_type[list] PASSED       [ 50%]
+tests/test_figure_params.py::test_boundary_valid_length[0.001] PASSED    [ 51%]
+tests/test_figure_params.py::test_boundary_valid_length[1] PASSED        [ 53%]
+tests/test_figure_params.py::test_boundary_valid_length[10] PASSED       [ 54%]
+tests/test_figure_params.py::test_boundary_valid_length[1000000000.0] PASSED [ 55%]
+tests/test_figure_params.py::test_all_combinations[1-'квадрат'] PASSED   [ 57%]
+tests/test_figure_params.py::test_all_combinations[1-'прямокутник'] PASSED [ 58%]
+tests/test_figure_params.py::test_all_combinations[1-'трикутник'] PASSED [ 59%]
+tests/test_figure_params.py::test_all_combinations[7.5-'квадрат'] PASSED [ 61%]
+tests/test_figure_params.py::test_all_combinations[7.5-'прямокутник'] PASSED [ 62%]
+tests/test_figure_params.py::test_all_combinations[7.5-'трикутник'] PASSED [ 63%]
+tests/test_figure_params.py::test_random_lengths_with_seed PASSED        [ 64%]
+tests/test_figure_params.py::test_many_figures PASSED                    [ 66%]
+tests/test_fixtures.py::test_square_fixture_type PASSED                  [ 67%]
+tests/test_fixtures.py::test_square_fixture_length PASSED                [ 68%]
+tests/test_fixtures.py::test_square_fixture_angles PASSED                [ 70%]
+tests/test_fixtures.py::test_fixture_reused_within_one_test PASSED       [ 71%]
+tests/test_fixtures.py::test_function_scope_gives_new_object PASSED      [ 72%]
+tests/test_fixtures.py::test_function_scope_not_affected PASSED          [ 74%]
+tests/test_fixtures.py::test_override_length_via_parametrize[3] PASSED   [ 75%]
+tests/test_fixtures.py::test_module_fixture_first PASSED                 [ 76%]
+tests/test_fixtures.py::test_module_fixture_second PASSED                [ 77%]
+tests/test_fixtures.py::test_text_file PASSED                            [ 79%]
+tests/test_fixtures.py::test_text_file_is_separate_per_test PASSED       [ 80%]
+tests/test_fixtures.py::test_autouse_sets_units PASSED                   [ 81%]
+tests/test_io.py::test_save_and_load PASSED                              [ 83%]
+tests/test_io.py::test_save_empty_list PASSED                            [ 84%]
+tests/test_io.py::test_load_skips_blank_lines PASSED                     [ 85%]
+tests/test_io.py::test_load_invalid_file[no-separator] PASSED            [ 87%]
+tests/test_io.py::test_load_invalid_file[length-not-number] PASSED       [ 88%]
+tests/test_io.py::test_load_invalid_file[unknown-type] PASSED            [ 89%]
+tests/test_io.py::test_load_invalid_file[negative-length] PASSED         [ 90%]
+tests/test_io.py::test_load_missing_file PASSED                          [ 92%]
+tests/test_io.py::test_print_figures PASSED                              [ 93%]
+tests/test_io.py::test_units_from_environment PASSED                     [ 94%]
+tests/test_io.py::test_default_units_when_variable_missing PASSED        [ 96%]
+tests/test_io.py::test_input_with_monkeypatch PASSED                     [ 97%]
+tests/test_io.py::test_ask_until_valid_with_monkeypatch PASSED           [ 98%]
+tests/test_io.py::test_monkeypatch_setattr_function PASSED               [100%]
+
+============================== 77 passed in 0.18s ==============================
+[exit code 0, 0.4 с]
+
+--- крок 5: Лише тести з маркером unit
+  $ pytest -m unit -v
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/venv-ws-lab2-pytest-3.14/bin/python3.14
+cachedir: .pytest_cache
+rootdir: /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/ws-lab2-pytest-3.14/02_pytest
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 77 items / 75 deselected / 2 selected
+
+tests/test_basics.py::test_triangle_type PASSED                          [ 50%]
+tests/test_basics.py::test_square_angles PASSED                          [100%]
+
+======================= 2 passed, 75 deselected in 0.04s =======================
+[exit code 0, 0.2 с]
+
+==> job lab2-pytest 3.14: success
+
+==== JOB lab3-coverage: 03 coverage (поріг 90%) ==================================
+
+--- крок 1: actions/checkout@v7
+[checkout] 154 файлів з індексу git -> ws-lab3-coverage-single/
+
+--- крок 2: actions/setup-python@v7
+[setup-python] python-version: 3.14 -> Python 3.14.10; cache: pip (03_coverage/requirements.txt), локально не кешується
+
+--- крок 3: Встановлення залежностей
+  $ pip install -r requirements.txt
+Collecting pytest==9.2.0 (from -r requirements.txt (line 1))
+  Using cached pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting coverage==7.18.0 (from -r requirements.txt (line 2))
+  Downloading coverage-7.18.0-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (8.3 kB)
+Collecting pytest-cov==7.1.0 (from -r requirements.txt (line 3))
+  Downloading pytest_cov-7.1.0-py3-none-any.whl.metadata (32 kB)
+Collecting iniconfig>=2 (from pytest==9.2.0->-r requirements.txt (line 1))
+  Using cached iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=24 (from pytest==9.2.0->-r requirements.txt (line 1))
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.6 (from pytest==9.2.0->-r requirements.txt (line 1))
+  Using cached pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest==9.2.0->-r requirements.txt (line 1))
+  Using cached pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Using cached pytest-9.2.0-py3-none-any.whl (411 kB)
+Downloading coverage-7.18.0-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (266 kB)
+Downloading pytest_cov-7.1.0-py3-none-any.whl (22 kB)
+Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+Using cached iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Installing collected packages: pygments, pluggy, packaging, iniconfig, coverage, pytest, pytest-cov
+
+Successfully installed coverage-7.18.0 iniconfig-2.3.1 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 pytest-cov-7.1.0
+[exit code 0, 2.6 с]
+
+--- крок 4: Тести з покриттям і порогом 90%
+  $ pytest --cov --cov-branch --cov-report=term-missing --cov-report=xml --cov-report=html --cov-fail-under=90
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0
+rootdir: /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/ws-lab3-coverage-single/03_coverage
+configfile: pyproject.toml
+testpaths: tests
+plugins: cov-7.1.0
+collected 102 items
+
+tests/test_basics.py .......                                             [  6%]
+tests/test_cli.py ......                                                 [ 12%]
+tests/test_figure_params.py ..................................           [ 46%]
+tests/test_fixtures.py ............                                      [ 57%]
+tests/test_io.py ..............                                          [ 71%]
+tests/test_validators.py .............................                   [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.10-final-0 _______________
+
+Name            Stmts   Miss Branch BrPart    Cover   Missing
+-------------------------------------------------------------
+cli.py             14      0      2      0  100.00%
+figure.py          24      0      6      0  100.00%
+storage.py         21      0      6      0  100.00%
+validators.py      34      0     12      0  100.00%
+-------------------------------------------------------------
+TOTAL              93      0     26      0  100.00%
+Coverage HTML written to dir htmlcov
+Coverage XML written to file coverage.xml
+Required test coverage of 90% reached. Total coverage: 100.00%
+============================= 102 passed in 0.26s ==============================
+[exit code 0, 0.5 с]
+
+--- крок 5: Таблиця покриття у підсумок запуску
+  $ {
+  $   echo "### Покриття 03_coverage"
+  $   coverage report --format=markdown || true
+  $ } >> "$GITHUB_STEP_SUMMARY"
+[exit code 0, 0.1 с]
+
+--- крок 6: HTML-звіт покриття як артефакт
+[upload-artifact] name=htmlcov-03: 13 файл(ів) у 03_coverage/htmlcov/, локально не завантажується
+
+--- крок 7: Відправка покриття в Codecov
+[пропущено] if: env.CODECOV_TOKEN != ''
+
+[GITHUB_STEP_SUMMARY]
+### Покриття 03_coverage
+| Name          |    Stmts |     Miss |   Branch |   BrPart |       Cover |   Missing |
+|-------------- | -------: | -------: | -------: | -------: | ----------: | --------: |
+| cli.py        |       14 |        0 |        2 |        0 |     100.00% |           |
+| figure.py     |       24 |        0 |        6 |        0 |     100.00% |           |
+| storage.py    |       21 |        0 |        6 |        0 |     100.00% |           |
+| validators.py |       34 |        0 |       12 |        0 |     100.00% |           |
+| **TOTAL**     |   **93** |    **0** |   **26** |    **0** | **100.00%** |           |
+
+==> job lab3-coverage : success
+
+==== JOB lab4-integration: 04 integration (Python 3.12) ==========================
+
+--- крок 1: actions/checkout@v7
+[checkout] 154 файлів з індексу git -> ws-lab4-integration-3.12/
+
+--- крок 2: actions/setup-python@v7
+[setup-python] python-version: 3.12 -> Python 3.12.16; cache: pip (04_integration_testing/requirements.txt), локально не кешується
+
+--- крок 3: Встановлення залежностей
+  $ pip install -r requirements.txt
+Collecting flask==3.1.3 (from -r requirements.txt (line 1))
+  Downloading flask-3.1.3-py3-none-any.whl.metadata (3.2 kB)
+Collecting pytest==9.2.0 (from -r requirements.txt (line 2))
+  Using cached pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting blinker>=1.9.0 (from flask==3.1.3->-r requirements.txt (line 1))
+  Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+Collecting click>=8.1.3 (from flask==3.1.3->-r requirements.txt (line 1))
+  Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting itsdangerous>=2.2.0 (from flask==3.1.3->-r requirements.txt (line 1))
+  Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+Collecting jinja2>=3.1.2 (from flask==3.1.3->-r requirements.txt (line 1))
+  Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting markupsafe>=2.1.1 (from flask==3.1.3->-r requirements.txt (line 1))
+  Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Collecting werkzeug>=3.1.0 (from flask==3.1.3->-r requirements.txt (line 1))
+  Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+Collecting iniconfig>=2 (from pytest==9.2.0->-r requirements.txt (line 2))
+  Using cached iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=24 (from pytest==9.2.0->-r requirements.txt (line 2))
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.6 (from pytest==9.2.0->-r requirements.txt (line 2))
+  Using cached pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest==9.2.0->-r requirements.txt (line 2))
+  Using cached pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Downloading flask-3.1.3-py3-none-any.whl (103 kB)
+Using cached pytest-9.2.0-py3-none-any.whl (411 kB)
+Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+Downloading click-8.5.1-py3-none-any.whl (126 kB)
+Using cached iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+Installing collected packages: pygments, pluggy, packaging, markupsafe, itsdangerous, iniconfig, click, blinker, werkzeug, pytest, jinja2, flask
+
+Successfully installed blinker-1.9.0 click-8.5.1 flask-3.1.3 iniconfig-2.3.1 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.4 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 werkzeug-3.1.9
+[exit code 0, 2.9 с]
+
+--- крок 4: Юніт-тести (маркер unit)
+  $ pytest -m unit -v
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/venv-ws-lab4-integration-3.12/bin/python3.12
+cachedir: .pytest_cache
+rootdir: /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/ws-lab4-integration-3.12/04_integration_testing
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 61 items / 50 deselected / 11 selected
+
+tests/test_unit.py::test_validate_title_ok[simple] PASSED                [  9%]
+tests/test_unit.py::test_validate_title_ok[strip] PASSED                 [ 18%]
+tests/test_unit.py::test_validate_title_ok[extra-field] PASSED           [ 27%]
+tests/test_unit.py::test_validate_title_errors[no-title] PASSED          [ 36%]
+tests/test_unit.py::test_validate_title_errors[empty] PASSED             [ 45%]
+tests/test_unit.py::test_validate_title_errors[spaces] PASSED            [ 54%]
+tests/test_unit.py::test_validate_title_errors[int] PASSED               [ 63%]
+tests/test_unit.py::test_validate_title_errors[null] PASSED              [ 72%]
+tests/test_unit.py::test_validate_title_errors[no-json] PASSED           [ 81%]
+tests/test_unit.py::test_validate_title_errors[list] PASSED              [ 90%]
+tests/test_unit.py::test_validate_title_errors[string] PASSED            [100%]
+
+====================== 11 passed, 50 deselected in 0.04s =======================
+[exit code 0, 0.3 с]
+
+--- крок 5: Інтеграційні тести (маркер integration) + JUnit XML
+  $ pytest -m integration -v --junitxml=junit-integration.xml
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/venv-ws-lab4-integration-3.12/bin/python3.12
+cachedir: .pytest_cache
+rootdir: /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/ws-lab4-integration-3.12/04_integration_testing
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 61 items / 11 deselected / 50 selected
+
+tests/test_api.py::test_create_task PASSED                               [  2%]
+tests/test_api.py::test_get_tasks_empty PASSED                           [  4%]
+tests/test_api.py::test_get_tasks_returns_in_creation_order PASSED       [  6%]
+tests/test_api.py::test_title_is_stripped_everywhere PASSED              [  8%]
+tests/test_api.py::test_create_task_bad_request[no-title] PASSED         [ 10%]
+tests/test_api.py::test_create_task_bad_request[empty] PASSED            [ 12%]
+tests/test_api.py::test_create_task_bad_request[spaces] PASSED           [ 14%]
+tests/test_api.py::test_create_task_bad_request[title-int] PASSED        [ 16%]
+tests/test_api.py::test_create_task_bad_request[json-list] PASSED        [ 18%]
+tests/test_api.py::test_create_task_bad_request[not-json] PASSED         [ 20%]
+tests/test_api.py::test_create_task_bad_request[broken-json] PASSED      [ 22%]
+tests/test_api.py::test_bad_request_does_not_change_existing_export PASSED [ 24%]
+tests/test_api.py::test_delete_task_removes_from_db_and_json PASSED      [ 26%]
+tests/test_api.py::test_delete_last_task_leaves_empty_export PASSED      [ 28%]
+tests/test_api.py::test_delete_missing_task_404[missing] PASSED          [ 30%]
+tests/test_api.py::test_delete_missing_task_404[zero] PASSED             [ 32%]
+tests/test_api.py::test_delete_twice PASSED                              [ 34%]
+tests/test_api.py::test_delete_invalid_id_not_routed[text-id] PASSED     [ 36%]
+tests/test_api.py::test_delete_invalid_id_not_routed[negative-id] PASSED [ 38%]
+tests/test_api.py::test_full_scenario PASSED                             [ 40%]
+tests/test_api.py::test_prefilled_tasks_match_in_all_layers[none] PASSED [ 42%]
+tests/test_api.py::test_prefilled_tasks_match_in_all_layers[one] PASSED  [ 44%]
+tests/test_api.py::test_prefilled_tasks_match_in_all_layers[three] PASSED [ 46%]
+tests/test_api.py::test_delete_middle_of_prefilled[three] PASSED         [ 48%]
+tests/test_api.py::test_requests_print_nothing PASSED                    [ 50%]
+tests/test_db.py::test_init_db_creates_table PASSED                      [ 52%]
+tests/test_db.py::test_init_db_is_idempotent_and_keeps_data PASSED       [ 54%]
+tests/test_db.py::test_two_tasks_order_in_database PASSED                [ 56%]
+tests/test_db.py::test_each_test_starts_with_empty_database[first] PASSED [ 58%]
+tests/test_db.py::test_each_test_starts_with_empty_database[second] PASSED [ 60%]
+tests/test_db.py::test_ids_not_reused_after_delete PASSED                [ 62%]
+tests/test_db.py::test_title_with_sql_characters_is_stored_as_text PASSED [ 64%]
+tests/test_example_defects.py::test_example_rejects_wrong_types_with_400[title-int] XFAIL [ 66%]
+tests/test_example_defects.py::test_example_rejects_wrong_types_with_400[json-list] XFAIL [ 68%]
+tests/test_example_defects.py::test_example_closes_connections SKIPPED   [ 70%]
+tests/test_example_defects.py::test_example_deletes_existing_task XFAIL  [ 72%]
+tests/test_example_defects.py::test_our_app_closes_connections SKIPPED   [ 74%]
+tests/test_files.py::test_export_tasks_writes_rows PASSED                [ 76%]
+tests/test_files.py::test_export_keeps_cyrillic_readable PASSED          [ 78%]
+tests/test_files.py::test_export_empty_database PASSED                   [ 80%]
+tests/test_files.py::test_load_corrupted_json[truncated] PASSED          [ 82%]
+tests/test_files.py::test_load_corrupted_json[empty-file] PASSED         [ 84%]
+tests/test_files.py::test_load_corrupted_json[text] PASSED               [ 86%]
+tests/test_files.py::test_load_corrupted_json[bad-syntax] PASSED         [ 88%]
+tests/test_files.py::test_load_wrong_structure[object-not-list] PASSED   [ 90%]
+tests/test_files.py::test_load_wrong_structure[numbers] PASSED           [ 92%]
+tests/test_files.py::test_load_wrong_structure[no-title] PASSED          [ 94%]
+tests/test_files.py::test_load_wrong_structure[extra-key] PASSED         [ 96%]
+tests/test_files.py::test_export_overwrites_corrupted_file PASSED        [ 98%]
+tests/test_files.py::test_load_missing_file PASSED                       [100%]
+
+- generated xml file: /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/ws-lab4-integration-3.12/04_integration_testing/junit-integration.xml -
+=========== 45 passed, 2 skipped, 11 deselected, 3 xfailed in 0.58s ============
+[exit code 0, 0.8 с]
+
+--- крок 6: JUnit-звіт як артефакт
+[upload-artifact] name=junit-04-py3.12: 1 файл(ів) у 04_integration_testing/junit-integration.xml, локально не завантажується
+
+==> job lab4-integration 3.12: success
+
+==== JOB lab4-integration: 04 integration (Python 3.13) ==========================
+
+--- крок 1: actions/checkout@v7
+[checkout] 154 файлів з індексу git -> ws-lab4-integration-3.13/
+
+--- крок 2: actions/setup-python@v7
+[setup-python] python-version: 3.13 -> Python 3.13.18; cache: pip (04_integration_testing/requirements.txt), локально не кешується
+
+--- крок 3: Встановлення залежностей
+  $ pip install -r requirements.txt
+Collecting flask==3.1.3 (from -r requirements.txt (line 1))
+  Using cached flask-3.1.3-py3-none-any.whl.metadata (3.2 kB)
+Collecting pytest==9.2.0 (from -r requirements.txt (line 2))
+  Using cached pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting blinker>=1.9.0 (from flask==3.1.3->-r requirements.txt (line 1))
+  Using cached blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+Collecting click>=8.1.3 (from flask==3.1.3->-r requirements.txt (line 1))
+  Using cached click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting itsdangerous>=2.2.0 (from flask==3.1.3->-r requirements.txt (line 1))
+  Using cached itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+Collecting jinja2>=3.1.2 (from flask==3.1.3->-r requirements.txt (line 1))
+  Using cached jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting markupsafe>=2.1.1 (from flask==3.1.3->-r requirements.txt (line 1))
+  Downloading markupsafe-3.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Collecting werkzeug>=3.1.0 (from flask==3.1.3->-r requirements.txt (line 1))
+  Using cached werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+Collecting iniconfig>=2 (from pytest==9.2.0->-r requirements.txt (line 2))
+  Using cached iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=24 (from pytest==9.2.0->-r requirements.txt (line 2))
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.6 (from pytest==9.2.0->-r requirements.txt (line 2))
+  Using cached pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest==9.2.0->-r requirements.txt (line 2))
+  Using cached pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Using cached flask-3.1.3-py3-none-any.whl (103 kB)
+Using cached pytest-9.2.0-py3-none-any.whl (411 kB)
+Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+Using cached blinker-1.9.0-py3-none-any.whl (8.5 kB)
+Using cached click-8.5.1-py3-none-any.whl (126 kB)
+Using cached iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Using cached itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+Using cached jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading markupsafe-3.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (23 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Using cached werkzeug-3.1.9-py3-none-any.whl (228 kB)
+Installing collected packages: pygments, pluggy, packaging, markupsafe, itsdangerous, iniconfig, click, blinker, werkzeug, pytest, jinja2, flask
+
+Successfully installed blinker-1.9.0 click-8.5.1 flask-3.1.3 iniconfig-2.3.1 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.4 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 werkzeug-3.1.9
+[exit code 0, 1.4 с]
+
+--- крок 4: Юніт-тести (маркер unit)
+  $ pytest -m unit -v
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/venv-ws-lab4-integration-3.13/bin/python3.13
+cachedir: .pytest_cache
+rootdir: /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/ws-lab4-integration-3.13/04_integration_testing
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 61 items / 50 deselected / 11 selected
+
+tests/test_unit.py::test_validate_title_ok[simple] PASSED                [  9%]
+tests/test_unit.py::test_validate_title_ok[strip] PASSED                 [ 18%]
+tests/test_unit.py::test_validate_title_ok[extra-field] PASSED           [ 27%]
+tests/test_unit.py::test_validate_title_errors[no-title] PASSED          [ 36%]
+tests/test_unit.py::test_validate_title_errors[empty] PASSED             [ 45%]
+tests/test_unit.py::test_validate_title_errors[spaces] PASSED            [ 54%]
+tests/test_unit.py::test_validate_title_errors[int] PASSED               [ 63%]
+tests/test_unit.py::test_validate_title_errors[null] PASSED              [ 72%]
+tests/test_unit.py::test_validate_title_errors[no-json] PASSED           [ 81%]
+tests/test_unit.py::test_validate_title_errors[list] PASSED              [ 90%]
+tests/test_unit.py::test_validate_title_errors[string] PASSED            [100%]
+
+====================== 11 passed, 50 deselected in 0.04s =======================
+[exit code 0, 0.3 с]
+
+--- крок 5: Інтеграційні тести (маркер integration) + JUnit XML
+  $ pytest -m integration -v --junitxml=junit-integration.xml
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/venv-ws-lab4-integration-3.13/bin/python3.13
+cachedir: .pytest_cache
+rootdir: /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/ws-lab4-integration-3.13/04_integration_testing
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 61 items / 11 deselected / 50 selected
+
+tests/test_api.py::test_create_task PASSED                               [  2%]
+tests/test_api.py::test_get_tasks_empty PASSED                           [  4%]
+tests/test_api.py::test_get_tasks_returns_in_creation_order PASSED       [  6%]
+tests/test_api.py::test_title_is_stripped_everywhere PASSED              [  8%]
+tests/test_api.py::test_create_task_bad_request[no-title] PASSED         [ 10%]
+tests/test_api.py::test_create_task_bad_request[empty] PASSED            [ 12%]
+tests/test_api.py::test_create_task_bad_request[spaces] PASSED           [ 14%]
+tests/test_api.py::test_create_task_bad_request[title-int] PASSED        [ 16%]
+tests/test_api.py::test_create_task_bad_request[json-list] PASSED        [ 18%]
+tests/test_api.py::test_create_task_bad_request[not-json] PASSED         [ 20%]
+tests/test_api.py::test_create_task_bad_request[broken-json] PASSED      [ 22%]
+tests/test_api.py::test_bad_request_does_not_change_existing_export PASSED [ 24%]
+tests/test_api.py::test_delete_task_removes_from_db_and_json PASSED      [ 26%]
+tests/test_api.py::test_delete_last_task_leaves_empty_export PASSED      [ 28%]
+tests/test_api.py::test_delete_missing_task_404[missing] PASSED          [ 30%]
+tests/test_api.py::test_delete_missing_task_404[zero] PASSED             [ 32%]
+tests/test_api.py::test_delete_twice PASSED                              [ 34%]
+tests/test_api.py::test_delete_invalid_id_not_routed[text-id] PASSED     [ 36%]
+tests/test_api.py::test_delete_invalid_id_not_routed[negative-id] PASSED [ 38%]
+tests/test_api.py::test_full_scenario PASSED                             [ 40%]
+tests/test_api.py::test_prefilled_tasks_match_in_all_layers[none] PASSED [ 42%]
+tests/test_api.py::test_prefilled_tasks_match_in_all_layers[one] PASSED  [ 44%]
+tests/test_api.py::test_prefilled_tasks_match_in_all_layers[three] PASSED [ 46%]
+tests/test_api.py::test_delete_middle_of_prefilled[three] PASSED         [ 48%]
+tests/test_api.py::test_requests_print_nothing PASSED                    [ 50%]
+tests/test_db.py::test_init_db_creates_table PASSED                      [ 52%]
+tests/test_db.py::test_init_db_is_idempotent_and_keeps_data PASSED       [ 54%]
+tests/test_db.py::test_two_tasks_order_in_database PASSED                [ 56%]
+tests/test_db.py::test_each_test_starts_with_empty_database[first] PASSED [ 58%]
+tests/test_db.py::test_each_test_starts_with_empty_database[second] PASSED [ 60%]
+tests/test_db.py::test_ids_not_reused_after_delete PASSED                [ 62%]
+tests/test_db.py::test_title_with_sql_characters_is_stored_as_text PASSED [ 64%]
+tests/test_example_defects.py::test_example_rejects_wrong_types_with_400[title-int] XFAIL [ 66%]
+tests/test_example_defects.py::test_example_rejects_wrong_types_with_400[json-list] XFAIL [ 68%]
+tests/test_example_defects.py::test_example_closes_connections XFAIL     [ 70%]
+tests/test_example_defects.py::test_example_deletes_existing_task XFAIL  [ 72%]
+tests/test_example_defects.py::test_our_app_closes_connections PASSED    [ 74%]
+tests/test_files.py::test_export_tasks_writes_rows PASSED                [ 76%]
+tests/test_files.py::test_export_keeps_cyrillic_readable PASSED          [ 78%]
+tests/test_files.py::test_export_empty_database PASSED                   [ 80%]
+tests/test_files.py::test_load_corrupted_json[truncated] PASSED          [ 82%]
+tests/test_files.py::test_load_corrupted_json[empty-file] PASSED         [ 84%]
+tests/test_files.py::test_load_corrupted_json[text] PASSED               [ 86%]
+tests/test_files.py::test_load_corrupted_json[bad-syntax] PASSED         [ 88%]
+tests/test_files.py::test_load_wrong_structure[object-not-list] PASSED   [ 90%]
+tests/test_files.py::test_load_wrong_structure[numbers] PASSED           [ 92%]
+tests/test_files.py::test_load_wrong_structure[no-title] PASSED          [ 94%]
+tests/test_files.py::test_load_wrong_structure[extra-key] PASSED         [ 96%]
+tests/test_files.py::test_export_overwrites_corrupted_file PASSED        [ 98%]
+tests/test_files.py::test_load_missing_file PASSED                       [100%]
+
+- generated xml file: /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/ws-lab4-integration-3.13/04_integration_testing/junit-integration.xml -
+================= 46 passed, 11 deselected, 4 xfailed in 0.87s =================
+[exit code 0, 1.1 с]
+
+--- крок 6: JUnit-звіт як артефакт
+[upload-artifact] name=junit-04-py3.13: 1 файл(ів) у 04_integration_testing/junit-integration.xml, локально не завантажується
+
+==> job lab4-integration 3.13: success
+
+==== JOB lab4-integration: 04 integration (Python 3.14) ==========================
+
+--- крок 1: actions/checkout@v7
+[checkout] 154 файлів з індексу git -> ws-lab4-integration-3.14/
+
+--- крок 2: actions/setup-python@v7
+[setup-python] python-version: 3.14 -> Python 3.14.10; cache: pip (04_integration_testing/requirements.txt), локально не кешується
+
+--- крок 3: Встановлення залежностей
+  $ pip install -r requirements.txt
+Collecting flask==3.1.3 (from -r requirements.txt (line 1))
+  Using cached flask-3.1.3-py3-none-any.whl.metadata (3.2 kB)
+Collecting pytest==9.2.0 (from -r requirements.txt (line 2))
+  Using cached pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+Collecting blinker>=1.9.0 (from flask==3.1.3->-r requirements.txt (line 1))
+  Using cached blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+Collecting click>=8.1.3 (from flask==3.1.3->-r requirements.txt (line 1))
+  Using cached click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting itsdangerous>=2.2.0 (from flask==3.1.3->-r requirements.txt (line 1))
+  Using cached itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+Collecting jinja2>=3.1.2 (from flask==3.1.3->-r requirements.txt (line 1))
+  Using cached jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting markupsafe>=2.1.1 (from flask==3.1.3->-r requirements.txt (line 1))
+  Downloading markupsafe-3.0.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Collecting werkzeug>=3.1.0 (from flask==3.1.3->-r requirements.txt (line 1))
+  Using cached werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+Collecting iniconfig>=2 (from pytest==9.2.0->-r requirements.txt (line 2))
+  Using cached iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=24 (from pytest==9.2.0->-r requirements.txt (line 2))
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.6 (from pytest==9.2.0->-r requirements.txt (line 2))
+  Using cached pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.15 (from pytest==9.2.0->-r requirements.txt (line 2))
+  Using cached pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+Using cached flask-3.1.3-py3-none-any.whl (103 kB)
+Using cached pytest-9.2.0-py3-none-any.whl (411 kB)
+Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+Using cached blinker-1.9.0-py3-none-any.whl (8.5 kB)
+Using cached click-8.5.1-py3-none-any.whl (126 kB)
+Using cached iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Using cached itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+Using cached jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading markupsafe-3.0.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (23 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pygments-2.21.0-py3-none-any.whl (1.3 MB)
+Using cached werkzeug-3.1.9-py3-none-any.whl (228 kB)
+Installing collected packages: pygments, pluggy, packaging, markupsafe, itsdangerous, iniconfig, click, blinker, werkzeug, pytest, jinja2, flask
+
+Successfully installed blinker-1.9.0 click-8.5.1 flask-3.1.3 iniconfig-2.3.1 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.4 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 werkzeug-3.1.9
+[exit code 0, 1.6 с]
+
+--- крок 4: Юніт-тести (маркер unit)
+  $ pytest -m unit -v
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/venv-ws-lab4-integration-3.14/bin/python3.14
+cachedir: .pytest_cache
+rootdir: /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/ws-lab4-integration-3.14/04_integration_testing
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 61 items / 50 deselected / 11 selected
+
+tests/test_unit.py::test_validate_title_ok[simple] PASSED                [  9%]
+tests/test_unit.py::test_validate_title_ok[strip] PASSED                 [ 18%]
+tests/test_unit.py::test_validate_title_ok[extra-field] PASSED           [ 27%]
+tests/test_unit.py::test_validate_title_errors[no-title] PASSED          [ 36%]
+tests/test_unit.py::test_validate_title_errors[empty] PASSED             [ 45%]
+tests/test_unit.py::test_validate_title_errors[spaces] PASSED            [ 54%]
+tests/test_unit.py::test_validate_title_errors[int] PASSED               [ 63%]
+tests/test_unit.py::test_validate_title_errors[null] PASSED              [ 72%]
+tests/test_unit.py::test_validate_title_errors[no-json] PASSED           [ 81%]
+tests/test_unit.py::test_validate_title_errors[list] PASSED              [ 90%]
+tests/test_unit.py::test_validate_title_errors[string] PASSED            [100%]
+
+====================== 11 passed, 50 deselected in 0.05s =======================
+[exit code 0, 0.3 с]
+
+--- крок 5: Інтеграційні тести (маркер integration) + JUnit XML
+  $ pytest -m integration -v --junitxml=junit-integration.xml
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/venv-ws-lab4-integration-3.14/bin/python3.14
+cachedir: .pytest_cache
+rootdir: /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/ws-lab4-integration-3.14/04_integration_testing
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 61 items / 11 deselected / 50 selected
+
+tests/test_api.py::test_create_task PASSED                               [  2%]
+tests/test_api.py::test_get_tasks_empty PASSED                           [  4%]
+tests/test_api.py::test_get_tasks_returns_in_creation_order PASSED       [  6%]
+tests/test_api.py::test_title_is_stripped_everywhere PASSED              [  8%]
+tests/test_api.py::test_create_task_bad_request[no-title] PASSED         [ 10%]
+tests/test_api.py::test_create_task_bad_request[empty] PASSED            [ 12%]
+tests/test_api.py::test_create_task_bad_request[spaces] PASSED           [ 14%]
+tests/test_api.py::test_create_task_bad_request[title-int] PASSED        [ 16%]
+tests/test_api.py::test_create_task_bad_request[json-list] PASSED        [ 18%]
+tests/test_api.py::test_create_task_bad_request[not-json] PASSED         [ 20%]
+tests/test_api.py::test_create_task_bad_request[broken-json] PASSED      [ 22%]
+tests/test_api.py::test_bad_request_does_not_change_existing_export PASSED [ 24%]
+tests/test_api.py::test_delete_task_removes_from_db_and_json PASSED      [ 26%]
+tests/test_api.py::test_delete_last_task_leaves_empty_export PASSED      [ 28%]
+tests/test_api.py::test_delete_missing_task_404[missing] PASSED          [ 30%]
+tests/test_api.py::test_delete_missing_task_404[zero] PASSED             [ 32%]
+tests/test_api.py::test_delete_twice PASSED                              [ 34%]
+tests/test_api.py::test_delete_invalid_id_not_routed[text-id] PASSED     [ 36%]
+tests/test_api.py::test_delete_invalid_id_not_routed[negative-id] PASSED [ 38%]
+tests/test_api.py::test_full_scenario PASSED                             [ 40%]
+tests/test_api.py::test_prefilled_tasks_match_in_all_layers[none] PASSED [ 42%]
+tests/test_api.py::test_prefilled_tasks_match_in_all_layers[one] PASSED  [ 44%]
+tests/test_api.py::test_prefilled_tasks_match_in_all_layers[three] PASSED [ 46%]
+tests/test_api.py::test_delete_middle_of_prefilled[three] PASSED         [ 48%]
+tests/test_api.py::test_requests_print_nothing PASSED                    [ 50%]
+tests/test_db.py::test_init_db_creates_table PASSED                      [ 52%]
+tests/test_db.py::test_init_db_is_idempotent_and_keeps_data PASSED       [ 54%]
+tests/test_db.py::test_two_tasks_order_in_database PASSED                [ 56%]
+tests/test_db.py::test_each_test_starts_with_empty_database[first] PASSED [ 58%]
+tests/test_db.py::test_each_test_starts_with_empty_database[second] PASSED [ 60%]
+tests/test_db.py::test_ids_not_reused_after_delete PASSED                [ 62%]
+tests/test_db.py::test_title_with_sql_characters_is_stored_as_text PASSED [ 64%]
+tests/test_example_defects.py::test_example_rejects_wrong_types_with_400[title-int] XFAIL [ 66%]
+tests/test_example_defects.py::test_example_rejects_wrong_types_with_400[json-list] XFAIL [ 68%]
+tests/test_example_defects.py::test_example_closes_connections XFAIL     [ 70%]
+tests/test_example_defects.py::test_example_deletes_existing_task XFAIL  [ 72%]
+tests/test_example_defects.py::test_our_app_closes_connections PASSED    [ 74%]
+tests/test_files.py::test_export_tasks_writes_rows PASSED                [ 76%]
+tests/test_files.py::test_export_keeps_cyrillic_readable PASSED          [ 78%]
+tests/test_files.py::test_export_empty_database PASSED                   [ 80%]
+tests/test_files.py::test_load_corrupted_json[truncated] PASSED          [ 82%]
+tests/test_files.py::test_load_corrupted_json[empty-file] PASSED         [ 84%]
+tests/test_files.py::test_load_corrupted_json[text] PASSED               [ 86%]
+tests/test_files.py::test_load_corrupted_json[bad-syntax] PASSED         [ 88%]
+tests/test_files.py::test_load_wrong_structure[object-not-list] PASSED   [ 90%]
+tests/test_files.py::test_load_wrong_structure[numbers] PASSED           [ 92%]
+tests/test_files.py::test_load_wrong_structure[no-title] PASSED          [ 94%]
+tests/test_files.py::test_load_wrong_structure[extra-key] PASSED         [ 96%]
+tests/test_files.py::test_export_overwrites_corrupted_file PASSED        [ 98%]
+tests/test_files.py::test_load_missing_file PASSED                       [100%]
+
+- generated xml file: /tmp/claude-1000/s/135391936008/scratchpad/lci/tmptpckd1g8/ws-lab4-integration-3.14/04_integration_testing/junit-integration.xml -
+================= 46 passed, 11 deselected, 4 xfailed in 0.95s =================
+[exit code 0, 1.2 с]
+
+--- крок 6: JUnit-звіт як артефакт
+[upload-artifact] name=junit-04-py3.14: 1 файл(ів) у 04_integration_testing/junit-integration.xml, локально не завантажується
+
+==> job lab4-integration 3.14: success
+
+==== JOB summary: Підсумок =======================================================
+
+--- крок 1: Таблиця результатів
+  $ {
+  $   echo "### Результати лабораторних (Неофіт Ігор, КН-310)"
+  $   echo "| Робота | Результат |"
+  $   echo "|---|---|"
+  $   echo "| 01 unittest | $R1 |"
+  $   echo "| 02 pytest | $R2 |"
+  $   echo "| 03 coverage | $R3 |"
+  $   echo "| 04 integration | $R4 |"
+  $ } >> "$GITHUB_STEP_SUMMARY"
+[exit code 0, 0.0 с]
+
+--- крок 2: Червоний статус, якщо хоч одна робота не пройшла
+[пропущено] if: contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled')
+
+[GITHUB_STEP_SUMMARY]
+### Результати лабораторних (Неофіт Ігор, КН-310)
+| Робота | Результат |
+|---|---|
+| 01 unittest | success |
+| 02 pytest | success |
+| 03 coverage | success |
+| 04 integration | success |
+
+==> job summary : success
+
+#### ПІДСУМОК ####################################################################
+lab1-unittest        запусків: 3  success success success    -> success
+lab2-pytest          запусків: 3  success success success    -> success
+lab3-coverage        запусків: 1  success                    -> success
+lab4-integration     запусків: 3  success success success    -> success
+summary              запусків: 1  success                    -> success
+workflow: success; тимчасову папку видалено: True
+exit code: 0
