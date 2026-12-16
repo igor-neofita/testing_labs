@@ -1,0 +1,207 @@
+
+✓ main Запуск за розкладом · 49785606273
+Triggered via workflow_dispatch less than a minute ago
+
+JOBS
+✓ Перевірка за розкладом in 7s (ID 153379729107)
+
+For more information about the job, try: gh run view --job=153379729107
+View this run on GitHub: https://github.com/igor-neofita/testing_labs/actions/runs/49785606273
+Перевірка за розкладом	Set up job	﻿2026-12-16T11:26:13.3290233Z Current runner version: '2.338.2'
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3311543Z ##[group]Runner Image Provisioner
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3312351Z Hosted Compute Agent
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3312896Z Version: 20261111.635
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3313426Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3314068Z Build Date: 2026-11-11T01:49:01Z
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3314678Z Worker ID: {c07f71b9-90dc-4f85-8afb-bcbce62d3a4a}
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3315279Z Region: westcentralus
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3315733Z Cloud: Azure
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3316232Z ##[endgroup]
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3317387Z ##[group]Operating System
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3317940Z Ubuntu
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3318416Z 26.04.1
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3318820Z LTS
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3319344Z ##[endgroup]
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3319828Z ##[group]Runner Image
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3320340Z Image: ubuntu-26.04
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3320818Z Version: 20261129.15.1
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3321910Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3323368Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3324189Z ##[endgroup]
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3325105Z ##[group]GITHUB_TOKEN Permissions
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3326637Z Contents: read
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3327188Z Metadata: read
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3327644Z ##[endgroup]
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3329288Z Secret source: Actions
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3330066Z Cache mode: write
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3330691Z Prepare workflow directory
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3593888Z Prepare all required actions
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.3648507Z Getting action download info
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.7289807Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.8075952Z Download action repository 'actions/setup-python@v7' (SHA:6d4fd22b20465ccc0f7354476588e8df7c9ca0e0)
+Перевірка за розкладом	Set up job	2026-12-16T11:26:13.9881443Z Complete job name: Перевірка за розкладом
+Перевірка за розкладом	Run actions/checkout@v7	﻿2026-12-16T11:26:14.0567769Z ##[group]Run actions/checkout@v7
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.0568540Z with:
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.0568945Z   repository: igor-neofita/testing_labs
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.0572546Z   token: ***
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.0572939Z   ssh-strict: true
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.0573336Z   ssh-user: git
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.0573731Z   persist-credentials: true
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.0574162Z   clean: true
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.0574558Z   sparse-checkout-cone-mode: true
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.0575030Z   fetch-depth: 1
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.0575413Z   fetch-tags: false
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.0575796Z   show-progress: true
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.0576196Z   lfs: false
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.0576553Z   submodules: false
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.0576942Z   set-safe-directory: true
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.0577376Z   allow-unsafe-pr-checkout: false
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.0578008Z ##[endgroup]
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2408872Z Syncing repository: igor-neofita/testing_labs
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2411741Z ##[group]Getting Git version info
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2412976Z Working directory is '/home/runner/work/testing_labs/testing_labs'
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2414772Z [command]/usr/bin/git version
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2418152Z git version 2.56.1
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2435420Z ##[endgroup]
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2456769Z Temporarily overriding HOME='/home/runner/work/_temp/19a42150-4878-48ef-8cb2-7bbd4080a482' before making global git config changes
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2458868Z Adding repository directory to the temporary git global config as a safe directory
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2460746Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/testing_labs/testing_labs
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2513542Z Deleting the contents of '/home/runner/work/testing_labs/testing_labs'
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2516122Z ##[group]Determining repository object format
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2517633Z ##[endgroup]
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2518769Z ##[group]Initializing the repository
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2521412Z [command]/usr/bin/git init /home/runner/work/testing_labs/testing_labs
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2592232Z hint: Using 'master' as the name for the initial branch. This default branch name
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2594297Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2595753Z hint: to use in all of your new repositories, which will suppress this warning,
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2596708Z hint: call:
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2597232Z hint:
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2598223Z hint: 	git config --global init.defaultBranch <name>
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2599378Z hint:
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2600433Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2602151Z hint: 'development'. The just-created branch can be renamed via this command:
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2603271Z hint:
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2604117Z hint: 	git branch -m <name>
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2604872Z hint:
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2605533Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2606493Z Initialized empty Git repository in /home/runner/work/testing_labs/testing_labs/.git/
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2610201Z [command]/usr/bin/git remote add origin https://github.com/igor-neofita/testing_labs
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2658945Z ##[endgroup]
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2659673Z ##[group]Disabling automatic garbage collection
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2662304Z [command]/usr/bin/git config --local gc.auto 0
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2701466Z ##[endgroup]
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2702211Z ##[group]Setting up auth
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2702697Z Removing SSH command configuration
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2706309Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.2743522Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.3114293Z Removing HTTP extra header
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.3142568Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.3166515Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.3396337Z Removing includeIf entries pointing to credentials config files
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.3397820Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.3426139Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.3660606Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-69d1936e-a18c-40f1-89a0-7d8ec9f3206f.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.3701017Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/testing_labs/testing_labs/.git.path /home/runner/work/_temp/git-credentials-69d1936e-a18c-40f1-89a0-7d8ec9f3206f.config
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.3732969Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/testing_labs/testing_labs/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-69d1936e-a18c-40f1-89a0-7d8ec9f3206f.config
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.3767171Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-69d1936e-a18c-40f1-89a0-7d8ec9f3206f.config
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.3798101Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-69d1936e-a18c-40f1-89a0-7d8ec9f3206f.config
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.3824068Z ##[endgroup]
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.3825182Z ##[group]Fetching the repository
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.3830033Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +d7b8cbc23e2b6830e328f9843722922ddd8377ec:refs/remotes/origin/main
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.9972455Z From https://github.com/igor-neofita/testing_labs
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.9973787Z  * [new ref]         d7b8cbc23e2b6830e328f9843722922ddd8377ec -> origin/main
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:14.9978033Z [command]/usr/bin/git branch --list --remote origin/main
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:15.0001066Z   origin/main
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:15.0008444Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:15.0029655Z d7b8cbc23e2b6830e328f9843722922ddd8377ec
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:15.0033749Z ##[endgroup]
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:15.0034985Z ##[group]Determining the checkout info
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:15.0036420Z ##[endgroup]
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:15.0037343Z [command]/usr/bin/git sparse-checkout disable
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:15.0078341Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:15.0106227Z ##[group]Checking out the ref
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:15.0108160Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:15.0497455Z Switched to a new branch 'main'
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:15.0501054Z branch 'main' set up to track 'origin/main'.
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:15.0508598Z ##[endgroup]
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:15.0547657Z [command]/usr/bin/git log -1 --format=%H
+Перевірка за розкладом	Run actions/checkout@v7	2026-12-16T11:26:15.0570274Z d7b8cbc23e2b6830e328f9843722922ddd8377ec
+Перевірка за розкладом	Run actions/setup-python@v7	﻿2026-12-16T11:26:15.0920987Z ##[group]Run actions/setup-python@v7
+Перевірка за розкладом	Run actions/setup-python@v7	2026-12-16T11:26:15.0922113Z with:
+Перевірка за розкладом	Run actions/setup-python@v7	2026-12-16T11:26:15.0922816Z   python-version: 3.14
+Перевірка за розкладом	Run actions/setup-python@v7	2026-12-16T11:26:15.0923619Z   check-latest: false
+Перевірка за розкладом	Run actions/setup-python@v7	2026-12-16T11:26:15.0931625Z   token: ***
+Перевірка за розкладом	Run actions/setup-python@v7	2026-12-16T11:26:15.0932717Z   mirror: https://raw.githubusercontent.com/actions/python-versions/main
+Перевірка за розкладом	Run actions/setup-python@v7	2026-12-16T11:26:15.0934066Z   update-environment: true
+Перевірка за розкладом	Run actions/setup-python@v7	2026-12-16T11:26:15.0934936Z   allow-prereleases: false
+Перевірка за розкладом	Run actions/setup-python@v7	2026-12-16T11:26:15.0935785Z   freethreaded: false
+Перевірка за розкладом	Run actions/setup-python@v7	2026-12-16T11:26:15.0936561Z ##[endgroup]
+Перевірка за розкладом	Run actions/setup-python@v7	2026-12-16T11:26:15.1876897Z ##[group]Installed versions
+Перевірка за розкладом	Run actions/setup-python@v7	2026-12-16T11:26:15.1945011Z Successfully set up CPython (3.14.10)
+Перевірка за розкладом	Run actions/setup-python@v7	2026-12-16T11:26:15.1947108Z ##[endgroup]
+Перевірка за розкладом	Чим запущено	﻿2026-12-16T11:26:15.2139519Z ##[group]Run echo "Подія: workflow_dispatch"
+Перевірка за розкладом	Чим запущено	2026-12-16T11:26:15.2221918Z ^[[36;1mecho "Подія: workflow_dispatch"^[[0m
+Перевірка за розкладом	Чим запущено	2026-12-16T11:26:15.2223367Z ^[[36;1mecho "Розклад: "^[[0m
+Перевірка за розкладом	Чим запущено	2026-12-16T11:26:15.2225186Z ^[[36;1mpython -c 'import datetime; print(f"Старт (UTC): {datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M}")'^[[0m
+Перевірка за розкладом	Чим запущено	2026-12-16T11:26:15.2431314Z shell: /usr/bin/bash -e {0}
+Перевірка за розкладом	Чим запущено	2026-12-16T11:26:15.2432199Z env:
+Перевірка за розкладом	Чим запущено	2026-12-16T11:26:15.2433067Z   pythonLocation: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка за розкладом	Чим запущено	2026-12-16T11:26:15.2434570Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.14.10/x64/lib/pkgconfig
+Перевірка за розкладом	Чим запущено	2026-12-16T11:26:15.2436005Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка за розкладом	Чим запущено	2026-12-16T11:26:15.2437295Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка за розкладом	Чим запущено	2026-12-16T11:26:15.2438598Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка за розкладом	Чим запущено	2026-12-16T11:26:15.2439915Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.14.10/x64/lib
+Перевірка за розкладом	Чим запущено	2026-12-16T11:26:15.2441026Z ##[endgroup]
+Перевірка за розкладом	Чим запущено	2026-12-16T11:26:15.2522931Z Подія: workflow_dispatch
+Перевірка за розкладом	Чим запущено	2026-12-16T11:26:15.2524017Z Розклад: 
+Перевірка за розкладом	Чим запущено	2026-12-16T11:26:15.5576869Z Старт (UTC): 2026-12-16 11:26
+Перевірка за розкладом	Тести роботи №1	﻿2026-12-16T11:26:15.5662962Z ##[group]Run python -m unittest discover
+Перевірка за розкладом	Тести роботи №1	2026-12-16T11:26:15.5664024Z ^[[36;1mpython -m unittest discover^[[0m
+Перевірка за розкладом	Тести роботи №1	2026-12-16T11:26:15.5696801Z shell: /usr/bin/bash -e {0}
+Перевірка за розкладом	Тести роботи №1	2026-12-16T11:26:15.5697611Z env:
+Перевірка за розкладом	Тести роботи №1	2026-12-16T11:26:15.5698460Z   pythonLocation: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка за розкладом	Тести роботи №1	2026-12-16T11:26:15.5699954Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.14.10/x64/lib/pkgconfig
+Перевірка за розкладом	Тести роботи №1	2026-12-16T11:26:15.5701556Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка за розкладом	Тести роботи №1	2026-12-16T11:26:15.5702853Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка за розкладом	Тести роботи №1	2026-12-16T11:26:15.5704148Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.14.10/x64
+Перевірка за розкладом	Тести роботи №1	2026-12-16T11:26:15.5705457Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.14.10/x64/lib
+Перевірка за розкладом	Тести роботи №1	2026-12-16T11:26:15.5706556Z ##[endgroup]
+Перевірка за розкладом	Тести роботи №1	2026-12-16T11:26:16.7840729Z ..........................................
+Перевірка за розкладом	Тести роботи №1	2026-12-16T11:26:16.7841569Z ----------------------------------------------------------------------
+Перевірка за розкладом	Тести роботи №1	2026-12-16T11:26:16.7842366Z Ran 42 tests in 0.003s
+Перевірка за розкладом	Тести роботи №1	2026-12-16T11:26:16.7960017Z 
+Перевірка за розкладом	Тести роботи №1	2026-12-16T11:26:16.7960182Z OK
+Перевірка за розкладом	Post Run actions/setup-python@v7	﻿2026-12-16T11:26:16.8060254Z Post job cleanup.
+Перевірка за розкладом	Post Run actions/checkout@v7	﻿2026-12-16T11:26:16.9147174Z Post job cleanup.
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:16.9822488Z [command]/usr/bin/git version
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:16.9867468Z git version 2.56.1
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:16.9896243Z Temporarily overriding HOME='/home/runner/work/_temp/0bd758ec-41a7-4846-bda3-528657b60f29' before making global git config changes
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:16.9897926Z Adding repository directory to the temporary git global config as a safe directory
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:16.9900224Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/testing_labs/testing_labs
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:16.9932499Z Removing SSH command configuration
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:16.9942168Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:16.9972471Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:17.0241680Z Removing HTTP extra header
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:17.0246332Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:17.0283248Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:17.0559160Z Removing includeIf entries pointing to credentials config files
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:17.0560422Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:17.0585921Z includeif.gitdir:/home/runner/work/testing_labs/testing_labs/.git.path
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:17.0586885Z includeif.gitdir:/home/runner/work/testing_labs/testing_labs/.git/worktrees/*.path
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:17.0602224Z includeif.gitdir:/github/workspace/.git.path
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:17.0603038Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:17.0605182Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/testing_labs/testing_labs/.git.path
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:17.0618430Z /home/runner/work/_temp/git-credentials-69d1936e-a18c-40f1-89a0-7d8ec9f3206f.config
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:17.0628097Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/testing_labs/testing_labs/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-69d1936e\-a18c\-40f1\-89a0\-7d8ec9f3206f\.config
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:17.0905157Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/testing_labs/testing_labs/.git/worktrees/*.path
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:17.0935004Z /home/runner/work/_temp/git-credentials-69d1936e-a18c-40f1-89a0-7d8ec9f3206f.config
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:17.0943600Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/testing_labs/testing_labs/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-69d1936e\-a18c\-40f1\-89a0\-7d8ec9f3206f\.config
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:17.1352428Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:17.1359679Z /github/runner_temp/git-credentials-69d1936e-a18c-40f1-89a0-7d8ec9f3206f.config
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:17.1367565Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-69d1936e\-a18c\-40f1\-89a0\-7d8ec9f3206f\.config
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:17.1836632Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:17.1862793Z /github/runner_temp/git-credentials-69d1936e-a18c-40f1-89a0-7d8ec9f3206f.config
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:17.1868185Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-69d1936e\-a18c\-40f1\-89a0\-7d8ec9f3206f\.config
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:17.2279548Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Перевірка за розкладом	Post Run actions/checkout@v7	2026-12-16T11:26:17.2516422Z Removing credentials config '/home/runner/work/_temp/git-credentials-69d1936e-a18c-40f1-89a0-7d8ec9f3206f.config'
+Перевірка за розкладом	Complete job	﻿2026-12-16T11:26:17.2643976Z Cleaning up orphan processes
