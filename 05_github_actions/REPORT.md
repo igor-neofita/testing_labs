@@ -143,6 +143,8 @@ Push у `main` 2026-12-16 о 09:07 UTC, 7 комітів (по одному на
 | `coverage-03` #1 | push | success | запустився лише раз, бо наступні коміти не змінювали `03_coverage/` (фільтр `paths`) |
 | `Ручний запуск з параметрами` #1 | workflow_dispatch, параметри за замовчуванням | success | `Send greeting` пропущено, `Ім'я не передано (Executer)`; job `Прощання` виконано (`Goodbye, Executer`); Python 3.14.10: 42 / 77 / 46 тестів пройдено |
 | `Ручний запуск з параметрами` #2 | `name=Ігор, lab=04_integration_testing, python=3.12, run_cli=false` | success | `Hello, Ігор! Обрано lab=04_integration_testing, Python 3.12`; кроки 01, 02 і `cli.py` пропущено; job `Прощання` skipped; Python 3.12.16: `45 passed, 2 skipped, 11 deselected, 3 xfailed` |
+| `Python application (Неофіт Ігор)` #6, спроба 2 | re-run | success | додатковий запуск з браузера під час зйомки скриншотів |
+| `Ручний запуск з параметрами` #3 | workflow_dispatch, параметри за замовчуванням | success | додатковий запуск з браузера під час зйомки скриншотів |
 | `Запуск за розкладом` | schedule | очікується | — |
 
 Результати на GitHub збіглися з локальними (розділи 2, 4, 5).
