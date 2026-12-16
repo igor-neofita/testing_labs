@@ -1,0 +1,27 @@
+# tests/test_basics.py, рядок 15 тимчасово змінено: == 4  ->  == 3  (навмисна помилка)
+$ pytest -x --tb=short
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/ilchik/Лаби/Тестування/testing_labs/02_pytest
+configfile: pyproject.toml
+testpaths: tests
+collected 77 items
+
+tests/test_approx.py ..........                                          [ 12%]
+tests/test_basics.py .F
+
+=================================== FAILURES ===================================
+______________________________ test_square_angles ______________________________
+tests/test_basics.py:15: in test_square_angles
+    assert Figure("квадрат", 1).get_angles() == 3  # НАВМИСНО ЗЛАМАНО
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: assert 4 == 3
+E    +  where 4 = get_angles()
+E    +    where get_angles = <figure.Figure object at 0x7f56d90a4410>.get_angles
+E    +      where <figure.Figure object at 0x7f56d90a4410> = Figure('квадрат', 1)
+=========================== short test summary info ============================
+FAILED tests/test_basics.py::test_square_angles - AssertionError: assert 4 == 3
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+========================= 1 failed, 11 passed in 0.04s =========================
+exit code: 1
+

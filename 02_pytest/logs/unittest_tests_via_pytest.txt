@@ -1,0 +1,6 @@
+$ cd ../01_unittest   # тести unittest.TestCase з роботи №1, запущені через pytest
+$ pytest -q -p no:cacheprovider
+............................. [ 69%]
+.............                                          [100%]
+42 passed, 61 subtests passed in 0.04s
+exit code: 0

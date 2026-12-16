@@ -1,0 +1,15 @@
+$ pip install -r requirements.txt
+Requirement already satisfied: pytest==9.2.0 in ./.venv/lib/python3.14/site-packages (from -r requirements.txt (line 1)) (9.2.0)
+Requirement already satisfied: iniconfig>=2 in ./.venv/lib/python3.14/site-packages (from pytest==9.2.0->-r requirements.txt (line 1)) (2.3.1)
+Requirement already satisfied: packaging>=24 in ./.venv/lib/python3.14/site-packages (from pytest==9.2.0->-r requirements.txt (line 1)) (26.4)
+Requirement already satisfied: pluggy<2,>=1.6 in ./.venv/lib/python3.14/site-packages (from pytest==9.2.0->-r requirements.txt (line 1)) (1.7.0)
+Requirement already satisfied: pygments>=2.15 in ./.venv/lib/python3.14/site-packages (from pytest==9.2.0->-r requirements.txt (line 1)) (2.21.0)
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+exit code: 0
+
+$ pytest --version
+pytest 9.2.0
+exit code: 0
+

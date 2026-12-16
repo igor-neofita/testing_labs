@@ -1,0 +1,12 @@
+$ pytest tests/test_basics.py::test_triangle_type -v
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /home/ilchik/Лаби/Тестування/testing_labs/02_pytest/.venv/bin/python3.14
+rootdir: /home/ilchik/Лаби/Тестування/testing_labs/02_pytest
+configfile: pyproject.toml
+collecting ... collected 1 item
+
+tests/test_basics.py::test_triangle_type PASSED                          [100%]
+
+============================== 1 passed in 0.01s ===============================
+exit code: 0
+

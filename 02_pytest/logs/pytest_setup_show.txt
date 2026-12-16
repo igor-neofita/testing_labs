@@ -1,0 +1,44 @@
+$ pytest --setup-show tests/test_fixtures.py -k "text_file or module_fixture"
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/ilchik/Лаби/Тестування/testing_labs/02_pytest
+configfile: pyproject.toml
+collected 12 items / 8 deselected / 4 selected
+
+tests/test_fixtures.py 
+    SETUP    M allowed_figures
+        SETUP    F monkeypatch
+        SETUP    F fixed_units (fixtures used: monkeypatch)
+        tests/test_fixtures.py::test_module_fixture_first (fixtures used: allowed_figures, fixed_units, monkeypatch) .
+        TEARDOWN F fixed_units
+        TEARDOWN F monkeypatch
+        SETUP    F monkeypatch
+        SETUP    F fixed_units (fixtures used: monkeypatch)
+        tests/test_fixtures.py::test_module_fixture_second (fixtures used: allowed_figures, fixed_units, monkeypatch) .
+        TEARDOWN F fixed_units
+        TEARDOWN F monkeypatch
+SETUP    S tmp_path_factory
+        SETUP    F monkeypatch
+        SETUP    F fixed_units (fixtures used: monkeypatch)
+        SETUP    F tmp_path (fixtures used: tmp_path_factory)
+        SETUP    F text_file (fixtures used: tmp_path)
+        tests/test_fixtures.py::test_text_file (fixtures used: fixed_units, monkeypatch, request, text_file, tmp_path, tmp_path_factory) .
+        TEARDOWN F text_file
+        TEARDOWN F tmp_path
+        TEARDOWN F fixed_units
+        TEARDOWN F monkeypatch
+        SETUP    F monkeypatch
+        SETUP    F fixed_units (fixtures used: monkeypatch)
+        SETUP    F tmp_path (fixtures used: tmp_path_factory)
+        SETUP    F text_file (fixtures used: tmp_path)
+        tests/test_fixtures.py::test_text_file_is_separate_per_test (fixtures used: fixed_units, monkeypatch, request, text_file, tmp_path, tmp_path_factory) .
+        TEARDOWN F text_file
+        TEARDOWN F tmp_path
+        TEARDOWN F fixed_units
+        TEARDOWN F monkeypatch
+    TEARDOWN M allowed_figures
+TEARDOWN S tmp_path_factory
+
+======================= 4 passed, 8 deselected in 0.02s ========================
+exit code: 0
+

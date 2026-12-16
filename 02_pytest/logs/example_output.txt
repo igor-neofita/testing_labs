@@ -1,0 +1,28 @@
+$ cd it_college/example/testing/02_pytest
+$ pytest -v -p no:cacheprovider
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /home/ilchik/Лаби/Тестування/testing_labs/02_pytest/.venv/bin/python3.14
+rootdir: /home/ilchik/Лаби/Тестування/it_college/example/testing/02_pytest
+collecting ... collected 6 items
+
+test_app.py::test_triangle_type PASSED                                   [ 16%]
+test_app.py::test_allowed_figure[\u043a\u0432\u0430\u0434\u0440\u0430\u0442] PASSED [ 33%]
+test_app.py::test_allowed_figure[\u043f\u0440\u044f\u043c\u043e\u043a\u0443\u0442\u043d\u0438\u043a] PASSED [ 50%]
+test_app.py::test_allowed_figure[\u0442\u0440\u0438\u043a\u0443\u0442\u043d\u0438\u043a] PASSED [ 66%]
+test_app.py::test_square_length PASSED                                   [ 83%]
+test_app.py::test_invalid_figure PASSED                                  [100%]
+
+============================== 6 passed in 0.01s ===============================
+exit code: 0
+
+$ pytest test_app.py::test_triangle_type -v -p no:cacheprovider
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /home/ilchik/Лаби/Тестування/testing_labs/02_pytest/.venv/bin/python3.14
+rootdir: /home/ilchik/Лаби/Тестування/it_college/example/testing/02_pytest
+collecting ... collected 1 item
+
+test_app.py::test_triangle_type PASSED                                   [100%]
+
+============================== 1 passed in 0.01s ===============================
+exit code: 0
+

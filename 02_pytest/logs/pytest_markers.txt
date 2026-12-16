@@ -1,0 +1,39 @@
+$ pytest -m unit -v
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /home/ilchik/Лаби/Тестування/testing_labs/02_pytest/.venv/bin/python3.14
+rootdir: /home/ilchik/Лаби/Тестування/testing_labs/02_pytest
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 77 items / 75 deselected / 2 selected
+
+tests/test_basics.py::test_triangle_type PASSED                          [ 50%]
+tests/test_basics.py::test_square_angles PASSED                          [100%]
+
+======================= 2 passed, 75 deselected in 0.03s =======================
+exit code: 0
+
+$ pytest -m "figure and not slow" -q
+.................................                                        [100%]
+33 passed, 44 deselected in 0.03s
+exit code: 0
+
+$ pytest -m "io or fixtures" -q
+..........................                                               [100%]
+26 passed, 51 deselected in 0.03s
+exit code: 0
+
+$ pytest -m slow -v --durations=1
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /home/ilchik/Лаби/Тестування/testing_labs/02_pytest/.venv/bin/python3.14
+rootdir: /home/ilchik/Лаби/Тестування/testing_labs/02_pytest
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 77 items / 76 deselected / 1 selected
+
+tests/test_figure_params.py::test_many_figures PASSED                    [100%]
+
+============================= slowest 1 durations ==============================
+0.10s call     tests/test_figure_params.py::test_many_figures
+======================= 1 passed, 76 deselected in 0.13s =======================
+exit code: 0
+
