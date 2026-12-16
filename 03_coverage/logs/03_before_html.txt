@@ -1,0 +1,27 @@
+# HTML-звіт покриття ДО: тести з 02_pytest (без нових test_validators.py і test_cli.py), без cli.py
+# Звіт пишеться в тимчасову папку поза проєктом, щоб не змінювати htmlcov/ фінального стану
+$ coverage erase
+exit code: 0
+$ coverage run -m pytest -q -p no:cacheprovider --ignore=tests/test_validators.py --ignore=tests/test_cli.py
+67 passed in 0.15s
+exit code: 0
+$ coverage report --omit="cli.py,tests/*,tests_unittest/*,demo_no_assert/*,.venv/*"
+Name            Stmts   Miss Branch BrPart   Cover   Missing
+------------------------------------------------------------
+figure.py          24      0      6      0 100.00%
+storage.py         21      0      6      0 100.00%
+validators.py      34     10     12      4  65.22%   7-8, 13-15, 20, 30, 33, 39, 57
+------------------------------------------------------------
+TOTAL              79     10     24      4  84.47%
+Coverage failure: total of 84.47 is less than fail-under=90.00
+exit code: 2
+$ coverage html --omit="cli.py,tests/*,tests_unittest/*,demo_no_assert/*,.venv/*" -d /tmp/claude-1000/s/135391936008/scratchpad/before_html --title "Покриття ДО (код і тести з 02_pytest)"
+Wrote HTML report to /tmp/claude-1000/s/135391936008/scratchpad/before_html/index.html
+Coverage failure: total of 84.47 is less than fail-under=90.00
+exit code: 2
+$ grep -o "<title>[^<]*</title>" /tmp/claude-1000/s/135391936008/scratchpad/before_html/index.html   # заголовок у HTML-сутностях: «Покриття ДО (код і тести з 02_pytest)»
+<title>&#1055;&#1086;&#1082;&#1088;&#1080;&#1090;&#1090;&#1103; &#1044;&#1054; (&#1082;&#1086;&#1076; &#1110; &#1090;&#1077;&#1089;&#1090;&#1080; &#1079; 02_pytest)</title>
+$ grep -c "65.22%" /tmp/claude-1000/s/135391936008/scratchpad/before_html/index.html
+1
+$ coverage erase
+exit code: 0

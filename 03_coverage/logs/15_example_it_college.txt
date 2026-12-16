@@ -1,0 +1,88 @@
+$ cd it_college/example/testing/03_coverage
+$ pytest -v -p no:cacheprovider
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /home/ilchik/Лаби/Тестування/testing_labs/03_coverage/.venv/bin/python3.14
+rootdir: /home/ilchik/Лаби/Тестування/it_college/example/testing/03_coverage
+plugins: cov-7.1.0
+collecting ... collected 11 items
+
+test_app.py::test_get_angles[\u043a\u0432\u0430\u0434\u0440\u0430\u0442-4] PASSED [  9%]
+test_app.py::test_get_angles[\u043f\u0440\u044f\u043c\u043e\u043a\u0443\u0442\u043d\u0438\u043a-4] PASSED [ 18%]
+test_app.py::test_get_angles[\u0442\u0440\u0438\u043a\u0443\u0442\u043d\u0438\u043a-3] PASSED [ 27%]
+test_app.py::test_invalid_length PASSED                                  [ 36%]
+test_app.py::test_unknown_type_uses_fallback PASSED                      [ 45%]
+test_unittest.py::TestFigure::test_invalid_length_raises_assertion_error PASSED [ 54%]
+test_unittest.py::TestFigure::test_invalid_type_raises_assertion_error PASSED [ 63%]
+test_unittest.py::TestFigure::test_rectangle_has_four_angles PASSED      [ 72%]
+test_unittest.py::TestFigure::test_square_has_four_angles PASSED         [ 81%]
+test_unittest.py::TestFigure::test_triangle_has_three_angles PASSED      [ 90%]
+test_unittest.py::TestFigure::test_unknown_type_uses_fallback PASSED     [100%]
+
+============================== 11 passed in 0.02s ==============================
+exit code: 0
+
+$ coverage erase
+exit code: 0
+
+$ coverage run -m unittest discover
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
+exit code: 0
+
+$ coverage report -m
+Name     Stmts   Miss Branch BrPart  Cover   Missing
+----------------------------------------------------
+app.py      14      0      4      0   100%
+----------------------------------------------------
+TOTAL       14      0      4      0   100%
+exit code: 0
+
+$ coverage erase
+exit code: 0
+
+$ coverage run -m pytest -q -p no:cacheprovider
+...........                                                              [100%]
+11 passed in 0.01s
+exit code: 0
+
+$ coverage report -m
+Name     Stmts   Miss Branch BrPart  Cover   Missing
+----------------------------------------------------
+app.py      14      0      4      0   100%
+----------------------------------------------------
+TOTAL       14      0      4      0   100%
+exit code: 0
+
+$ pytest --cov=app --cov-branch --cov-report=term-missing -v -p no:cacheprovider
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /home/ilchik/Лаби/Тестування/testing_labs/03_coverage/.venv/bin/python3.14
+rootdir: /home/ilchik/Лаби/Тестування/it_college/example/testing/03_coverage
+plugins: cov-7.1.0
+collecting ... collected 11 items
+
+test_app.py::test_get_angles[\u043a\u0432\u0430\u0434\u0440\u0430\u0442-4] PASSED [  9%]
+test_app.py::test_get_angles[\u043f\u0440\u044f\u043c\u043e\u043a\u0443\u0442\u043d\u0438\u043a-4] PASSED [ 18%]
+test_app.py::test_get_angles[\u0442\u0440\u0438\u043a\u0443\u0442\u043d\u0438\u043a-3] PASSED [ 27%]
+test_app.py::test_invalid_length PASSED                                  [ 36%]
+test_app.py::test_unknown_type_uses_fallback PASSED                      [ 45%]
+test_unittest.py::TestFigure::test_invalid_length_raises_assertion_error PASSED [ 54%]
+test_unittest.py::TestFigure::test_invalid_type_raises_assertion_error PASSED [ 63%]
+test_unittest.py::TestFigure::test_rectangle_has_four_angles PASSED      [ 72%]
+test_unittest.py::TestFigure::test_square_has_four_angles PASSED         [ 81%]
+test_unittest.py::TestFigure::test_triangle_has_three_angles PASSED      [ 90%]
+test_unittest.py::TestFigure::test_unknown_type_uses_fallback PASSED     [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.10-final-0 _______________
+
+Name     Stmts   Miss Branch BrPart  Cover   Missing
+----------------------------------------------------
+app.py      14      0      4      0   100%
+----------------------------------------------------
+TOTAL       14      0      4      0   100%
+============================== 11 passed in 0.03s ==============================
+exit code: 0
+

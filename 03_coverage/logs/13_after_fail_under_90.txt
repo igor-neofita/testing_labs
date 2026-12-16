@@ -1,0 +1,24 @@
+$ pytest --cov --cov-branch --cov-report=term-missing --cov-fail-under=90
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/ilchik/Лаби/Тестування/testing_labs/03_coverage
+configfile: pyproject.toml
+testpaths: tests
+plugins: cov-7.1.0
+collected 102 items
+
+
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.10-final-0 _______________
+
+Name            Stmts   Miss Branch BrPart    Cover   Missing
+-------------------------------------------------------------
+cli.py             14      0      2      0  100.00%
+figure.py          24      0      6      0  100.00%
+storage.py         21      0      6      0  100.00%
+validators.py      34      0     12      0  100.00%
+-------------------------------------------------------------
+TOTAL              93      0     26      0  100.00%
+Required test coverage of 90% reached. Total coverage: 100.00%
+============================= 102 passed in 0.24s ==============================
+exit code: 0

@@ -1,0 +1,43 @@
+# ПІСЛЯ: окремі заміри наборів (coverage erase перед кожним)
+
+## unittest (tests_unittest/, тести з 01_unittest)
+$ coverage erase && coverage run -m unittest discover -s tests_unittest -t . && coverage report
+Ran 26 tests in 0.006s
+
+OK
+Name            Stmts   Miss Branch BrPart   Cover   Missing
+------------------------------------------------------------
+cli.py             14     14      2      0   0.00%   2-18
+figure.py          24      2      6      0  93.33%   38-39
+storage.py         21     21      6      0   0.00%   2-31
+validators.py      34      0     12      0 100.00%
+------------------------------------------------------------
+TOTAL              93     37     26      0  62.18%
+Coverage failure: total of 62.18 is less than fail-under=90.00
+exit code: 2
+
+## pytest (tests/)
+$ coverage erase && coverage run -m pytest -q && coverage report
+102 passed in 0.19s
+Name            Stmts   Miss Branch BrPart    Cover   Missing
+-------------------------------------------------------------
+cli.py             14      0      2      0  100.00%
+figure.py          24      0      6      0  100.00%
+storage.py         21      0      6      0  100.00%
+validators.py      34      0     12      0  100.00%
+-------------------------------------------------------------
+TOTAL              93      0     26      0  100.00%
+exit code: 0
+
+## без erase: дані unittest ДОДАЮТЬСЯ до даних pytest (coverage run -a)
+$ coverage run -a -m unittest discover -s tests_unittest -t . && coverage report
+OK
+Name            Stmts   Miss Branch BrPart    Cover   Missing
+-------------------------------------------------------------
+cli.py             14      0      2      0  100.00%
+figure.py          24      0      6      0  100.00%
+storage.py         21      0      6      0  100.00%
+validators.py      34      0     12      0  100.00%
+-------------------------------------------------------------
+TOTAL              93      0     26      0  100.00%
+exit code: 0

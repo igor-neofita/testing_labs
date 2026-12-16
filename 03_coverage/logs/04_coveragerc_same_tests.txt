@@ -1,0 +1,12 @@
+# .coveragerc додано, тести ще ті самі (з 02_pytest)
+$ coverage erase && coverage run -m pytest -q && coverage report
+67 passed in 0.17s
+Name            Stmts   Miss Branch BrPart   Cover   Missing
+------------------------------------------------------------
+figure.py          24      0      6      0 100.00%
+storage.py         21      0      6      0 100.00%
+validators.py      34     10     12      4  65.22%   7-8, 13-15, 20, 30, 33, 39, 57
+------------------------------------------------------------
+TOTAL              79     10     24      4  84.47%
+Coverage failure: total of 84.47 is less than fail-under=90.00
+exit code: 2

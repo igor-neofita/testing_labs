@@ -1,0 +1,26 @@
+# Налаштування coverage.py для 03_coverage (Неофіт Ігор, КН-310)
+[run]
+# аналізуємо всі .py у папці роботи (також файли, які тести взагалі не імпортують)
+source = .
+# покриття розгалужень: кожен if/цикл має бути пройдений в обидва боки
+branch = True
+omit =
+    tests/*
+    tests_unittest/*
+    demo_no_assert/*
+    */__init__.py
+    .venv/*
+
+[report]
+show_missing = True
+skip_empty = True
+# мінімальний поріг (README, 🔥): coverage report / pytest --cov завершаться з помилкою, якщо менше
+fail_under = 90
+precision = 2
+
+[html]
+directory = htmlcov
+title = Покриття: 03_coverage (Неофіт Ігор, КН-310)
+
+[xml]
+output = coverage.xml

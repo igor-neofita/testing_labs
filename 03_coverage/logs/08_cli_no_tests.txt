@@ -1,0 +1,13 @@
+# Додано cli.py, тестів для нього ще немає
+$ coverage erase && coverage run -m pytest -q && coverage report
+96 passed in 0.19s
+Name            Stmts   Miss Branch BrPart   Cover   Missing
+------------------------------------------------------------
+cli.py             16     16      4      0   0.00%   2-22
+figure.py          24      0      6      0 100.00%
+storage.py         21      0      6      0 100.00%
+validators.py      34      0     12      0 100.00%
+------------------------------------------------------------
+TOTAL              95     16     28      0  83.74%
+Coverage failure: total of 83.74 is less than fail-under=90.00
+exit code: 2

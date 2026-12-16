@@ -1,0 +1,8 @@
+# Локальна перевірка команди з CI (.github/workflows/coverage.yml)
+$ pytest --cov --cov-branch --cov-report=term-missing --cov-report=xml --cov-fail-under=90
+-------------------------------------------------------------
+TOTAL              93      0     26      0  100.00%
+Coverage XML written to file coverage.xml
+Required test coverage of 90% reached. Total coverage: 100.00%
+102 passed in 0.23s
+exit code: 0

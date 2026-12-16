@@ -1,0 +1,11 @@
+$ coverage erase && coverage run -m pytest -q
+102 passed in 0.20s
+$ coverage html
+Wrote HTML report to htmlcov/index.html
+exit code: 0
+$ coverage xml
+Wrote XML report to coverage.xml
+exit code: 0
+$ head -2 coverage.xml
+<?xml version="1.0" ?>
+<coverage version="7.18.0" timestamp="1797281884217" lines-valid="93" lines-covered="93" line-rate="1" branches-valid="26" branches-covered="26" branch-rate="1" complexity="0">

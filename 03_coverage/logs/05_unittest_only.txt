@@ -1,0 +1,16 @@
+# Окремий набір unittest (тести Figure і validators з 01_unittest)
+$ coverage erase
+$ coverage run -m unittest discover -s tests_unittest -t .
+Ran 26 tests in 0.005s
+
+OK
+$ coverage report
+Name            Stmts   Miss Branch BrPart   Cover   Missing
+------------------------------------------------------------
+figure.py          24      2      6      0  93.33%   38-39
+storage.py         21     21      6      0   0.00%   2-31
+validators.py      34      0     12      0 100.00%
+------------------------------------------------------------
+TOTAL              79     23     24      0  71.84%
+Coverage failure: total of 71.84 is less than fail-under=90.00
+exit code: 2

@@ -1,0 +1,12 @@
+# Ручний запуск точки входу
+$ python cli.py sample_figures.txt
+квадрат: сторона 5.0 см, кутів 4
+трикутник: сторона 2.5 см, кутів 3
+прямокутник: сторона 1.0 см, кутів 4
+exit code: 0
+$ python cli.py 
+Використання: python cli.py <файл>
+exit code: 2
+$ python cli.py nope.txt
+Помилка: [Errno 2] No such file or directory: 'nope.txt'
+exit code: 1

@@ -1,0 +1,17 @@
+[project]
+name = "lab2-pytest"
+version = "0.1.0"
+description = "Лабораторна робота №2: тестування з pytest (Неофіт Ігор, КН-310)"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "--strict-markers"
+markers = [
+    "unit: швидкі юніт-тести",
+    "slow: повільні тести",
+    "figure: тести класу Figure",
+    "io: тести роботи з файлами, виводом та введенням",
+    "fixtures: тести, що демонструють fixtures",
+]

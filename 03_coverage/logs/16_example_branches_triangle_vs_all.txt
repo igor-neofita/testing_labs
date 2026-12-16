@@ -1,0 +1,24 @@
+# Копія it_college/example/testing/03_coverage/app.py + власні тести (README, розділ «Розгалуження»)
+    10	    @property
+    11	    def get_angles(self) -> int:
+    12	        if self.type in ["квадрат", "прямокутник"]:
+    13	            return 4
+    14	        if self.type == "трикутник":
+    15	            return 3
+    16	        return 0
+$ coverage erase && coverage run -m pytest -q test_triangle_only.py && coverage report -m
+1 passed in 0.00s
+Name     Stmts   Miss Branch BrPart  Cover   Missing
+----------------------------------------------------
+app.py      14      2      4      2    78%   13, 16
+----------------------------------------------------
+TOTAL       14      2      4      2    78%
+
+$ coverage erase && coverage run -m pytest -q test_all_figures.py && coverage report -m
+3 passed in 0.01s
+Name     Stmts   Miss Branch BrPart  Cover   Missing
+----------------------------------------------------
+app.py      14      1      4      1    89%   16
+----------------------------------------------------
+TOTAL       14      1      4      1    89%
+

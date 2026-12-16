@@ -1,0 +1,12 @@
+# Додано tests/test_cli.py; pragma: no cover ще НЕМАЄ
+$ coverage erase && coverage run -m pytest -q && coverage report
+102 passed in 0.19s
+Name            Stmts   Miss Branch BrPart   Cover   Missing
+------------------------------------------------------------
+cli.py             16      1      4      1  90.00%   22
+figure.py          24      0      6      0 100.00%
+storage.py         21      0      6      0 100.00%
+validators.py      34      0     12      0 100.00%
+------------------------------------------------------------
+TOTAL              95      1     28      1  98.37%
+exit code: 0

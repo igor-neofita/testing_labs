@@ -1,0 +1,22 @@
+# 1) Правильний figure.py
+$ pytest demo_no_assert/test_no_assert.py --cov=figure --cov-branch --cov-report=term-missing --cov-fail-under=0
+figure.py      24      7      6      3  66.67%   17, 19, 21, 27, 31, 38-39
+TOTAL          24      7      6      3  66.67%
+1 passed in 0.03s
+$ pytest demo_no_assert/test_with_assert.py --cov=figure --cov-branch --cov-report=term-missing --cov-fail-under=0
+figure.py      24      7      6      3  66.67%   17, 19, 21, 27, 31, 38-39
+TOTAL          24      7      6      3  66.67%
+3 passed in 0.03s
+
+# 2) Копія з навмисною помилкою в figure.py: ANGLES["трикутник"] = 4
+12:    ANGLES = {"квадрат": 4, "прямокутник": 4, "трикутник": 4}  # МУТАЦІЯ: навмисна помилка
+$ pytest demo_no_assert/test_no_assert.py --cov=figure --cov-branch --cov-report=term-missing --cov-fail-under=0
+figure.py      24      7      6      3  66.67%   17, 19, 21, 27, 31, 38-39
+TOTAL          24      7      6      3  66.67%
+1 passed in 0.02s
+$ pytest demo_no_assert/test_with_assert.py --cov=figure --cov-branch --cov-report=term-missing --cov-fail-under=0
+E   AssertionError: assert 4 == 3
+figure.py      24      7      6      3  66.67%   17, 19, 21, 27, 31, 38-39
+TOTAL          24      7      6      3  66.67%
+FAILED demo_no_assert/test_with_assert.py::test_get_angles_with_assert[\u0442\u0440\u0438\u043a\u0443\u0442\u043d\u0438\u043a-3]
+1 failed, 2 passed in 0.03s

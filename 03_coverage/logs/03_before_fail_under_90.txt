@@ -1,0 +1,7 @@
+# ДО: перевірка порогу 90% (README, 🔥)
+$ pytest -q --cov=figure --cov=storage --cov=validators --cov-branch --cov-fail-under=90
+-------------------------------------------------
+TOTAL              79     10     24      4    84%
+FAIL Required test coverage of 90% not reached. Total coverage: 84.47%
+67 passed in 0.20s
+exit code: 1
