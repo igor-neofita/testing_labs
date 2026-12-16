@@ -1,0 +1,214 @@
+$ python -m unittest discover -v   # перший запуск, оригінальний figure.py з прикладу
+test_all_figure_types_subtest (tests.test_figure.TestFigure.test_all_figure_types_subtest) ... ok
+test_figure_length (tests.test_figure.TestFigure.test_figure_length) ... ok
+test_figure_lengths_subtest (tests.test_figure.TestFigure.test_figure_lengths_subtest) ... ok
+test_figure_type (tests.test_figure.TestFigure.test_figure_type) ... ok
+test_get_angles (tests.test_figure.TestFigure.test_get_angles) ... 
+  test_get_angles (tests.test_figure.TestFigure.test_get_angles) (figure_type='квадрат') ... ERROR
+  test_get_angles (tests.test_figure.TestFigure.test_get_angles) (figure_type='прямокутник') ... ERROR
+  test_get_angles (tests.test_figure.TestFigure.test_get_angles) (figure_type='трикутник') ... ERROR
+test_known_types_match_angles_table (tests.test_figure.TestFigure.test_known_types_match_angles_table) ... ok
+test_length_wrong_type (tests.test_figure.TestFigure.test_length_wrong_type) ... 
+  test_length_wrong_type (tests.test_figure.TestFigure.test_length_wrong_type) (length=True) ... FAIL
+test_minimal_positive_length (tests.test_figure.TestFigure.test_minimal_positive_length) ... ok
+test_negative_length (tests.test_figure.TestFigure.test_negative_length) ... 
+  test_negative_length (tests.test_figure.TestFigure.test_negative_length) (length=0) ... FAIL
+  test_negative_length (tests.test_figure.TestFigure.test_negative_length) (length=-1) ... FAIL
+  test_negative_length (tests.test_figure.TestFigure.test_negative_length) (length=-0.1) ... FAIL
+  test_negative_length (tests.test_figure.TestFigure.test_negative_length) (length=-100) ... FAIL
+test_unknown_figure_type (tests.test_figure.TestFigure.test_unknown_figure_type) ... 
+  test_unknown_figure_type (tests.test_figure.TestFigure.test_unknown_figure_type) (figure_type='коло') ... FAIL
+  test_unknown_figure_type (tests.test_figure.TestFigure.test_unknown_figure_type) (figure_type='') ... FAIL
+  test_unknown_figure_type (tests.test_figure.TestFigure.test_unknown_figure_type) (figure_type='Квадрат') ... FAIL
+  test_unknown_figure_type (tests.test_figure.TestFigure.test_unknown_figure_type) (figure_type='square') ... FAIL
+test_zero_length (tests.test_figure.TestFigure.test_zero_length) ... FAIL
+test_absolute_zero_boundary (tests.test_temperature.TestCelsiusToFahrenheit.test_absolute_zero_boundary) ... ok
+test_subtests (tests.test_temperature.TestCelsiusToFahrenheit.test_subtests) ... ok
+test_with_plain_assert (tests.test_temperature.TestCelsiusToFahrenheit.test_with_plain_assert) ... ok
+test_with_unittest_asserts (tests.test_temperature.TestCelsiusToFahrenheit.test_with_unittest_asserts) ... ok
+test_wrong_type (tests.test_temperature.TestCelsiusToFahrenheit.test_wrong_type) ... ok
+test_count_symbols (tests.test_text_utils.TestCountSymbols.test_count_symbols) ... ok
+test_count_symbols_spaces_and_unicode (tests.test_text_utils.TestCountSymbols.test_count_symbols_spaces_and_unicode) ... ok
+test_digits_and_letters (tests.test_text_utils.TestCountVowels.test_digits_and_letters) ... ok
+test_digits_only (tests.test_text_utils.TestCountVowels.test_digits_only) ... ok
+test_empty_string (tests.test_text_utils.TestCountVowels.test_empty_string) ... ok
+test_latin_word (tests.test_text_utils.TestCountVowels.test_latin_word) ... ok
+test_mixed_languages (tests.test_text_utils.TestCountVowels.test_mixed_languages) ... FAIL
+test_no_vowels (tests.test_text_utils.TestCountVowels.test_no_vowels) ... ok
+test_not_a_string (tests.test_text_utils.TestCountVowels.test_not_a_string) ... ok
+test_ukrainian_letters (tests.test_text_utils.TestCountVowels.test_ukrainian_letters) ... ok
+test_upper_case (tests.test_text_utils.TestCountVowels.test_upper_case) ... ok
+test_assert_fails_for_negative (tests.test_validators.TestAssertAndValueError.test_assert_fails_for_negative) ... ok
+test_assert_positive (tests.test_validators.TestAssertAndValueError.test_assert_positive) ... ok
+test_create_empty_name (tests.test_validators.TestAssertAndValueError.test_create_empty_name) ... ok
+test_create_name (tests.test_validators.TestAssertAndValueError.test_create_name) ... ok
+test_divide (tests.test_validators.TestDivide.test_divide) ... ok
+test_divide_by_zero (tests.test_validators.TestDivide.test_divide_by_zero) ... ok
+test_ask_until_valid_gives_up (tests.test_validators.TestInputWithMock.test_ask_until_valid_gives_up) ... ok
+test_ask_until_valid_retries (tests.test_validators.TestInputWithMock.test_ask_until_valid_retries) ... ok
+test_input (tests.test_validators.TestInputWithMock.test_input) ... ok
+test_read_negative_number (tests.test_validators.TestInputWithMock.test_read_negative_number) ... ok
+test_read_positive_number (tests.test_validators.TestInputWithMock.test_read_positive_number) ... ok
+test_boundary_values (tests.test_validators.TestParsePositiveNumber.test_boundary_values) ... ok
+test_invalid_input (tests.test_validators.TestParsePositiveNumber.test_invalid_input) ... ok
+test_not_a_string (tests.test_validators.TestParsePositiveNumber.test_not_a_string) ... ok
+test_valid_input (tests.test_validators.TestParsePositiveNumber.test_valid_input) ... ok
+
+======================================================================
+ERROR: test_get_angles (tests.test_figure.TestFigure.test_get_angles) (figure_type='квадрат')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/ilchik/Лаби/Тестування/testing_labs/01_unittest/tests/test_figure.py", line 51, in test_get_angles
+    self.assertEqual(angles, Figure(figure_type, 2).get_angles())
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Figure' object has no attribute 'get_angles'
+
+======================================================================
+ERROR: test_get_angles (tests.test_figure.TestFigure.test_get_angles) (figure_type='прямокутник')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/ilchik/Лаби/Тестування/testing_labs/01_unittest/tests/test_figure.py", line 51, in test_get_angles
+    self.assertEqual(angles, Figure(figure_type, 2).get_angles())
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Figure' object has no attribute 'get_angles'
+
+======================================================================
+ERROR: test_get_angles (tests.test_figure.TestFigure.test_get_angles) (figure_type='трикутник')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/ilchik/Лаби/Тестування/testing_labs/01_unittest/tests/test_figure.py", line 51, in test_get_angles
+    self.assertEqual(angles, Figure(figure_type, 2).get_angles())
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Figure' object has no attribute 'get_angles'
+
+======================================================================
+FAIL: test_length_wrong_type (tests.test_figure.TestFigure.test_length_wrong_type) (length=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/ilchik/Лаби/Тестування/testing_labs/01_unittest/tests/test_figure.py", line 80, in test_length_wrong_type
+    with self.assertRaises(TypeError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+AssertionError: TypeError not raised
+
+======================================================================
+FAIL: test_negative_length (tests.test_figure.TestFigure.test_negative_length) (length=0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/ilchik/Лаби/Тестування/testing_labs/01_unittest/tests/test_figure.py", line 69, in test_negative_length
+    Figure("прямокутник", length)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ilchik/Лаби/Тестування/testing_labs/01_unittest/figure.py", line 5, in __init__
+    assert length > 0, "Довжина має бути більшою за 0!"
+           ^^^^^^^^^^
+AssertionError: Довжина має бути більшою за 0!
+
+======================================================================
+FAIL: test_negative_length (tests.test_figure.TestFigure.test_negative_length) (length=-1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/ilchik/Лаби/Тестування/testing_labs/01_unittest/tests/test_figure.py", line 69, in test_negative_length
+    Figure("прямокутник", length)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ilchik/Лаби/Тестування/testing_labs/01_unittest/figure.py", line 5, in __init__
+    assert length > 0, "Довжина має бути більшою за 0!"
+           ^^^^^^^^^^
+AssertionError: Довжина має бути більшою за 0!
+
+======================================================================
+FAIL: test_negative_length (tests.test_figure.TestFigure.test_negative_length) (length=-0.1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/ilchik/Лаби/Тестування/testing_labs/01_unittest/tests/test_figure.py", line 69, in test_negative_length
+    Figure("прямокутник", length)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ilchik/Лаби/Тестування/testing_labs/01_unittest/figure.py", line 5, in __init__
+    assert length > 0, "Довжина має бути більшою за 0!"
+           ^^^^^^^^^^
+AssertionError: Довжина має бути більшою за 0!
+
+======================================================================
+FAIL: test_negative_length (tests.test_figure.TestFigure.test_negative_length) (length=-100)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/ilchik/Лаби/Тестування/testing_labs/01_unittest/tests/test_figure.py", line 69, in test_negative_length
+    Figure("прямокутник", length)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ilchik/Лаби/Тестування/testing_labs/01_unittest/figure.py", line 5, in __init__
+    assert length > 0, "Довжина має бути більшою за 0!"
+           ^^^^^^^^^^
+AssertionError: Довжина має бути більшою за 0!
+
+======================================================================
+FAIL: test_unknown_figure_type (tests.test_figure.TestFigure.test_unknown_figure_type) (figure_type='коло')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/ilchik/Лаби/Тестування/testing_labs/01_unittest/tests/test_figure.py", line 75, in test_unknown_figure_type
+    Figure(figure_type, 1)
+    ~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/ilchik/Лаби/Тестування/testing_labs/01_unittest/figure.py", line 6, in __init__
+    assert figure_type in self.FIGURES, "Невідомий тип фігури"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Невідомий тип фігури
+
+======================================================================
+FAIL: test_unknown_figure_type (tests.test_figure.TestFigure.test_unknown_figure_type) (figure_type='')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/ilchik/Лаби/Тестування/testing_labs/01_unittest/tests/test_figure.py", line 75, in test_unknown_figure_type
+    Figure(figure_type, 1)
+    ~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/ilchik/Лаби/Тестування/testing_labs/01_unittest/figure.py", line 6, in __init__
+    assert figure_type in self.FIGURES, "Невідомий тип фігури"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Невідомий тип фігури
+
+======================================================================
+FAIL: test_unknown_figure_type (tests.test_figure.TestFigure.test_unknown_figure_type) (figure_type='Квадрат')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/ilchik/Лаби/Тестування/testing_labs/01_unittest/tests/test_figure.py", line 75, in test_unknown_figure_type
+    Figure(figure_type, 1)
+    ~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/ilchik/Лаби/Тестування/testing_labs/01_unittest/figure.py", line 6, in __init__
+    assert figure_type in self.FIGURES, "Невідомий тип фігури"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Невідомий тип фігури
+
+======================================================================
+FAIL: test_unknown_figure_type (tests.test_figure.TestFigure.test_unknown_figure_type) (figure_type='square')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/ilchik/Лаби/Тестування/testing_labs/01_unittest/tests/test_figure.py", line 75, in test_unknown_figure_type
+    Figure(figure_type, 1)
+    ~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/ilchik/Лаби/Тестування/testing_labs/01_unittest/figure.py", line 6, in __init__
+    assert figure_type in self.FIGURES, "Невідомий тип фігури"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Невідомий тип фігури
+
+======================================================================
+FAIL: test_zero_length (tests.test_figure.TestFigure.test_zero_length)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/ilchik/Лаби/Тестування/testing_labs/01_unittest/tests/test_figure.py", line 62, in test_zero_length
+    Figure("квадрат", 0)
+    ~~~~~~^^^^^^^^^^^^^^
+  File "/home/ilchik/Лаби/Тестування/testing_labs/01_unittest/figure.py", line 5, in __init__
+    assert length > 0, "Довжина має бути більшою за 0!"
+           ^^^^^^^^^^
+AssertionError: Довжина має бути більшою за 0!
+
+======================================================================
+FAIL: test_mixed_languages (tests.test_text_utils.TestCountVowels.test_mixed_languages)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/ilchik/Лаби/Тестування/testing_labs/01_unittest/tests/test_text_utils.py", line 48, in test_mixed_languages
+    self.assertEqual(4, count_vowels("Hi, Україно"))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 4 != 5
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.006s
+
+FAILED (failures=11, errors=3)
+exit code: 1

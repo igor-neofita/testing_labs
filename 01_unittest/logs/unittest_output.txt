@@ -1,0 +1,49 @@
+$ python -m unittest discover -v
+test_all_figure_types_subtest (tests.test_figure.TestFigure.test_all_figure_types_subtest) ... ok
+test_figure_length (tests.test_figure.TestFigure.test_figure_length) ... ok
+test_figure_lengths_subtest (tests.test_figure.TestFigure.test_figure_lengths_subtest) ... ok
+test_figure_type (tests.test_figure.TestFigure.test_figure_type) ... ok
+test_get_angles (tests.test_figure.TestFigure.test_get_angles) ... ok
+test_known_types_match_angles_table (tests.test_figure.TestFigure.test_known_types_match_angles_table) ... ok
+test_length_wrong_type (tests.test_figure.TestFigure.test_length_wrong_type) ... ok
+test_minimal_positive_length (tests.test_figure.TestFigure.test_minimal_positive_length) ... ok
+test_negative_length (tests.test_figure.TestFigure.test_negative_length) ... ok
+test_unknown_figure_type (tests.test_figure.TestFigure.test_unknown_figure_type) ... ok
+test_zero_length (tests.test_figure.TestFigure.test_zero_length) ... ok
+test_absolute_zero_boundary (tests.test_temperature.TestCelsiusToFahrenheit.test_absolute_zero_boundary) ... ok
+test_subtests (tests.test_temperature.TestCelsiusToFahrenheit.test_subtests) ... ok
+test_with_plain_assert (tests.test_temperature.TestCelsiusToFahrenheit.test_with_plain_assert) ... ok
+test_with_unittest_asserts (tests.test_temperature.TestCelsiusToFahrenheit.test_with_unittest_asserts) ... ok
+test_wrong_type (tests.test_temperature.TestCelsiusToFahrenheit.test_wrong_type) ... ok
+test_count_symbols (tests.test_text_utils.TestCountSymbols.test_count_symbols) ... ok
+test_count_symbols_spaces_and_unicode (tests.test_text_utils.TestCountSymbols.test_count_symbols_spaces_and_unicode) ... ok
+test_digits_and_letters (tests.test_text_utils.TestCountVowels.test_digits_and_letters) ... ok
+test_digits_only (tests.test_text_utils.TestCountVowels.test_digits_only) ... ok
+test_empty_string (tests.test_text_utils.TestCountVowels.test_empty_string) ... ok
+test_latin_word (tests.test_text_utils.TestCountVowels.test_latin_word) ... ok
+test_mixed_languages (tests.test_text_utils.TestCountVowels.test_mixed_languages) ... ok
+test_no_vowels (tests.test_text_utils.TestCountVowels.test_no_vowels) ... ok
+test_not_a_string (tests.test_text_utils.TestCountVowels.test_not_a_string) ... ok
+test_ukrainian_letters (tests.test_text_utils.TestCountVowels.test_ukrainian_letters) ... ok
+test_upper_case (tests.test_text_utils.TestCountVowels.test_upper_case) ... ok
+test_assert_fails_for_negative (tests.test_validators.TestAssertAndValueError.test_assert_fails_for_negative) ... ok
+test_assert_positive (tests.test_validators.TestAssertAndValueError.test_assert_positive) ... ok
+test_create_empty_name (tests.test_validators.TestAssertAndValueError.test_create_empty_name) ... ok
+test_create_name (tests.test_validators.TestAssertAndValueError.test_create_name) ... ok
+test_divide (tests.test_validators.TestDivide.test_divide) ... ok
+test_divide_by_zero (tests.test_validators.TestDivide.test_divide_by_zero) ... ok
+test_ask_until_valid_gives_up (tests.test_validators.TestInputWithMock.test_ask_until_valid_gives_up) ... ok
+test_ask_until_valid_retries (tests.test_validators.TestInputWithMock.test_ask_until_valid_retries) ... ok
+test_read_negative_number (tests.test_validators.TestInputWithMock.test_read_negative_number) ... ok
+test_read_positive_number (tests.test_validators.TestInputWithMock.test_read_positive_number) ... ok
+test_read_positive_number_default_prompt (tests.test_validators.TestInputWithMock.test_read_positive_number_default_prompt) ... ok
+test_boundary_values (tests.test_validators.TestParsePositiveNumber.test_boundary_values) ... ok
+test_invalid_input (tests.test_validators.TestParsePositiveNumber.test_invalid_input) ... ok
+test_not_a_string (tests.test_validators.TestParsePositiveNumber.test_not_a_string) ... ok
+test_valid_input (tests.test_validators.TestParsePositiveNumber.test_valid_input) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.002s
+
+OK
+exit code: 0

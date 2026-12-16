@@ -1,0 +1,27 @@
+$ python manual_check.py
+=== Figure: ручна перевірка властивостей ===
+квадрат      довжина=5    кутів=4
+прямокутник  довжина=2.5  кутів=4
+трикутник    довжина=7    кутів=3
+Figure('коло', 1): ValueError: Невідомий тип фігури: 'коло'
+Figure('квадрат', 0): ValueError: Довжина має бути більшою за 0!
+Figure('квадрат', -3): ValueError: Довжина має бути більшою за 0!
+
+=== assert та raise ValueError ===
+check_positive_with_assert(10): 10
+check_positive_with_assert(-1): AssertionError: Число має бути більшим за нуль!
+create_name('Ігор'): 'Ігор'
+create_name(''): ValueError: Ім'я не може бути порожнім
+
+=== Власна перевірка введеного числа ===
+parse_positive_number('42'): 42.0
+parse_positive_number('3,14'): 3.14
+parse_positive_number(' 0.5 '): 0.5
+parse_positive_number('0'): ValueError: Число має бути більшим за нуль
+parse_positive_number('-7'): ValueError: Число має бути більшим за нуль
+parse_positive_number('abc'): ValueError: 'abc' не є числом
+parse_positive_number(''): ValueError: Порожнє введення
+parse_positive_number('inf'): ValueError: Число має бути скінченним
+
+$ python -O -c "from figure import Figure; Figure(\"квадрат\", -5)"
+ValueError: Довжина має бути більшою за 0!

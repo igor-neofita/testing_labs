@@ -1,0 +1,21 @@
+$ cd example/testing/01_general_and_unittest
+$ python test.py
+test_figure_length (__main__.TestFigure.test_figure_length) ... ok
+test_figure_type (__main__.TestFigure.test_figure_type) ... ok
+test_invalid_figure (__main__.TestFigure.test_invalid_figure) ... ok
+test_invalid_length (__main__.TestFigure.test_invalid_length) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK
+$ python -m unittest -v
+test_figure_length (test.TestFigure.test_figure_length) ... ok
+test_figure_type (test.TestFigure.test_figure_type) ... ok
+test_invalid_figure (test.TestFigure.test_invalid_figure) ... ok
+test_invalid_length (test.TestFigure.test_invalid_length) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK

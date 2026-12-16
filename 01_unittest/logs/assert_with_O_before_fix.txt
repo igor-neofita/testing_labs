@@ -1,0 +1,4 @@
+$ python -O -c "from figure import Figure; f = Figure(\"квадрат\", -5); print(f.get_figure_type, f.get_figure_length)"
+квадрат -5
+$ python -O -c "from figure import Figure; print(Figure(\"коло\", 1).get_figure_type)"
+коло
