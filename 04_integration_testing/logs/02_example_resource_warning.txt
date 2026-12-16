@@ -1,0 +1,28 @@
+$ cd it_college/example/testing/04_integration_testing
+$ python -X dev -m pytest -q -W error::ResourceWarning
+
+test_app.py::test_create_task_requires_title
+  /home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:63: PytestUnraisableExceptionWarning: Exception ignored while finalizing database connection <sqlite3.Connection object at 0x7fa8cb577ce0>: None
+  
+  Traceback (most recent call last):
+    File "/home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/lib/python3.14/site-packages/werkzeug/routing/rules.py", line 836, in _compile_builder
+      code = compile(module, "<werkzeug routing>", "exec")
+  ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fa8cb577ce0>
+  
+  
+    warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+
+test_app.py::test_create_task_requires_title
+  /home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:63: PytestUnraisableExceptionWarning: Exception ignored while finalizing database connection <sqlite3.Connection object at 0x7fa8caa9c8d0>: None
+  
+  Traceback (most recent call last):
+    File "/home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/lib/python3.14/site-packages/werkzeug/routing/rules.py", line 836, in _compile_builder
+      code = compile(module, "<werkzeug routing>", "exec")
+  ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fa8caa9c8d0>
+  
+  
+    warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+3 passed, 11 warnings in 0.09s
+exit code: 0

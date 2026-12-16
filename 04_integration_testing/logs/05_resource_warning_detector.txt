@@ -1,0 +1,188 @@
+# Тести прикладу it_college + filterwarnings з мого pyproject.toml (error::ResourceWarning)
+# (копія app.py і test_app.py прикладу в тимчасовій папці + pyproject.toml лише з filterwarnings)
+$ pytest -q --tb=line
+..E                                                                      [100%]
+==================================== ERRORS ====================================
+______________ ERROR at setup of test_create_task_requires_title _______________
+  + Exception Group Traceback (most recent call last):
+  |   File "/home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/lib/python3.14/site-packages/_pytest/runner.py", line 361, in from_call
+  |     result: TResult | None = func()
+  |                              ~~~~^^
+  |   File "/home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/lib/python3.14/site-packages/_pytest/runner.py", line 250, in <lambda>
+  |     lambda: runtest_hook(item=item, **kwds),
+  |             ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  |   File "/home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/lib/python3.14/site-packages/pluggy/_caller.py", line 197, in __call__
+  |     return self._hookexec(
+  |            ~~~~~~~~~~~~~~^
+  |         self.name, self._hookimpls.copy(), call_kwargs, firstresult
+  |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |     )
+  |     ^
+  |   File "/home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/lib/python3.14/site-packages/pluggy/_manager.py", line 183, in _hookexec
+  |     return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+  |            ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "/home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/lib/python3.14/site-packages/_pytest/logging.py", line 871, in pytest_runtest_setup
+  |     yield
+  |   File "/home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/lib/python3.14/site-packages/_pytest/capture.py", line 901, in pytest_runtest_setup
+  |     return (yield)
+  |             ^^^^^
+  |   File "/home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py", line 174, in pytest_runtest_setup
+  |     collect_unraisable(item.config)
+  |     ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  |   File "/home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py", line 77, in collect_unraisable
+  |     raise ExceptionGroup("multiple unraisable exception warnings", errors)
+  | ExceptionGroup: multiple unraisable exception warnings (11 sub-exceptions)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "<werkzeug routing>", line 0, in <module>
+    | ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fda0b2da4d0>
+    | 
+    | The above exception was the direct cause of the following exception:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py", line 63, in collect_unraisable
+    |     warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+    |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    | pytest.PytestUnraisableExceptionWarning: Exception ignored while finalizing database connection <sqlite3.Connection object at 0x7fda0b2da4d0>: None
+    | 
+    +---------------- 2 ----------------
+    | Traceback (most recent call last):
+    |   File "<werkzeug routing>", line 0, in <module>
+    | ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fda0b2db010>
+    | 
+    | The above exception was the direct cause of the following exception:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py", line 63, in collect_unraisable
+    |     warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+    |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    | pytest.PytestUnraisableExceptionWarning: Exception ignored while finalizing database connection <sqlite3.Connection object at 0x7fda0b2db010>: None
+    | 
+    +---------------- 3 ----------------
+    | Traceback (most recent call last):
+    |   File "<werkzeug routing>", line 0, in <module>
+    | ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fda0b2daf20>
+    | 
+    | The above exception was the direct cause of the following exception:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py", line 63, in collect_unraisable
+    |     warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+    |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    | pytest.PytestUnraisableExceptionWarning: Exception ignored while finalizing database connection <sqlite3.Connection object at 0x7fda0b2daf20>: None
+    | 
+    +---------------- 4 ----------------
+    | Traceback (most recent call last):
+    |   File "<werkzeug routing>", line 0, in <module>
+    | ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fda0b2dae30>
+    | 
+    | The above exception was the direct cause of the following exception:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py", line 63, in collect_unraisable
+    |     warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+    |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    | pytest.PytestUnraisableExceptionWarning: Exception ignored while finalizing database connection <sqlite3.Connection object at 0x7fda0b2dae30>: None
+    | 
+    +---------------- 5 ----------------
+    | Traceback (most recent call last):
+    |   File "<werkzeug routing>", line 0, in <module>
+    | ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fda0b2dad40>
+    | 
+    | The above exception was the direct cause of the following exception:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py", line 63, in collect_unraisable
+    |     warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+    |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    | pytest.PytestUnraisableExceptionWarning: Exception ignored while finalizing database connection <sqlite3.Connection object at 0x7fda0b2dad40>: None
+    | 
+    +---------------- 6 ----------------
+    | Traceback (most recent call last):
+    |   File "<werkzeug routing>", line 0, in <module>
+    | ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fda0b2dac50>
+    | 
+    | The above exception was the direct cause of the following exception:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py", line 63, in collect_unraisable
+    |     warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+    |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    | pytest.PytestUnraisableExceptionWarning: Exception ignored while finalizing database connection <sqlite3.Connection object at 0x7fda0b2dac50>: None
+    | 
+    +---------------- 7 ----------------
+    | Traceback (most recent call last):
+    |   File "<werkzeug routing>", line 0, in <module>
+    | ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fda0b297790>
+    | 
+    | The above exception was the direct cause of the following exception:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py", line 63, in collect_unraisable
+    |     warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+    |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    | pytest.PytestUnraisableExceptionWarning: Exception ignored while finalizing database connection <sqlite3.Connection object at 0x7fda0b297790>: None
+    | 
+    +---------------- 8 ----------------
+    | Traceback (most recent call last):
+    |   File "<werkzeug routing>", line 0, in <module>
+    | ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fda0b2da980>
+    | 
+    | The above exception was the direct cause of the following exception:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py", line 63, in collect_unraisable
+    |     warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+    |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    | pytest.PytestUnraisableExceptionWarning: Exception ignored while finalizing database connection <sqlite3.Connection object at 0x7fda0b2da980>: None
+    | 
+    +---------------- 9 ----------------
+    | Traceback (most recent call last):
+    |   File "<werkzeug routing>", line 0, in <module>
+    | ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fda0b2da890>
+    | 
+    | The above exception was the direct cause of the following exception:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py", line 63, in collect_unraisable
+    |     warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+    |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    | pytest.PytestUnraisableExceptionWarning: Exception ignored while finalizing database connection <sqlite3.Connection object at 0x7fda0b2da890>: None
+    | 
+    +---------------- 10 ----------------
+    | Traceback (most recent call last):
+    |   File "<werkzeug routing>", line 0, in <module>
+    | ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fda0b2da7a0>
+    | 
+    | The above exception was the direct cause of the following exception:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py", line 63, in collect_unraisable
+    |     warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+    |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    | pytest.PytestUnraisableExceptionWarning: Exception ignored while finalizing database connection <sqlite3.Connection object at 0x7fda0b2da7a0>: None
+    | 
+    +---------------- 11 ----------------
+    | Traceback (most recent call last):
+    |   File "<werkzeug routing>", line 0, in <module>
+    | ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fda0b297970>
+    | 
+    | The above exception was the direct cause of the following exception:
+    | 
+    | Traceback (most recent call last):
+    |   File "/home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py", line 63, in collect_unraisable
+    |     warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+    |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    | pytest.PytestUnraisableExceptionWarning: Exception ignored while finalizing database connection <sqlite3.Connection object at 0x7fda0b297970>: None
+    | 
+    +------------------------------------
+=========================== short test summary info ============================
+ERROR test_app.py::test_create_task_requires_title - ExceptionGroup: multiple...
+2 passed, 1 error in 0.08s
+exit code: 1
+
+# Мій застосунок з тією ж конфігурацією
+$ cd 04_integration_testing && pytest -q
+................................xxxx.........................            [100%]
+57 passed, 4 xfailed in 0.89s
+exit code: 0

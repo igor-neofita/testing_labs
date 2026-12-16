@@ -1,0 +1,28 @@
+# capsys: що він бачить і чого не бачить
+
+## 1. Тест test_requests_print_nothing ловить налагоджувальний print
+# Тимчасова копія роботи; в app.py у get_tasks() додано рядок: print("DEBUG: get_tasks")
+$ pytest tests/test_api.py::test_requests_print_nothing -q --tb=short
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_________________________ test_requests_print_nothing __________________________
+tests/test_api.py:221: in test_requests_print_nothing
+    assert captured.out == ""
+E   AssertionError: assert 'DEBUG: get_tasks\n' == ''
+E     
+E     + DEBUG: get_tasks
+=========================== short test summary info ============================
+FAILED tests/test_api.py::test_requests_print_nothing - AssertionError: asser...
+1 failed in 0.05s
+exit code: 1
+
+## 2. Traceback помилки 500 Flask пише через logging, а не в stderr
+# Тимчасовий тест на ОРИГІНАЛЬНОМУ прикладі: POST {"title": 123} -> 500; порівнюємо capsys.err і caplog
+$ pytest test_capsys_vs_logging.py -q -s
+capsys.err містить AttributeError: False
+caplog містить AttributeError:     True
+.
+1 passed in 0.06s
+exit code: 0
+-> capsys перехоплює print/stdout/stderr; повідомлення logging (зокрема traceback Flask) треба перевіряти через caplog.
+   Тому test_requests_print_nothing перевіряє саме відсутність виводу, а відсутність помилок 500 перевіряють статуси 400/404.

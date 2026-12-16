@@ -1,0 +1,11 @@
+$ pytest tests/test_api.py::test_create_task -v
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/bin/python3.14
+rootdir: /home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing
+configfile: pyproject.toml
+collecting ... collected 1 item
+
+tests/test_api.py::test_create_task PASSED                               [100%]
+
+============================== 1 passed in 0.01s ===============================
+exit code: 0

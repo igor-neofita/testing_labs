@@ -1,0 +1,8 @@
+# example_it_college/app.py — дослівна копія прикладу it_college
+$ git -C it_college log -1 --format='%h %ci'
+f04f701 2026-10-30 12:24:04 +0200
+$ diff it_college/example/testing/04_integration_testing/app.py 04_integration_testing/example_it_college/app.py
+exit code: 0 (0 = файли ідентичні)
+$ sha256sum ...
+435baa2e19734f7d2cde41b4db4224590e7b2248f7a138acd58d1210b8127b03  it_college/example/testing/04_integration_testing/app.py
+435baa2e19734f7d2cde41b4db4224590e7b2248f7a138acd58d1210b8127b03  example_it_college/app.py

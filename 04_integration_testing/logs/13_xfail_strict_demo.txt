@@ -1,0 +1,16 @@
+# strict=True: що буде, коли дефект прикладу виправлять
+# Тимчасова копія роботи, де example_it_college/app.py замінено на НАШ виправлений app.py
+$ pytest tests/test_example_defects.py -q -rxX
+FFFF.                                                                    [100%]
+=================================== FAILURES ===================================
+_____________ test_example_rejects_wrong_types_with_400[title-int] _____________
+[XPASS(strict)] Дефект прикладу: data.get('title', '').strip() не перевіряє типи, тому число в title або JSON-список дають 500 замість 400 (logs/04_example_probe_bad_requests.txt)
+_____________ test_example_rejects_wrong_types_with_400[json-list] _____________
+[XPASS(strict)] Дефект прикладу: data.get('title', '').strip() не перевіряє типи, тому число в title або JSON-список дають 500 замість 400 (logs/04_example_probe_bad_requests.txt)
+_______________________ test_example_closes_connections ________________________
+[XPASS(strict)] Дефект прикладу: `with sqlite3.connect()` лише фіксує транзакцію, але не закриває з'єднання — ResourceWarning: unclosed database (logs/02_example_resource_warning.txt, logs/05_resource_warning_detector.txt)
+______________________ test_example_deletes_existing_task ______________________
+[XPASS(strict)] Дефект прикладу: маршрут DELETE /tasks/<id> відсутній, тому видалення існуючого завдання повертає 404 замість 200 (logs/04_example_probe_bad_requests.txt)
+4 failed, 1 passed in 0.76s
+exit code: 1
+-> XPASS(strict) = FAILED: тест сигналізує, що позначку xfail треба прибрати.

@@ -1,0 +1,37 @@
+# Доказ: після тестів не лишається тестових даних (.db, tasks.json)
+# pyproject.toml: tmp_path_retention_policy = "none"; кожен тест пише tasks.db і tasks.json лише у свій tmp_path
+# (xfail-тести прикладу запускають застосунок у дочірньому процесі, але теж пишуть у tmp_path тесту)
+
+## 1. Файли проєкту (без .venv і logs) до і після pytest
+$ pytest -q
+57 passed, 4 xfailed in 0.89s
+$ diff <(файли до) <(файли після)
+(різниці немає: жодного нового файлу в проєкті)
+$ find . -path ./.venv -prune -o \( -name "*.db" -o -name "tasks.json" \) -print | wc -l
+0
+# (запуск з -p no:cacheprovider і PYTHONDONTWRITEBYTECODE=1: службові кеші .pytest_cache/ і __pycache__/ не пишуться; вони й так у .gitignore)
+
+## 2. Тимчасові каталоги: pytest (/tmp/pytest-of-ilchik) і системний /tmp
+$ ls -A /tmp/pytest-of-ilchik   # до
+  (кількість записів: 0)
+$ pytest -q
+57 passed, 4 xfailed in 0.89s
+$ ls -A /tmp/pytest-of-ilchik   # після
+  (кількість записів: 0)
+$ find /tmp/pytest-of-ilchik -name "tasks.*" | wc -l
+0
+$ find /tmp -mindepth 1 -maxdepth 1 -newer <мітка перед запуском> -name 'tmp*' | wc -l   # нові папки tempfile
+0
+
+## 3. Для порівняння: типова поведінка pytest (tmp_path_retention_policy = all)
+$ pytest -q -o tmp_path_retention_policy=all
+57 passed, 4 xfailed in 0.89s
+Нові записи в /tmp/pytest-of-ilchik: pytest-0 pytest-current 
+$ find /tmp/pytest-of-ilchik -name "tasks.db" | wc -l
+41
+$ find /tmp/pytest-of-ilchik -name "tasks.json" | wc -l
+35
+-> з типовим налаштуванням файли БД і JSON лишаються на диску (pytest зберігає 3 останні сесії).
+Залишки цього контрольного запуску видалено вручну: pytest-0 pytest-current 
+$ ls -A /tmp/pytest-of-ilchik
+  (кількість записів: 0)

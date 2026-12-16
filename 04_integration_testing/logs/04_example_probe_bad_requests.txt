@@ -1,0 +1,11 @@
+# Оригінальний app.py з it_college (копія), ті самі запити через Flask test client
+# (traceback-и Flask про 500 у stderr не показано)
+$ python probe.py 2>/dev/null
+{} (без title)     -> 400
+{"title": 123}     -> 500
+["title"]          -> 500
+DELETE /tasks/1    -> 404
+
+# Тип помилки для 500:
+      1 AttributeError: 'int' object has no attribute 'strip'
+      1 AttributeError: 'list' object has no attribute 'get'

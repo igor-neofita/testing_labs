@@ -1,0 +1,62 @@
+$ pytest -v   # перший запуск
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing/.venv/bin/python3.14
+rootdir: /home/ilchik/Лаби/Тестування/testing_labs/04_integration_testing
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 51 items
+
+tests/test_api.py::test_create_task PASSED                               [  1%]
+tests/test_api.py::test_get_tasks_empty PASSED                           [  3%]
+tests/test_api.py::test_get_tasks_returns_in_creation_order PASSED       [  5%]
+tests/test_api.py::test_title_is_stripped_everywhere PASSED              [  7%]
+tests/test_api.py::test_create_task_bad_request[no-title] PASSED         [  9%]
+tests/test_api.py::test_create_task_bad_request[empty] PASSED            [ 11%]
+tests/test_api.py::test_create_task_bad_request[spaces] PASSED           [ 13%]
+tests/test_api.py::test_create_task_bad_request[title-int] PASSED        [ 15%]
+tests/test_api.py::test_create_task_bad_request[json-list] PASSED        [ 17%]
+tests/test_api.py::test_create_task_bad_request[not-json] PASSED         [ 19%]
+tests/test_api.py::test_create_task_bad_request[broken-json] PASSED      [ 21%]
+tests/test_api.py::test_bad_request_does_not_change_existing_export PASSED [ 23%]
+tests/test_api.py::test_delete_task_removes_from_db_and_json PASSED      [ 25%]
+tests/test_api.py::test_delete_last_task_leaves_empty_export PASSED      [ 27%]
+tests/test_api.py::test_delete_missing_task_404[missing] PASSED          [ 29%]
+tests/test_api.py::test_delete_missing_task_404[zero] PASSED             [ 31%]
+tests/test_api.py::test_delete_twice PASSED                              [ 33%]
+tests/test_api.py::test_delete_invalid_id_not_routed[text-id] PASSED     [ 35%]
+tests/test_api.py::test_delete_invalid_id_not_routed[negative-id] PASSED [ 37%]
+tests/test_api.py::test_full_scenario PASSED                             [ 39%]
+tests/test_db.py::test_init_db_creates_table PASSED                      [ 41%]
+tests/test_db.py::test_init_db_is_idempotent_and_keeps_data PASSED       [ 43%]
+tests/test_db.py::test_two_tasks_order_in_database PASSED                [ 45%]
+tests/test_db.py::test_each_test_starts_with_empty_database[first] PASSED [ 47%]
+tests/test_db.py::test_each_test_starts_with_empty_database[second] PASSED [ 49%]
+tests/test_db.py::test_ids_not_reused_after_delete PASSED                [ 50%]
+tests/test_db.py::test_title_with_sql_characters_is_stored_as_text PASSED [ 52%]
+tests/test_files.py::test_export_tasks_writes_rows PASSED                [ 54%]
+tests/test_files.py::test_export_keeps_cyrillic_readable PASSED          [ 56%]
+tests/test_files.py::test_export_empty_database PASSED                   [ 58%]
+tests/test_files.py::test_load_corrupted_json[truncated] PASSED          [ 60%]
+tests/test_files.py::test_load_corrupted_json[empty-file] PASSED         [ 62%]
+tests/test_files.py::test_load_corrupted_json[text] PASSED               [ 64%]
+tests/test_files.py::test_load_corrupted_json[bad-syntax] PASSED         [ 66%]
+tests/test_files.py::test_load_wrong_structure[object-not-list] PASSED   [ 68%]
+tests/test_files.py::test_load_wrong_structure[numbers] PASSED           [ 70%]
+tests/test_files.py::test_load_wrong_structure[no-title] PASSED          [ 72%]
+tests/test_files.py::test_load_wrong_structure[extra-key] PASSED         [ 74%]
+tests/test_files.py::test_export_overwrites_corrupted_file PASSED        [ 76%]
+tests/test_files.py::test_load_missing_file PASSED                       [ 78%]
+tests/test_unit.py::test_validate_title_ok[simple] PASSED                [ 80%]
+tests/test_unit.py::test_validate_title_ok[strip] PASSED                 [ 82%]
+tests/test_unit.py::test_validate_title_ok[extra-field] PASSED           [ 84%]
+tests/test_unit.py::test_validate_title_errors[no-title] PASSED          [ 86%]
+tests/test_unit.py::test_validate_title_errors[empty] PASSED             [ 88%]
+tests/test_unit.py::test_validate_title_errors[spaces] PASSED            [ 90%]
+tests/test_unit.py::test_validate_title_errors[int] PASSED               [ 92%]
+tests/test_unit.py::test_validate_title_errors[null] PASSED              [ 94%]
+tests/test_unit.py::test_validate_title_errors[no-json] PASSED           [ 96%]
+tests/test_unit.py::test_validate_title_errors[list] PASSED              [ 98%]
+tests/test_unit.py::test_validate_title_errors[string] PASSED            [100%]
+
+============================== 51 passed in 0.14s ==============================
+exit code: 0

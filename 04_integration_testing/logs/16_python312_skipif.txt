@@ -1,0 +1,8 @@
+# Ті самі тести на Python 3.12 (тимчасовий venv з тим самим requirements.txt)
+$ python3.12 -m pytest -q -rs
+................................xxsxs........................            [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_example_defects.py:121: sqlite3 видає ResourceWarning про незакрите з'єднання лише з Python 3.13
+SKIPPED [1] tests/test_example_defects.py:146: sqlite3 видає ResourceWarning про незакрите з'єднання лише з Python 3.13
+56 passed, 2 skipped, 3 xfailed in 0.55s
+exit code: 0

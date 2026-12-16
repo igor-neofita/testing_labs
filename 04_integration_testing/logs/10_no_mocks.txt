@@ -1,0 +1,6 @@
+# Перевірка: у тестах немає mock/patch/monkeypatch — працюють справжні Flask, SQLite і файли
+$ grep -rnE "mock|patch|monkeypatch|MagicMock" tests/ app.py
+exit code: 1 (1 = збігів немає)
+
+$ grep -rn "import sqlite3\|test_client\|tmp_path" tests/ | wc -l
+15

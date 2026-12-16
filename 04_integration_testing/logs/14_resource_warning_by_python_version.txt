@@ -1,0 +1,8 @@
+# Чи попереджає sqlite3 про незакрите з'єднання (ResourceWarning) у різних версіях Python
+# Python 3.12/3.13 — збірки python-build-standalone (через uv), 3.14 — системний
+$ python3.X -c "...; c = sqlite3.connect(\":memory:\"); del c; gc.collect(); ..."
+Python 3.12.16: ResourceWarning = []
+Python 3.13.18: ResourceWarning = ['unclosed database in <sqlite3.Connection object']
+Python 3.14.10: ResourceWarning = ['unclosed database in <sqlite3.Connection object']
+-> до 3.13 витік з'єднання не видно, тому тести з'єднань у tests/test_example_defects.py позначено skipif(sys.version_info < (3, 13)).
+   Без цього на 3.12 xfail-тест прикладу ставав XPASS(strict) і валив CI: logs/15_ci_py312_xpass_before_skipif.txt.

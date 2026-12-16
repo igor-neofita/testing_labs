@@ -1,0 +1,24 @@
+# Витік тимчасових папок у попередній версії tests/test_example_defects.py (дочірній процес з tempfile.mkdtemp())
+# Тимчасова копія роботи; TMPDIR спрямовано в порожню папку, щоб рахувати лише папки цього запуску
+
+## 1. Попередня версія (mkdtemp без видалення)
+$ TMPDIR=<порожня папка> pytest -q
+57 passed, 4 xfailed in 0.94s
+$ find $TMPDIR -mindepth 1 -maxdepth 1 | sort
+$TMPDIR/pytest-of-ilchik
+$TMPDIR/tmp5c0xq4l8
+$TMPDIR/tmpdzqn1ytx
+$TMPDIR/tmprhj2qk27
+$TMPDIR/tmpxejmordw
+$TMPDIR/tmpy1aozom6
+$ find $TMPDIR -name tasks.db | wc -l
+5
+
+## 2. Поточна версія (дочірній процес пише в tmp_path тесту)
+$ TMPDIR=<порожня папка> pytest -q
+57 passed, 4 xfailed in 0.95s
+$ find $TMPDIR -mindepth 1 -maxdepth 1 | sort
+$TMPDIR/pytest-of-ilchik
+$ find $TMPDIR -name tasks.db | wc -l
+0
+-> лишається тільки порожній базовий каталог pytest (pytest-of-<user>); тестових даних немає.
