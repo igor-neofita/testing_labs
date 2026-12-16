@@ -24,6 +24,9 @@
 
 `$default-branch` замінив на `main`, версії actions оновив до `@v7`, Python — 3.14.
 
+Шаблон на GitHub: `Actions` → `New workflow` → `Python application` → `Configure`. У редакторі шаблону стоять `actions/checkout@v4`, `actions/setup-python@v3` і Python 3.10. Сторінку закрито без коміту, бо в репозиторії вже є змінена версія `python-app.yml`.
+![Шаблон Python application](./screenshots/06_github_template.png "Actions -> New workflow -> Python application -> Configure")
+
 #### 2. Редагування workflow (⭐ крок, що запускає код з попередніх занять)
 ```yaml
       # 5. ⭐ Запуск коду з попередніх занять
@@ -147,6 +150,8 @@ Push у `main` 2026-12-16 о 09:07 UTC, 7 комітів (по одному на
 ![Вкладка Actions](./screenshots/05_github_actions_tab.png "Вкладка Actions: 5 workflow і 9 запусків")
 
 ![labs-ci: граф jobs](./screenshots/07_github_labs_ci_graph.png "labs-ci.yml: матриці 01, 02, 04, needs 03 -> Підсумок")
+
+![labs-ci: Summary](./screenshots/08_github_labs_ci_summary.png "labs-ci.yml: таблиця покриття 03_coverage (100.00%) і таблиця результатів робіт")
 
 ![Ручний запуск за замовчуванням](./screenshots/11_github_manual_default.png "manual.yml #1: Executer, виконано Прощання")
 
